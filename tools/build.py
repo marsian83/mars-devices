@@ -1,13 +1,15 @@
 import csv
 import glob
+import gzip
+import json
 import os
 import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = os.path.join(ROOT, "sources")
-COLUMNS = ["brand", "product", "category", "year", "tier", "fastpair_ids", "other_ids",
-           "id_source", "notes", "origin"]
+COLUMNS = ["id", "brand", "product", "category", "year", "tier", "extension", "fastpair_ids",
+           "other_ids", "id_source", "notes", "origin"]
 CATEGORY = {"TRUE_WIRELESS_HEADPHONES": "earbuds", "HEADPHONES": "headphones",
             "SPEAKER": "speaker", "WEAR_OS": "watch", "WEARABLE": "watch", "11": "tracker",
             "INPUT_DEVICE": "input", "17": "mouse", "16": "other"}
@@ -36,7 +38,14 @@ def brand_of(manufacturer, name):
 
 
 def ids(text):
-    return {i.strip().upper().replace("0X", "0x") for i in text.split(";") if i.strip()}
+    found = set()
+    for i in text.split(";"):
+        i = i.strip().upper().removeprefix("0X")
+        if re.fullmatch(r"[0-9A-F]{1,6}", i):
+            found.add(f"0x{int(i, 16):06X}")
+        elif i:
+            print(f"not a Fast Pair id: {i}", file=sys.stderr)
+    return found
 
 
 def research_rows():
@@ -116,15 +125,94 @@ def main():
     rows = list(merged.values()) + list(leftovers.values())
     apply_tier_changes(rows)
     rows.sort(key=lambda r: (r["tier"] or "9", r["brand"].lower(), r["product"].lower()))
+    assign_ids(rows)
+    assign_extensions(rows)
     out = os.path.join(ROOT, "devices.csv")
     with open(out, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
         writer.writeheader()
         writer.writerows(rows)
+    write_index(rows)
     tiers = {}
     for r in rows:
         tiers[r["tier"] or "unrated"] = tiers.get(r["tier"] or "unrated", 0) + 1
     print(f"{len(rows)} products -> {out}", dict(sorted(tiers.items())), file=sys.stderr)
+
+
+def slug(text):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", text.lower().replace("+", " plus "))).strip("-")
+
+
+def assign_ids(rows):
+    old = os.path.join(ROOT, "devices.csv")
+    known = {}
+    if os.path.exists(old):
+        for row in csv.DictReader(open(old, newline="")):
+            if row.get("id"):
+                known[(row["brand"], row["product"])] = row["id"]
+    taken = set(known.values())
+    for row in rows:
+        row["id"] = known.get((row["brand"], row["product"]), "")
+    for row in rows:
+        if row["id"]:
+            continue
+        base = slug(row["product"])
+        if not base.startswith(slug(row["brand"])):
+            base = f"{slug(row['brand'])}-{base}"
+        candidate, n = base, 2
+        while candidate in taken:
+            candidate, n = f"{base}-{n}", n + 1
+        row["id"] = candidate
+        taken.add(candidate)
+
+
+def assign_extensions(rows):
+    rules = {}
+    for rule in csv.DictReader(open(os.path.join(SOURCES, "extensions.csv"), newline="")):
+        for category in rule["categories"].split(";"):
+            rules[(rule["brand"], category)] = rule["extension"]
+    for row in rows:
+        row["extension"] = rules.get((row["brand"], row["category"]), "")
+
+
+UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid"}
+
+
+def write_index(rows):
+    brands = sorted({r["brand"] for r in rows})
+    categories = sorted({r["category"] for r in rows})
+    extensions = sorted({r["extension"] for r in rows if r["extension"]})
+    products, keys, clashes = [], {}, []
+    for n, row in enumerate(rows):
+        products.append([row["id"], brands.index(row["brand"]), row["product"],
+                         categories.index(row["category"]), int(row["tier"] or 0),
+                         extensions.index(row["extension"]) + 1 if row["extension"] else 0])
+        found = [f"fastpair:{i}" for i in ids(row["fastpair_ids"])] + \
+                [i.strip() for i in row["other_ids"].split(";") if i.strip()]
+        for k in found:
+            scheme, value = k.split(":", 1)
+            if scheme == "fastpair":
+                value = value[2:]
+            owners = keys.setdefault(scheme, {}).setdefault(value, [])
+            if owners and scheme in UNIQUE_SCHEMES:
+                clashes.append((k, rows[owners[0]]["id"], row["id"]))
+                continue
+            owners.append(n)
+    for scheme in keys.values():
+        for value, owners in scheme.items():
+            scheme[value] = owners[0] if len(owners) == 1 else owners
+    index = {"version": 1, "brands": brands, "categories": categories, "extensions": extensions,
+             "fields": ["id", "brand", "name", "category", "tier", "extension"],
+             "products": products,
+             "keys": {s: dict(sorted(v.items())) for s, v in sorted(keys.items())}}
+    data = json.dumps(index, separators=(",", ":"), ensure_ascii=False).encode()
+    with open(os.path.join(ROOT, "index.json"), "wb") as f:
+        f.write(data)
+    for k, a, b in clashes:
+        print(f"clash: {k} is {a}, also claimed by {b}", file=sys.stderr)
+    count = sum(len(v) for v in keys.values())
+    print(f"index.json: {len(data) // 1024} KB, {len(gzip.compress(data)) // 1024} KB gzipped, "
+          f"{count} keys", file=sys.stderr)
 
 
 main()

@@ -4,7 +4,7 @@
 
 **Which Bluetooth accessory just connected, and how it tells you who it is.**
 
-![Devices](https://img.shields.io/badge/devices-1803-c2562a)
+![Devices](https://img.shields.io/badge/devices-1783-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 </div>
@@ -20,10 +20,12 @@ in your own app.
 
 | Column | What it holds |
 |---|---|
+| `id` | A stable name for the product, such as `sony-wh-1000xm5`. It never changes once given, even if the product name is corrected |
 | `brand`, `product` | The name people know it by |
 | `category` | earbuds, headphones, neckband, open-ear, speaker, watch, band, tracker, controller, keyboard, mouse or other |
 | `year` | Release year |
 | `tier` | 1 for flagships and best sellers, 2 for popular, 3 for niche, blank for not rated yet |
+| `extension` | The Mars extension that holds its settings (noise control, EQ and so on), if one is planned |
 | `fastpair_ids` | Google Fast Pair model IDs in hex, every colour, separated by `;` |
 | `other_ids` | Other ways it announces itself, as `scheme:value` |
 | `id_source` | Where the IDs came from |
@@ -37,17 +39,35 @@ The `other_ids` schemes:
 | `apple:0x2014` | Apple and Beats proximity pairing model number |
 | `samsung:0x850116` | Samsung manufacturer data model code (company 0x0075) |
 | `pid:054c:0ce6` | USB or Bluetooth vendor and product ID |
+| `uuid:0xFEED` | A service UUID it advertises, shared by a whole brand |
 | `name:...` | A Bluetooth name pattern |
+
+## The index
+
+[`index.json`](index.json) is the same list, small enough to ship (about 140 KB, 40 KB
+gzipped), for looking a device up from what it announces:
+
+```js
+const i = index.keys.fastpair["DA2DB1"]   // fastpair, apple, samsung, pid, uuid, name
+const [id, brand, name, category, tier, extension] = index.products[i]
+index.brands[brand]                        // "Google"
+index.categories[category]                 // "earbuds"
+extension && index.extensions[extension - 1]
+```
+
+A key maps to one product, or to a list when the value is shared, as a Bluetooth name like
+"AirPods Pro" is by several generations. Tier 0 means not rated yet.
 
 ## Where it comes from
 
 `sources/fast-pair-models.csv` is a dump of Google's Fast Pair model list with phones, cars
 and test entries taken out. `sources/research/` holds one file per brand group, put together
 from best seller lists, market share reports, review sites and open source projects that read
-these adverts. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
+these adverts. `sources/extensions.csv` says which brands and categories each extension
+covers, with the open source project that documents the protocol. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
 follow what people own, so an older model that is still everywhere stays in tier 1.
 
-Rebuild the list after changing a source:
+Rebuild the list and the index after changing a source:
 
 ```sh
 python3 tools/build.py

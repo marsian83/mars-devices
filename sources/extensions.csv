@@ -1,0 +1,7 @@
+brand,categories,extension,protocol
+Samsung,earbuds,galaxy-buds,https://github.com/timschneeb/GalaxyBudsClient
+Apple,earbuds;headphones,airpods,https://github.com/kavishdevar/librepods
+Beats,earbuds;headphones;neckband,airpods,https://github.com/kavishdevar/librepods
+Sony,earbuds;headphones;neckband;open-ear,sony-headphones,https://codeberg.org/Freeyourgadget/Gadgetbridge
+Nothing,earbuds;headphones;open-ear;neckband,nothing-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge
+Anker Soundcore,earbuds;headphones;open-ear,soundcore,https://codeberg.org/Freeyourgadget/Gadgetbridge
