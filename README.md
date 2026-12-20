@@ -49,14 +49,21 @@ gzipped), for looking a device up from what it announces:
 
 ```js
 const i = index.keys.fastpair["DA2DB1"]   // fastpair, apple, samsung, pid, uuid, name
-const [id, brand, name, category, tier, extension] = index.products[i]
+const [id, brand, name, category, tier, extension, picture] = index.products[i]
 index.brands[brand]                        // "Google"
 index.categories[category]                 // "earbuds"
 extension && index.extensions[extension - 1]
 ```
 
 A key maps to one product, or to a list when the value is shared, as a Bluetooth name like
-"AirPods Pro" is by several generations. Tier 0 means not rated yet.
+"AirPods Pro" is by several generations. Tier 0 means not rated yet. `picture` is 1 when
+[`art/<id>/still.webp`](art) exists.
+
+## Pictures
+
+`art/<id>/still.webp` is a product's own picture, drawn for this repo (never a maker's photo),
+on a transparent ground, 512 px on its longest side. A device with none shows a generic shape for
+its category.
 
 ## Where it comes from
 

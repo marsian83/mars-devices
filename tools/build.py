@@ -186,7 +186,8 @@ def write_index(rows):
     for n, row in enumerate(rows):
         products.append([row["id"], brands.index(row["brand"]), row["product"],
                          categories.index(row["category"]), int(row["tier"] or 0),
-                         extensions.index(row["extension"]) + 1 if row["extension"] else 0])
+                         extensions.index(row["extension"]) + 1 if row["extension"] else 0,
+                         int(os.path.exists(os.path.join(ROOT, "art", row["id"], "still.webp")))])
         found = [f"fastpair:{i}" for i in ids(row["fastpair_ids"])] + \
                 [i.strip() for i in row["other_ids"].split(";") if i.strip()]
         for k in found:
@@ -202,7 +203,7 @@ def write_index(rows):
         for value, owners in scheme.items():
             scheme[value] = owners[0] if len(owners) == 1 else owners
     index = {"version": 1, "brands": brands, "categories": categories, "extensions": extensions,
-             "fields": ["id", "brand", "name", "category", "tier", "extension"],
+             "fields": ["id", "brand", "name", "category", "tier", "extension", "picture"],
              "products": products,
              "keys": {s: dict(sorted(v.items())) for s, v in sorted(keys.items())}}
     data = json.dumps(index, separators=(",", ":"), ensure_ascii=False).encode()
