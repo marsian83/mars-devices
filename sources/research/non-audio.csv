@@ -1,0 +1,151 @@
+brand,product,category,year,tier,in_base,fastpair_ids,other_ids,id_source,notes
+Microsoft,"Xbox Wireless Controller (Series X|S, model 1914)",controller,2020,1,no,,pid:045e:0b13;pid:045e:0b12,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b13 is the Bluetooth LE id, 0b12 USB; the default Xbox pad on PC; also sold as Xbox Wireless Controller Series 2 colours/Special Editions"
+Microsoft,"Xbox Wireless Controller (One S, model 1708)",controller,2016,2,no,,pid:045e:02fd;pid:045e:02e0;pid:045e:0b20;pid:045e:02ea,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"02fd/02e0 classic BT (rev 2/rev 1), 0b20 BLE firmware, 02ea USB; also the Xbox One controller bundled 2016-2020"
+Microsoft,Xbox Elite Wireless Controller Series 2,controller,2019,2,no,,pid:045e:0b05;pid:045e:0b22;pid:045e:0b00,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b05 BT, 0b22 BLE, 0b00 USB; model 1797; Core variant (2021) is white, same ids"
+Microsoft,Xbox Adaptive Controller,controller,2018,3,no,,pid:045e:0b0a;pid:045e:0b0c;pid:045e:0b21,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"0b0a USB, 0b0c BT, 0b21 BLE; accessibility hub"
+Microsoft,Xbox Elite Wireless Controller Series 1,controller,2015,3,no,,pid:045e:02e3,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,USB id; model 1698; discontinued
+Sony,DualSense Wireless Controller (PS5),controller,2020,1,no,,pid:054c:0ce6,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"hid-playstation driver; BT name ""Wireless Controller""; many colours and Special Editions share the id"
+Sony,DualSense Edge Wireless Controller,controller,2023,2,no,,pid:054c:0df2,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Pro pad for PS5; replaceable sticks/back buttons
+Sony,"DualShock 4 (CUH-ZCT2, v2)",controller,2016,1,no,,pid:054c:09cc,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Wireless Controller""; widely used on PC; v1 and v2 differ only by id"
+Sony,"DualShock 4 (CUH-ZCT1, v1)",controller,2013,2,no,,pid:054c:05c4,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,original PS4 pad; older but still in use
+Sony,DualShock 3,controller,2006,3,no,,pid:054c:0268,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,old; Sixaxis family; discontinued
+Nintendo,Switch Pro Controller,controller,2017,1,no,,pid:057e:2009,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Pro Controller""; hid-nintendo driver"
+Nintendo,Joy-Con (L),controller,2017,1,no,,pid:057e:2006,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (L)""; sold as pair; Joy-Con pair virtual id 057e:2008 (joycond)"
+Nintendo,Joy-Con (R),controller,2017,1,no,,pid:057e:2007,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (R)""; right half of the pair; one picture for the pair is enough"
+Nintendo,Joy-Con Charging Grip,controller,2017,3,no,,pid:057e:200e,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,connects both halves as one pad over USB
+Nintendo,Switch 2 Pro Controller,controller,2025,2,no,,pid:057e:2069,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"Switch 2 launch accessory; BT name likely ""Pro Controller"", not verified"
+Nintendo,Switch 2 Joy-Con 2 (L),controller,2025,2,no,,pid:057e:2067,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Joy-Con 2 pair id 057e:2068; also has mouse mode
+Nintendo,Switch 2 Joy-Con 2 (R),controller,2025,2,no,,pid:057e:2066,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,right half; one picture for the pair
+Nintendo,NSO GameCube Controller (Switch 2),controller,2025,3,no,,pid:057e:2073,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Switch Online wireless GameCube pad
+Nintendo,NSO SNES Controller,controller,2019,3,no,,pid:057e:2017,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Nintendo Switch Online pad
+Nintendo,NSO N64 Controller,controller,2021,3,no,,pid:057e:2019,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Nintendo Switch Online pad
+Nintendo,NSO Sega Genesis/Mega Drive Controller,controller,2021,3,no,,pid:057e:201e,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Nintendo Switch Online pad
+Nintendo,Wii Remote (RVL-CNT-01),controller,2006,3,no,,pid:057e:0306;pid:057e:0330,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"0330 is Wii Remote Plus (RVL-CNT-01-TR); still used with Dolphin; BT name ""Nintendo RVL-CNT-01"""
+Valve,Steam Controller (2026),controller,2026,2,no,,pid:28de:1302;pid:28de:1303,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"codename Triton: 1302 USB, 1303 BLE; verify naming at release; Puck dongle ids 1304/1305 are the wireless receivers"
+Valve,Steam Controller (2015),controller,2015,3,no,,pid:28de:1142,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,1142 is the wireless dongle id; the pad itself (28de:1102 USB) not confirmed in SDL list; discontinued 2019
+Google,Stadia Controller,controller,2019,3,no,,pid:18d1:9400,from memory (SDL gamecontrollerdb / kernel xpad lists); not re-verified,Bluetooth unlock firmware exists after Stadia shutdown; discontinued
+8BitDo,Pro 2,controller,2021,1,no,,pid:2dc8:6006;pid:2dc8:6003,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6006 BT, 6003 USB; best-selling 8BitDo; ids depend on mode switch"
+8BitDo,SN30 Pro,controller,2019,2,no,,pid:2dc8:6101;pid:2dc8:6001,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6101 BT, 6001 USB; SF30 Pro BT is 2dc8:6100 (same shape, grey)"
+8BitDo,SF30 Pro,controller,2018,3,no,,pid:2dc8:6100;pid:2dc8:6000,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6100 BT, 6000 USB"
+8BitDo,Pro 3,controller,2025,2,no,,pid:2dc8:6009,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"Pro 2 successor, ids may vary per mode"
+8BitDo,Ultimate 2 Wireless / Bluetooth Controller,controller,2024,2,no,,pid:2dc8:6011;pid:2dc8:6012,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6011 Bluetooth, 6012 wireless dongle-mode id; check exact mapping"
+8BitDo,Ultimate 3-mode Controller (2.4G / Bluetooth),controller,2022,1,no,,,,the Ultimate Bluetooth/2.4G model (with charging dock) is the best-selling 8BitDo pad; ids not found in SDL header (2dc8:3106 recalled but unverified); Xbox and Switch editions exist
+8BitDo,Ultimate 3 / Ultimate 3C,controller,2025,3,no,,pid:2dc8:202f;pid:2dc8:2067,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"202f Ultimate 3, 2067 Ultimate 3C Plus"
+8BitDo,Ultimate 2C Wireless,controller,2024,3,no,,pid:2dc8:301b;pid:2dc8:301c;pid:2dc8:301d,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"301b BT, 301c 2.4G, 301d wired"
+8BitDo,M30 Bluetooth Gamepad,controller,2018,3,no,,pid:2dc8:0651,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Sega Genesis style
+8BitDo,SN30 Pro+,controller,2020,2,no,,,,"ids not in SDL header; likely shares SN30 Pro family, unverified"
+8BitDo,Lite 2 / Micro / Zero 2,controller,2021,3,no,,,,small keychain/phone pads; ids unknown
+GameSir,G8 Galileo / X2 Pro mobile controller,controller,2022,3,no,,,,"phone clip pads; mostly USB-C, G8 is wired; T4 Kaleid and Nova use BT/2.4G"
+Razer,Wolverine V2 / V3 Pro,controller,2022,3,no,,,,V3 Pro is Bluetooth/2.4G; ids not looked up; Xbox or PS licensed variants
+Razer,Kishi V2 / Kishi Ultra,controller,2021,3,no,,,,"USB-C phone/tablet controller, not Bluetooth"
+PowerA,Enhanced Wireless Controller (Switch),controller,2020,3,no,,,,cheap licensed Switch pad; Bluetooth; ids unknown
+Logitech,MX Master 3S,mouse,2022,1,no,,,,"Bluetooth LE or Bolt; BT HID pid not in Solaar descriptors.py, so left blank; best-selling premium mouse; quiet clicks, 8K DPI; ""for Mac"" variant is a colour"
+Logitech,MX Master 3,mouse,2019,1,no,,pid:046d:b023,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"Bluetooth LE or Unifying; wpid 4082; BLE name ""MX Master 3"""
+Logitech,MX Master 2S,mouse,2017,3,no,,pid:046d:b019,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4069; discontinued; still common
+Logitech,MX Master (original),mouse,2015,3,no,,pid:046d:b012,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4041; discontinued
+Logitech,MX Master 4,mouse,2025,2,no,,,,"haptic feedback; ids not found; BLE name likely ""MX Master 4"""
+Logitech,MX Anywhere 3S,mouse,2022,1,no,,,,compact travel mouse; Bluetooth LE or Bolt; id unverified
+Logitech,MX Anywhere 3,mouse,2020,2,no,,,,travel mouse; id not in Solaar descriptors.py
+Logitech,MX Vertical,mouse,2018,2,no,,pid:046d:b020;pid:046d:c08a,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"ergonomic vertical; b020 BT, c08a USB"
+Logitech,MX Ergo / MX Ergo S,mouse,2017,2,no,,,,trackball; Bluetooth or Unifying; id unverified; Ergo S 2022
+Logitech,Lift (Vertical Ergonomic Mouse),mouse,2022,2,no,,,,"small vertical mouse, Bluetooth or Bolt; left-hand version; id unverified"
+Logitech,Pebble Mouse 2 M350s,mouse,2022,2,no,,,,"slim, Bluetooth only; very popular budget mouse; M350 (2020) uses Bolt/BT"
+Logitech,Pebble M350,mouse,2020,2,no,,,,Bluetooth or 2.4G; id unverified
+Logitech,POP Mouse,mouse,2021,3,no,,,,emoji button; Bluetooth
+Logitech,Signature M650,mouse,2021,2,no,,,,Bluetooth or Bolt; L and left-handed variants
+Logitech,Ergo M575,mouse,2020,3,no,,,,trackball; Bluetooth or Unifying
+Logitech,M720 Triathlon,mouse,2015,3,no,,,,Bluetooth or Unifying; discontinued but common
+Logitech,M585 / M590 Multi-Device Silent,mouse,2017,3,no,,,,Bluetooth LE or Unifying
+Logitech,MX Keys S,keyboard,2022,1,no,,,,full size; Bluetooth or Bolt; predecessor MX Keys uses b35b; id of S unverified
+Logitech,MX Keys (original),keyboard,2019,2,no,,pid:046d:b35b,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"wpid 408A; BLE name ""MX Keys""; still common"
+Logitech,MX Keys Mini,keyboard,2021,2,no,,,,compact; Bluetooth or Bolt; id unverified
+Logitech,MX Mechanical / MX Mechanical Mini,keyboard,2022,3,no,,,,low-profile mechanical; id unverified
+Logitech,Craft Advanced Keyboard,keyboard,2017,3,no,,pid:046d:b350,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4066; crown dial; discontinued
+Logitech,K380 Multi-Device Bluetooth Keyboard,keyboard,2015,1,no,,pid:046d:b342,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,best-selling Bluetooth keyboard; Solaar notes its HID descriptor cannot be parsed; Pebble Keys 2 K380s is the 2022 successor
+Logitech,Pebble Keys 2 K380s,keyboard,2022,2,no,,,,slim Bluetooth keyboard; id unverified
+Logitech,K480 Bluetooth Multi-Device Keyboard,keyboard,2015,3,no,,,,tablet cradle keyboard; in many offices; id unverified
+Logitech,POP Keys,keyboard,2021,3,no,,,,"mechanical, emoji keys; Bluetooth"
+Logitech,Keys-To-Go 2,keyboard,2022,3,no,,,,ultra-slim Bluetooth
+Logitech,Ergo K860,keyboard,2019,3,no,,,,split ergonomic; Bluetooth or Bolt
+Logitech,Spotlight Presentation Remote,other,2017,3,no,,,,BLE presenter; pointer
+Microsoft,Surface Keyboard,keyboard,2017,3,no,,,,Bluetooth; Surface Ergonomic Keyboard 2018 is a split variant
+Microsoft,Surface Arc Mouse,mouse,2017,2,no,,,,Bluetooth LE; folds flat
+Microsoft,Modern Mobile Mouse,mouse,2020,3,no,,,,Bluetooth LE; also Surface Mobile Mouse 2018
+Microsoft,Bluetooth Ergonomic Mouse,mouse,2020,3,no,,,,Bluetooth LE
+Microsoft,Designer Compact Keyboard,keyboard,2021,3,no,,,,Bluetooth LE
+Microsoft,Bluetooth Keyboard,keyboard,2020,3,no,,,,compact Bluetooth keyboard with fingerprint option in some versions
+Keychron,K2 / K2 Pro / K2 Max,keyboard,2020,1,no,,,,75% wireless mechanical; vendor id 3434; per-model pid unknown; Keychron Link receiver 3434:d030 per hid-ids.h
+Keychron,K8 / K8 Pro / K8 Max,keyboard,2020,2,no,,,,tenkeyless wireless mechanical
+Keychron,K3 / K3 Pro / K3 Max,keyboard,2020,2,no,,,,low-profile wireless mechanical
+Keychron,K6 / K6 Pro,keyboard,2021,3,no,,,,65% wireless
+Keychron,Q1 Pro / Q1 Max,keyboard,2023,2,no,,,,QMK/VIA aluminium; Bluetooth
+Keychron,Q Pro / V Max / Lemokey L3 family,keyboard,2023,3,no,,,,various; Lemokey is sub-brand
+Keychron,M3 / M6 / M7 wireless mice,mouse,2022,3,no,,,,Bluetooth or 2.4G
+Razer,Pro Click / Pro Click Mini,mouse,2021,3,no,,,,productivity mouse; Bluetooth; Razer USB vendor 1532 per hid-ids.h
+Razer,Orochi V2,mouse,2021,3,no,,,,"small, Bluetooth or 2.4G"
+Razer,DeathAdder V3 Pro / V2 Pro,mouse,2020,2,no,,,,Bluetooth only on V2 Pro; V3 Pro 2.4G
+Razer,Basilisk V3 Pro / X HyperSpeed,mouse,2021,3,no,,,,Bluetooth/2.4G
+Razer,BlackWidow V3 Mini HyperSpeed,keyboard,2021,3,no,,,,65%; Bluetooth/2.4G
+Corsair,K100 Air Wireless,keyboard,2022,3,no,,,,Bluetooth/2.4G low profile
+Garmin,Forerunner 265,watch,2023,1,no,,,,AMOLED running watch; best-seller; 265S smaller; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Forerunner 255,watch,2022,2,no,,,,running watch; 255S/255 Music; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Forerunner 965,watch,2023,2,no,,,,premium AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Forerunner 165,watch,2024,2,no,,,,budget AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Forerunner 55,watch,2021,2,no,,,,entry running watch; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Forerunner 570 / 970,watch,2025,2,no,,,,new 2025 lineup; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Fenix 7,watch,2022,2,no,,,,multisport; 7S/7X; Pro variants; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Fenix 8,watch,2024,2,no,,,,AMOLED; 8 Pro 2025; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Epix (Gen 2) / Epix Pro,watch,2022,3,no,,,,AMOLED premium; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Venu 3 / Venu 3S,watch,2023,2,no,,,,lifestyle AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Venu Sq 2,watch,2022,3,no,,,,budget; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Vivoactive 5,watch,2023,2,no,,,,popular mid-price; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Instinct 2 / Instinct 3,watch,2022,2,no,,,,rugged; Instinct Crossover; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Lily 2,watch,2023,3,no,,,,small fashion; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Vivosmart 5,band,2022,2,no,,,,fitness band; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Vivomove Sport / Trend,watch,2022,3,no,,,,hybrid; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Enduro 2 / 3,watch,2022,3,no,,,,ultra distance; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Garmin,Venu X1,watch,2025,3,no,,,,new 2025; Garmin BLE adverts use Garmin company id 0x0087 (not verified here)
+Fossil,Gen 6,watch,2021,2,no,,,,Wear OS; Fossil exited smartwatches 2024
+Fossil,Gen 5 / Gen 5E / Gen 5 LTE,watch,2019,3,no,,,,Wear OS; discontinued
+Fossil,Hybrid HR,watch,2018,3,no,,,,no touchscreen
+Montblanc,Summit 3,watch,2022,3,yes,0x201C7C;0x89403D;0x93BED2;0xB555C4;0xC839EF;0xDEC04C,,base.csv,"Wear OS; Fast Pair entries named SUMMIT, one per colour/version"
+TAG Heuer,Connected Calibre E4 45mm,watch,2022,3,yes,0x10C3CB;0x11B981;0x198B73;0x1F1101;0x604766;0x6398DD;0x662B33;0x66DBBB;0x7AE331;0xE5440B,,base.csv,Wear OS luxury; many colour ids
+TAG Heuer,Connected Calibre E4 42mm,watch,2022,3,yes,0x28DB68;0x5FC6AB;0xDF42DE;0xFA4EB6,,base.csv,Wear OS luxury; many colour ids
+Motorola,moto watch fit,watch,2024,3,yes,0xB2E5D9,,base.csv,fitness watch
+Withings,ScanWatch 2,watch,2022,2,no,,,,"hybrid analog with ECG; ScanWatch Light, Nova 2023"
+Withings,ScanWatch Nova,watch,2023,3,no,,,,hybrid analog
+Withings,Steel HR,watch,2018,3,no,,,,hybrid; Move/Move ECG cheaper
+Withings,Move / Move ECG,watch,2021,3,no,,,,analog
+Polar,Vantage V3,watch,2023,3,no,,,,AMOLED; Pacer and Pacer Pro 2022-23; Grit X2 Pro 2022
+Polar,Pacer / Pacer Pro,watch,2022,3,no,,,,running watches
+Polar,H10 Heart Rate Sensor,other,2017,2,no,,name:Polar H10,"from memory; advert name usually ""Polar H10 <suffix>""; verify",chest strap; gold standard HR sensor; uses standard BLE Heart Rate service 0x180D
+Suunto,Race / Race S,watch,2023,3,no,,,,AMOLED sports; Vertical 2024; 9 Peak Pro 2022
+Suunto,Vertical,watch,2024,3,no,,,,solar adventure
+Casio,G-Shock Move DW-H5600,watch,2023,3,no,,,,Bluetooth fitness G-Shock; GBD-H2000 2022; GBD-200 popular
+Casio,G-Shock GBD-200 / GBD-100,watch,2019,3,no,,,,step tracker
+Whoop,Whoop 4.0,band,2021,2,no,,,,screenless band; Whoop 5.0/MG 2025
+Oura,Oura Ring Gen 3 / Gen 4,other,2021,2,no,,,,smart ring; Gen 4 2024
+Tile,Mate,tracker,2022,1,no,,uuid:0xFEED;uuid:0xFD84,"Bluetooth SIG assigned numbers (Tile Inc.); from memory, verify","no Fast Pair; Tile also works with Find My on some models; 2022 refresh, 2024 Tile Mate with Life360 branding"
+Tile,Pro,tracker,2022,2,no,,uuid:0xFEED;uuid:0xFD84,same,longer range
+Tile,Slim,tracker,2022,2,no,,uuid:0xFEED;uuid:0xFD84,same,wallet card
+Tile,Sticker,tracker,2022,3,no,,uuid:0xFEED;uuid:0xFD84,same,adhesive
+Chipolo,ONE Point,tracker,2024,2,yes,0x6EDDA5,,base.csv,Find Hub (Android) tag; ONE Spot is Apple Find My
+Chipolo,CARD Point,tracker,2024,2,yes,0xF376F1,,base.csv,wallet card Find Hub
+Chipolo,POP,tracker,2025,3,yes,0x1407F4;0x5E4A46;0x74BEB9;0xA05281;0xD68353;0xF31E34,,base.csv,one id per colour; year approximate; newer lineup
+Chipolo,LOOP,tracker,2025,3,yes,0x1FC93B;0x4E7C13;0x84978F;0xB36B82;0xD815F2;0xE9D4E4,,base.csv,one id per colour; year approximate
+Chipolo,CARD,tracker,2025,3,yes,0xED7E00,,base.csv,year approximate
+Pebblebee,Tag,tracker,2023,2,yes,0x212FF0,,base.csv,Find Hub or Find My variants
+Pebblebee,Clip,tracker,2023,2,yes,0xA8C1E1,,base.csv,rechargeable keychain
+Pebblebee,Card,tracker,2023,2,yes,0x0B3288,,base.csv,rechargeable wallet card
+Motorola,moto tag,tracker,2023,2,yes,0x3390EA;0xB4122F,,base.csv,Find Hub; two ids
+Anker eufy,SmartTrack Link,tracker,2022,3,yes,0xC591CC,,base.csv,Fast Pair entry exists; original is Apple Find My
+Anker eufy,SmartTrack Card,tracker,2022,3,yes,0x667C37,,base.csv,
+UGREEN,FineTrack / Finder Pro,tracker,2024,3,yes,0x00BFA7,,base.csv,"Find Hub; also FineTrack G, Slim G, Finder Slim Pro"
+Noise,Noise Tag 1,tracker,2024,3,yes,0x2CB24D;0x2DC6D1;0xAACACE;0xDB0327;0xDC5F8C;0xFC4FA2;0xFCE663,,base.csv,India; Find Hub; several colours
+Jio,JioTag Go,tracker,2023,3,yes,0xABC73E,,base.csv,"India; cheap tracker, Find Hub"
+boAt,boAt Tag,tracker,2024,3,yes,0x5DC04D;0xAF8CEF;0xD5B69E,,base.csv,India; Find Hub
+Satechi,FindAll Card,tracker,2023,3,yes,0x302222,,base.csv,
+Ekster,Finder Card,tracker,2023,3,yes,0x7A3EE7,,base.csv,
+Xtorm,TravelTag,tracker,2024,3,yes,0x0BAB06,,base.csv,
+Hama,Finder,tracker,2023,3,yes,0x1E5341,,base.csv,
+Scosche,FoundIT Card / Keychain / Charge,tracker,2022,3,yes,0x991C35,,base.csv,

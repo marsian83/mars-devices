@@ -1,0 +1,234 @@
+brand,product,category,year,tier,in_base,fastpair_ids,other_ids,id_source,notes
+Sony,WH-1000XM6,headphones,2025,1,yes,2AB3EF;70347B;610D7B;CC2859;0CA28F;62F690;D87C41;3DD340;DDCAE5;98CFD8;033E0A;1FB180,,base.csv,ANC flagship
+Sony,WH-1000XM5,headphones,2022,1,yes,AAD97E;803861;36153A;5C7CDC;9CB5F3;ED2964;12C287;6E1D0A;D8F3BA;D446A7;C4837A;6F40BE,,base.csv,ANC
+Sony,WH-1000XM4,headphones,2020,1,yes,058D08;CC438E;F1E726;01EEB4;47BF60;635B86;F3622C;6E0A3E;3E8690;5ED8A0;8F0679;BA2B3D,,base.csv,ANC; still very common
+Sony,WH-1000XM3,headphones,2018,2,yes,0AC95C;0BC95C;5CC90A;5CC90B;5CC90C;5CC90D;0CC95C;0DC95C,,base.csv,ANC
+Sony,WH-1000XM2,headphones,2017,3,yes,06C95C;5CC902;5CC903;5CC906;5CC907;07C95C;02C95C;03C95C,,base.csv,
+Sony,WF-1000XM5,earbuds,2023,1,yes,9AE05C;E5B4B0;676036;47ECDB;F823ED;BEBAAA;14471F;5F6FCD;8A8F23,,base.csv,ANC
+Sony,WF-1000XM4,earbuds,2021,1,yes,DBE5B1;2D7A23;C8D335;C9186B;5A2B4A;CF8E40,,base.csv,ANC
+Sony,WF-1000XM3,earbuds,2019,2,yes,3AC95C;3BC95C;5CC938;5CC939;5CC93A;5CC93B;38C95C;39C95C,,base.csv,ANC
+Sony,WF-1000X,earbuds,2017,3,yes,00C95C;01C95C;5CC900;5CC901,,base.csv,
+Sony,WH-CH720N,headphones,2023,2,yes,8ADC1B;5C4833;118B3C;CC76E0;12532D;F42FFC;44E662;7FE8B2,,base.csv,budget ANC
+Sony,WH-CH520,headphones,2023,2,yes,3086A0;FB402F;1CC3D3;C2A0D2;697D1C;0F2D16,,base.csv,budget; India best-seller
+Sony,WH-CH510,headphones,2022,3,no,,,,budget
+Sony,WH-XB910N,headphones,2022,2,yes,314A67;7D5C0E;D820EA;BDE1CC;F36A9A;CFBD10;9A9BDD,,base.csv,Extra Bass ANC
+Sony,WH-XB900N,headphones,2019,3,yes,45C95C;40C95C;41C95C;5CC940;5CC941;5CC942;5CC943;5CC944;5CC945;42C95C;43C95C;44C95C,,base.csv,
+Sony,WH-XB700,headphones,2019,3,yes,3CC95C;5CC93C;5CC93D;5CC93E;5CC93F;3DC95C;3EC95C;3FC95C,,base.csv,
+Sony,WH-H910N (h.ear),headphones,2020,3,yes,2B09D0;B0A4D9;B0BB4D;1B94F0;318AFF;1C6E77;9C888B;420ABB;728239;AD79B2;B2F7E7;831787;3436D1;B9C29B;74AC23,,base.csv,
+Sony,WH-H810 (h.ear),headphones,2020,3,yes,1597F2;BB4D49;462468;EC4A0C;DC5249;628FB8;5D8640;18A615;3E314C;68D818;59425D;DEF234;4F0ED4;99C87B;4FF54B,,base.csv,
+Sony,ULT WEAR (WH-ULT900N),headphones,2024,2,yes,005896;F12D3D;F7402F;1CFD18;E8B089;499BF0,,base.csv,ULT line ANC
+Sony,WI-1000XM2,neckband,2019,3,yes,811EF3;87D2C3;CDBD18;BE7ABE;1E955B;2FB677,,base.csv,ANC neckband
+Sony,WI-1000X,neckband,2018,3,yes,05C95C;5CC904;5CC905;5CC908;5CC909;08C95C;09C95C;04C95C,,base.csv,
+Sony,WI-C100,neckband,2022,2,yes,455B90;707599;9BE931;B7EFB0,,base.csv,budget neckband; India popular
+Sony,WI-C200,neckband,2022,3,no,,,,budget neckband
+Sony,WI-C300,neckband,2021,3,no,,,,budget neckband
+Sony,WI-C600N,neckband,2021,3,yes,10C95C;11C95C;5CC90E;5CC90F;5CC910;5CC911;5CC912;5CC913;12C95C;13C95C;0EC95C;0FC95C,,base.csv,ANC neckband
+Sony,WI-XB400,neckband,2020,3,no,,,,Extra Bass neckband
+Sony,WF-C700N,earbuds,2023,2,yes,165F3D;07A41C;E4C993;1FBB50,,base.csv,ANC
+Sony,WF-C710N,earbuds,2024,2,yes,669281;A36841;D8E382;2F2C08,,base.csv,ANC
+Sony,WF-C510,earbuds,2024,2,yes,006E9D;CC93A6;3D1A49;9A7398,,base.csv,
+Sony,WF-C500,earbuds,2022,2,yes,909541;F0E18C;82BE45;DE215D,,base.csv,
+Sony,WF-SP800N,earbuds,2021,3,yes,20A19B;80C167;5BA9B5;A88B69;8369E0;0E138D;2415BC;8F04F4;D4542D;BA6072;6A5DE4;7A7642,,base.csv,sports ANC
+Sony,WF-SP700N,earbuds,2018,3,yes,25C95C;20C95C;26C95C;21C95C;5CC91E;5CC91F;5CC920;5CC921;5CC922;5CC923;5CC924;5CC925;5CC926;5CC927;27C95C;22C95C;23C95C;24C95C;1FC95C,,base.csv,
+Sony,WF-XB700,earbuds,2020,3,no,,,,Extra Bass
+Sony,WF-H800 (h.ear),earbuds,2021,3,yes,BAD847;C69AFD;4BF7C9;7C50AE;FC52A5;4CDE44;126238;B8373F;E2F78A;CE4640;C3ED83;798CA8;4F03CD;F4CC89;6F75CC,,base.csv,
+Sony,LinkBuds S,earbuds,2022,2,yes,E06116;309D49;BC629F;9C6BC0;671DB5;41DE5C;E7596A;522296;1CFBE7;C8162A;CDA925;485CB2;7E94DF;1F181A;2515AE,,base.csv,ANC
+Sony,LinkBuds,earbuds,2022,2,yes,86A3FC;917E46;0D2602;64264A;8F2264;AA323D,,base.csv,ring-shaped open driver
+Sony,LinkBuds Fit,earbuds,2024,2,yes,DB1CDD;20D4D1;06654B;869605;615FB5;7C18F9;FC7A72;E76F1C;CCE9D5;4D9139;B841D0;42F35D;8E720E;2933B2;CEB0DF;AEE065;64565C;F46384;4FAFAE;6FEAD4,,base.csv,ANC
+Sony,LinkBuds Open,open-ear,2024,2,yes,50D858;0686A8;0140EE;474125;D8DC4F;C37F14;78D81D;593A2C;E42C3C;2F167B;FA0496;DF80A6,,base.csv,
+Sony,LinkBuds Speaker,speaker,2025,3,yes,102DAB;0BDE52,,base.csv,
+Sony,LinkBuds UC,earbuds,2024,3,yes,6133D8;BA6858,,base.csv,business
+Sony,SRS-XB100,speaker,2023,2,yes,901DE3;388CC3;988701;BF7D2F,,base.csv,compact; popular
+Sony,SRS-XB13,speaker,2020,2,yes,F5CEC7;36EFA5;3E6B5B;741594;DF4B02;FFB35B,,base.csv,compact; India popular
+Sony,SRS-XB23,speaker,2019,2,yes,6ABCC9;30D222;438188;3414EB;4A9EF6,,base.csv,
+Sony,SRS-XB33,speaker,2019,3,yes,20330C;E5B91B;91DABC;5A0DDA,,base.csv,
+Sony,SRS-XB43,speaker,2020,3,yes,20CC2C;6DC4B7;1E8B18,,base.csv,
+Sony,SRS-XE200,speaker,2022,2,yes,5E980E;6408B5;F42307;5EC677,,base.csv,
+Sony,SRS-XE300,speaker,2022,2,yes,1101E3;C6EC5F;EE98D7,,base.csv,
+Sony,SRS-XG300,speaker,2022,3,yes,72901B;1F4627,,base.csv,
+Sony,SRS-XG500,speaker,2022,3,yes,9CEFD1,,base.csv,
+Sony,SRS-XP500,speaker,2021,3,yes,FC6550,,base.csv,party speaker
+Sony,SRS-XP700,speaker,2021,3,yes,12D03B,,base.csv,party speaker
+Sony,SRS-XV500,speaker,2023,3,yes,4AAB57,,base.csv,party speaker
+Sony,SRS-XV800,speaker,2023,3,yes,C878AA,,base.csv,party speaker
+Sony,SRS-XV900,speaker,2023,3,yes,2F36AE,,base.csv,party speaker
+Sony,SRS-NB10,speaker,2021,3,yes,B29C8E;42BBA1,,base.csv,neckband speaker
+Sony,SRS-NS7,speaker,2021,3,yes,830D14,,base.csv,neckband speaker
+Sony,LSPX-S3,speaker,2019,3,yes,6E132B,,base.csv,glass sound light
+Sony,ULT FIELD 1,speaker,2024,2,yes,00FBAF;91E74F;C7B7E3;D96FDB,,base.csv,ULT line
+Sony,ULT FIELD 3,speaker,2024,2,yes,B65628;F47744;29F981,,base.csv,ULT line
+Sony,ULT FIELD 5,speaker,2025,3,yes,8AC9C6;8F421A,,base.csv,ULT line
+Sony,ULT FIELD 7,speaker,2024,3,yes,4B6CD1,,base.csv,ULT line
+Sony,ULT TOWER 9,speaker,2024,3,yes,03CCF1,,base.csv,ULT line
+Sony,ULT TOWER 9AC,speaker,2024,3,yes,D0DAA4,,base.csv,ULT line
+Sony,ULT TOWER 10,speaker,2025,3,yes,5E6C92,,base.csv,ULT line
+Sony,SRS-XB12,speaker,2018,3,no,,,,compact
+Sony,SRS-XB10,speaker,2016,3,no,,,,
+Sony,SRS-XB32,speaker,2018,3,no,,,,
+Sony,BRAVIA Theatre U,speaker,2024,3,yes,8C1706,,base.csv,neckband speaker for TV
+Sony,HT-AX7,speaker,2022,3,yes,AD0012,,base.csv,portable theatre system
+Bose,QuietComfort Ultra Headphones,headphones,2023,1,yes,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base
+Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,yes,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
+Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,yes,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC
+Bose,Ultra Open Earbuds,open-ear,2024,1,yes,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open
+Bose,QuietComfort Headphones,headphones,2023,1,no,,,,ANC; successor of QC45; no Fast Pair ID found
+Bose,QuietComfort 45,headphones,2021,1,no,,,,ANC; no ID found
+Bose,QuietComfort 35 II,headphones,2017,2,no,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)"
+Bose,Noise Cancelling Headphones 700,headphones,2019,2,yes,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
+Bose,QuietComfort Earbuds II,earbuds,2022,1,no,,,,ANC; no ID found
+Bose,QuietComfort Earbuds (2020),earbuds,2020,2,no,,,,ANC; no ID found
+Bose,QuietComfort Earbuds (2024),earbuds,2024,2,no,,,,ANC; no ID found
+Bose,Sport Earbuds,earbuds,2021,3,no,,,,no ID found
+Bose,Sport Open Earbuds,open-ear,2023,3,no,,,,no ID found
+Bose,SoundSport Free,earbuds,2018,3,no,,,,
+Bose,SoundLink Flex,speaker,2021,1,no,,,,Fast Pair ID not in base for 1st gen
+Bose,SoundLink Flex (2nd Gen),speaker,2023,1,yes,308228;6C5F61;6E7499;AA80A4,,base.csv,
+Bose,SoundLink Micro,speaker,2017,2,no,,,,
+Bose,SoundLink Micro (2nd Gen),speaker,2023,2,yes,905605;5673A2;776E66;890B06;3EBD57;F9E4E6,,base.csv,
+Bose,SoundLink Max,speaker,2023,2,yes,819069;391843,,base.csv,
+Bose,SoundLink Plus,speaker,2023,3,yes,16C653;AC7F75;134C07,,base.csv,
+Bose,SoundLink Revolve+ II,speaker,2019,2,no,,,,
+Bose,SoundLink Revolve II,speaker,2019,3,no,,,,
+Bose,SoundLink Mini II,speaker,2015,3,no,,,,
+Bose,SoundLink Color II,speaker,2017,3,no,,,,
+Bose,SoundLink Home,speaker,2024,3,no,,,,
+Sennheiser,Momentum 4 Wireless,headphones,2022,1,no,,,,ANC; 60 h; not in base; no public Fast Pair ID found
+Sennheiser,Momentum 3 Wireless,headphones,2018,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Momentum Wireless (M2 AEBT),headphones,2016,3,no,,,,
+Sennheiser,Momentum True Wireless 4,earbuds,2024,1,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Momentum True Wireless 3,earbuds,2022,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Momentum True Wireless 2,earbuds,2020,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Momentum True Wireless 1,earbuds,2019,3,no,,,,
+Sennheiser,Momentum Sport,earbuds,2022,3,no,,,,heart-rate earbuds
+Sennheiser,Accentum Wireless,headphones,2023,2,no,,,,"ANC, budget Sennheiser; not in base; no public Fast Pair ID found"
+Sennheiser,Accentum Plus Wireless,headphones,2023,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Accentum True Wireless,earbuds,2024,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,Accentum Open,earbuds,2025,3,no,,,,open earbuds
+Sennheiser,CX Plus True Wireless,earbuds,2022,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,CX True Wireless,earbuds,2021,3,no,,,,
+Sennheiser,CX 200 True Wireless,earbuds,2022,3,no,,,,
+Sennheiser,CX 400BT True Wireless,earbuds,2020,2,no,,,,; not in base; no public Fast Pair ID found
+Sennheiser,CX 120BT,neckband,2020,3,no,,,,
+Sennheiser,CX 80S,earbuds,2020,3,no,,,,
+Sennheiser,HD 450BT,headphones,2019,2,no,,,,ANC; not in base; no public Fast Pair ID found
+Sennheiser,HD 350BT,headphones,2019,2,no,,,,; not in base; no public Fast Pair ID found
+Sennheiser,HD 250BT,headphones,2019,3,no,,,,
+Sennheiser,HD 458BT,headphones,2020,3,no,,,,
+Sennheiser,HD 4.50 BTNC,headphones,2017,3,no,,,,
+Sennheiser,PXC 550-II,headphones,2019,3,no,,,,ANC business/travel
+Sennheiser,IE 100 PRO Wireless,earbuds,2021,3,no,,,,
+Shokz,OpenRun Pro 2,open-ear,2024,1,no,,,,bone conduction + air; Type-C; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenRun Pro,open-ear,2021,1,no,,,,bone conduction; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenRun,open-ear,2020,1,no,,,,bone conduction; formerly Aeropex; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenRun Mini,open-ear,2021,3,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenFit,open-ear,2023,1,no,,,,air conduction clip-on; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenFit Air,open-ear,2024,2,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenFit 2,open-ear,2025,2,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenFit Pro,open-ear,2025,3,no,,,,ANC; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenDots ONE,open-ear,2025,3,no,,,,clip-on; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenComm,open-ear,2021,3,no,,,,boom-mic business; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenComm2 (UC),open-ear,2022,3,no,,,,business headset; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenMove,open-ear,2021,2,no,,,,budget bone conduction; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenSwim,other,2020,2,no,,,,MP3 swim; no Bluetooth in original; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenSwim Pro,open-ear,2023,2,no,,,,Bluetooth + MP3 swim; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,Aeropex (AS800),open-ear,2018,2,no,,,,now OpenRun; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,Trekz Air,open-ear,2018,3,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,Trekz Titanium,open-ear,2017,3,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenRun Pro Mini,open-ear,2024,3,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Shokz,OpenSwim Lite,other,2025,3,no,,,,; formerly AfterShokz; not in base; no Fast Pair ID found
+Bang & Olufsen,Beoplay H95,headphones,2020,2,yes,28A7EE,,base.csv,ANC
+Bang & Olufsen,Beoplay H100,headphones,2024,3,yes,D4CC7B,,base.csv,
+Bang & Olufsen,Beoplay HX,headphones,2021,2,yes,30DFC2,,base.csv,ANC
+Bang & Olufsen,Beoplay H9 3rd Gen,headphones,2019,3,no,01AA91;109201,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay H9i,headphones,2018,3,no,,,,
+Bang & Olufsen,Beoplay H4,headphones,2018,3,no,04AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay H8i,headphones,2017,3,no,03AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay EX,earbuds,2022,2,yes,D6E870,,base.csv,ANC
+Bang & Olufsen,Beoplay EQ,earbuds,2021,2,yes,42E93E,,base.csv,ANC
+Bang & Olufsen,Beoplay E8 2.0,earbuds,2019,3,no,00AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay E6,earbuds,2018,3,no,05AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay Eleven,earbuds,2024,2,yes,B30621,,base.csv,
+Bang & Olufsen,Beoplay Portal,headphones,2021,3,yes,54EBCC,,base.csv,gaming headset
+Bang & Olufsen,Beosound A1 2nd Gen,speaker,2022,2,yes,2519F0,,base.csv,
+Bang & Olufsen,Beosound A1 3rd Gen,speaker,2025,3,no,,,,
+Bang & Olufsen,Beosound Explore,speaker,2022,2,yes,C40890,,base.csv,
+Bang & Olufsen,Beosound A5,speaker,2023,3,no,,,,
+Bang & Olufsen,Beosound A9,speaker,2019,3,no,,,,
+Bang & Olufsen,Beosound Balance,speaker,2022,3,no,,,,
+Bang & Olufsen,Beosound Level,speaker,2022,3,no,,,,
+Bang & Olufsen,Beolit 20,speaker,2021,3,no,,,,
+Bang & Olufsen,Beoplay P6,speaker,2016,3,no,,,,
+Bang & Olufsen,Beoplay A1,speaker,2017,3,no,,,,
+Bang & Olufsen,Beoplay Earset,earbuds,2019,3,no,02AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"listed as ""B&O Earset"""
+Bowers & Wilkins,Px8,headphones,2022,1,yes,D0101D;60EECA;834EBD,,base.csv,ANC flagship
+Bowers & Wilkins,Px7 S2,headphones,2022,1,yes,5E6871,,base.csv,ANC
+Bowers & Wilkins,Px7 S2e,headphones,2024,2,yes,BC35FD,,base.csv,
+Bowers & Wilkins,Px7 S3,headphones,2025,2,no,,,,no ID found
+Bowers & Wilkins,Px8 S2,headphones,2025,3,no,,,,no ID found
+Bowers & Wilkins,Pi8,earbuds,2024,2,yes,07AC03,,base.csv,ANC
+Bowers & Wilkins,Pi7 S2,earbuds,2023,2,yes,88AB40,,base.csv,ANC
+Bowers & Wilkins,Pi7,earbuds,2021,3,yes,D421C6,,base.csv,
+Bowers & Wilkins,Pi6,earbuds,2024,3,yes,CF7126,,base.csv,
+Bowers & Wilkins,Pi5 S2,earbuds,2023,2,yes,13EFD1,,base.csv,
+Bowers & Wilkins,Pi5,earbuds,2021,3,yes,ABCF69;592A15,,base.csv,
+Bowers & Wilkins,Pi3,earbuds,2024,3,no,,,,no ID found
+Bowers & Wilkins,PX7,headphones,2019,3,no,,,,
+Bowers & Wilkins,PX5,headphones,2019,3,no,,,,
+Technics,EAH-AZ100,earbuds,2025,2,yes,0D1488;F30A76;890EAD;3F0B45,,base.csv,ANC; also listed under Panasonic in base
+Technics,EAH-AZ80,earbuds,2023,1,yes,87B926,,base.csv,ANC
+Technics,EAH-AZ60M2,earbuds,2023,2,yes,0744B6,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Technics,EAH-AZ60,earbuds,2021,3,yes,331C32,,base.csv,
+Technics,EAH-AZ40M2,earbuds,2024,2,yes,657E27,,base.csv,
+Technics,EAH-AZ40,earbuds,2022,3,yes,5DB5A2,,base.csv,
+Technics,EAH-A800,headphones,2022,2,yes,7B23A5,,base.csv,ANC over-ear
+Panasonic,RB-M600B,headphones,2020,3,yes,E649F1;86EDA4,,base.csv,
+Panasonic,RZ-S500W,earbuds,2020,3,no,,,,ANC
+Panasonic,RZ-S300W,earbuds,2021,3,no,,,,
+Panasonic,RZ-B100WDE,earbuds,2020,3,no,,,,
+Audio-Technica,ATH-M50xBT2,headphones,2019,1,yes,75E11F;9C3997;66E913;5D7D5F;BE17EC,,base.csv,
+Audio-Technica,ATH-M20xBT,headphones,2020,2,yes,CAB6B8;B7AE32,,base.csv,
+Audio-Technica,ATH-S220BT,headphones,2020,2,yes,D55BE5;AB2263;4D1AEB;2D5784,,base.csv,
+Audio-Technica,ATH-S200BT,headphones,2017,3,no,,,,
+Audio-Technica,ATH-CC500BT,headphones,2021,3,yes,D0396B;894F5B,,base.csv,
+Audio-Technica,ATH-SQ1TW,earbuds,2020,2,yes,814845;17EBB8;4350B7;EE2831;9939BC;2415F0,,base.csv,
+Audio-Technica,ATH-SQ1TW2,earbuds,2022,2,yes,106BB3;BC5996;62648F;077D80;191FE9;DEB32F;A52801;0FAA99,,base.csv,
+Audio-Technica,ATH-SQ1TW SVN,earbuds,2020,3,yes,B136E6;D7102F,,base.csv,
+Audio-Technica,ATH-SQ1TW STB,earbuds,2021,3,yes,7ACF77;402EEA;593CB3,,base.csv,
+Audio-Technica,ATH-CKS50TW,earbuds,2020,2,yes,E6E771;4372AE;F3E8C5,,base.csv,
+Audio-Technica,ATH-CKS30TW,earbuds,2020,3,yes,6F44C7,,base.csv,
+Audio-Technica,ATH-CKS30TW+,earbuds,2021,3,yes,7B4D4C;FC5B26;8C637A;DFDDBC,,base.csv,
+Audio-Technica,ATH-CK1TW,earbuds,2019,3,yes,5ADDCB;85D294;BC53BE;02D815,,base.csv,
+Audio-Technica,ATH-SPORT5TW,earbuds,2020,3,yes,F3B448,,base.csv,
+Audio-Technica,ATH-TWX7,earbuds,2021,2,yes,5B00C9;178EC9;CA7030,,base.csv,
+Audio-Technica,ATH-TWX9,earbuds,2022,2,yes,93C258,,base.csv,
+Audio-Technica,ATH-ANC500BT,headphones,2018,3,no,,,,
+Audio-Technica,ATH-ANC900BT,headphones,2019,3,no,,,,
+Audio-Technica,ATH-M50xBT,headphones,2017,3,no,,,,
+Audio-Technica,ATH-CKS5TW,earbuds,2019,3,no,,,,
+Sonos,Ace,headphones,2024,1,yes,7001CF;69034F,,base.csv,ANC
+Sonos,Roam,speaker,2021,1,no,,,,portable; no Fast Pair ID found
+Sonos,Roam 2,speaker,2024,1,no,,,,portable
+Sonos,Move,speaker,2019,2,no,,,,portable
+Sonos,Move 2,speaker,2023,2,no,,,,
+Sonos,Era 100,speaker,2023,3,no,,,,
+Sonos,Era 300,speaker,2023,3,no,,,,
+Sonos,Arc Ultra,speaker,2024,3,no,,,,soundbar
+Master & Dynamic,MW65,headphones,2018,3,yes,003B41;413B00,,base.csv,ANC
+Master & Dynamic,MW75,headphones,2021,2,no,,,,ANC
+Master & Dynamic,MW75 Neo,headphones,2024,3,no,,,,
+Master & Dynamic,MW08,earbuds,2020,3,no,,,,ANC
+Master & Dynamic,MW09,earbuds,2023,3,no,,,,ANC
+Master & Dynamic,MW07 Plus,earbuds,2019,3,no,,,,
+Master & Dynamic,MA770,speaker,2021,3,no,,,,
+Beyerdynamic,Amiron 300,headphones,2024,3,yes,ACCBE9;296A8E,,base.csv,
+Beyerdynamic,Amiron 100,earbuds,2023,3,yes,3B7723;7C1241,,base.csv,
+Beyerdynamic,Amiron 200,earbuds,2023,3,yes,25B8F1;6D34E6,,base.csv,
+Beyerdynamic,Aventho 100,headphones,2023,3,yes,562650;43C7E2;3A7A5C,,base.csv,
+Beyerdynamic,Aventho 300,headphones,2020,3,no,,,,
+Beyerdynamic,Space,headphones,2023,2,yes,630F4A;B3ABB4;DA0F83,,base.csv,ANC
+Beyerdynamic,Space Max,headphones,2023,3,yes,27FE15;D4AB4C,,base.csv,
+Beyerdynamic,Free BYRD,earbuds,2020,3,yes,1BDFA8;A4C160,,base.csv,
+Beyerdynamic,Blue BYRD (2nd gen),earbuds,2020,3,yes,7BABCE,,base.csv,
+Beyerdynamic,Blue BYRD ANC (2nd gen),earbuds,2020,3,yes,ADD6F7,,base.csv,
+Beyerdynamic,Xelento wireless (2nd gen),earbuds,2020,3,yes,97EBED,,base.csv,
+Beyerdynamic,Lagoon ANC,headphones,2018,3,no,,,,

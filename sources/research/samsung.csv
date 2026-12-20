@@ -1,0 +1,32 @@
+brand,product,category,year,tier,in_base,fastpair_ids,other_ids,id_source,notes
+Samsung,Galaxy Buds,earbuds,2019,2,no,,,,"Original Buds; Samsung advert model codes in Momentum-Apps list are colour-level; not mapped to products here"
+Samsung,Galaxy Buds+,earbuds,2020,2,no,,,,
+Samsung,Galaxy Buds Live,earbuds,2020,2,no,,samsung:0x850116;samsung:0x101F1A;samsung:0x3F6718;samsung:0x42C519,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"Colours Black, Dark Purple (Mystic), Bronze, Red per the list; bean shape; ANC"
+Samsung,Galaxy Buds2,earbuds,2021,1,no,,samsung:0x39EA48;samsung:0xA7C62C;samsung:0x3D8F41;samsung:0x3B6D02;samsung:0xAE063C;samsung:0xEAAA17;samsung:0x2C6740;samsung:0xAE073A;samsung:0x011716,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"Colour variants as named in list (Light Purple; Bluish Silver; Gray and Black; Bluish Chrome; Gray Beige; Pure White; White and Black; Black and White; Sleek Black); ANC"
+Samsung,Galaxy Buds (original colours),earbuds,2019,2,no,,samsung:0xB8B905;samsung:0xD30704;samsung:0x859608;samsung:0x8E4503;samsung:0x9DB006,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"List names these Buds (Pure White; Black; Dark Blue; Pink; French Flag); may include Buds+ - unverified"
+Samsung,Galaxy Buds Pro,earbuds,2021,1,no,,,,ANC; no advert code found
+Samsung,Galaxy Buds2 Pro,earbuds,2022,1,no,,,,ANC; no advert code found
+Samsung,Galaxy Buds FE,earbuds,2023,2,no,,,,
+Samsung,Galaxy Buds3,earbuds,2024,1,no,,,,stem design
+Samsung,Galaxy Buds3 Pro,earbuds,2024,1,no,,,,stem design; ANC
+Samsung,Galaxy Buds Core,earbuds,2024,3,no,,,,budget; India/Asia
+Samsung,Galaxy Buds3 FE,earbuds,2025,2,no,,,,
+Samsung,Galaxy Buds4,earbuds,2026,2,no,,,,existence of Buds4/4 Pro seen in GalaxyBudsClient test files (Buds4Pro); specs unverified
+Samsung,Galaxy Buds4 Pro,earbuds,2026,1,no,,,https://github.com/ThePBone/GalaxyBudsClient,GalaxyBudsClient has Buds4Pro tests
+Samsung,Galaxy Watch4,watch,2021,2,no,,samsung:0x04;samsung:0x05;samsung:0x06;samsung:0x07;samsung:0x08;samsung:0x09;samsung:0x0A,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"1-byte watch codes: 0x04-0x09 colour/size variants, 0x0A French edition"
+Samsung,Galaxy Watch4 Classic,watch,2021,2,no,,samsung:0x01;samsung:0x02;samsung:0x03;samsung:0x0B,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"Rotating bezel"
+Samsung,Galaxy Watch5,watch,2022,2,no,,samsung:0x0C;samsung:0x11;samsung:0x12;samsung:0x13;samsung:0x14;samsung:0x17;samsung:0x18;samsung:0xE4;samsung:0xE5,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"0x0C Fox; 0xE4 Golf; 0xE5 Gold edition"
+Samsung,Galaxy Watch5 Pro,watch,2022,2,no,,samsung:0x15;samsung:0x16,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,
+Samsung,Galaxy Watch6,watch,2023,2,no,,samsung:0x1B;samsung:0x1C;samsung:0x1D;samsung:0xEC;samsung:0xEF,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"0xEC Golf; 0xEF TB edition"
+Samsung,Galaxy Watch6 Classic,watch,2023,2,no,,samsung:0x1E;samsung:0x20,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,
+Samsung,Galaxy Watch3,watch,2020,3,no,,,,
+Samsung,Galaxy Watch Active2,watch,2019,3,no,,,,
+Samsung,Galaxy Watch7,watch,2024,1,no,,,,
+Samsung,Galaxy Watch Ultra,watch,2024,2,no,,,,
+Samsung,Galaxy Watch FE,watch,2024,3,no,,,,
+Samsung,Galaxy Watch8,watch,2025,1,no,,,,
+Samsung,Galaxy Watch8 Classic,watch,2025,2,no,,,,
+Samsung,Galaxy Fit3,band,2024,3,no,,,,
+Samsung,Galaxy Ring,other,2024,2,no,,,,smart ring
+Samsung,Galaxy SmartTag2,tracker,2023,2,no,,,,
+Samsung,Galaxy SmartTag,tracker,2021,2,no,,,,
