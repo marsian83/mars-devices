@@ -99,13 +99,13 @@ oneplus-nord-buds-3,OnePlus,OnePlus Nord Buds 3,earbuds,2024,1,,0x9C66F4;0xDC23A
 oneplus-nord-buds-3r,OnePlus,OnePlus Nord Buds 3r,earbuds,2025,1,,0x25975F;0x28B22E,,base.csv,,asia-india
 realme-buds-t100,realme,realme Buds T100,earbuds,2023,1,,0x2FB6CC;0x4DB87E;0x6074E8;0xD8F4E8,,base.csv,India best-seller budget,asia-india
 realme-buds-t300,realme,realme Buds T300,earbuds,2024,1,,,,,India best-seller ANC,asia-india
-samsung-galaxy-buds-pro,Samsung,Galaxy Buds Pro,earbuds,2021,1,galaxy-buds,,,,ANC; no advert code found; kept tier 1: still widely owned,samsung
-samsung-galaxy-buds2,Samsung,Galaxy Buds2,earbuds,2021,1,galaxy-buds,,samsung:0x39EA48;samsung:0xA7C62C;samsung:0x3D8F41;samsung:0x3B6D02;samsung:0xAE063C;samsung:0xEAAA17;samsung:0x2C6740;samsung:0xAE073A;samsung:0x011716,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,Colour variants as named in list (Light Purple; Bluish Silver; Gray and Black; Bluish Chrome; Gray Beige; Pure White; White and Black; Black and White; Sleek Black); ANC; kept tier 1: still widely owned,samsung
-samsung-galaxy-buds2-pro,Samsung,Galaxy Buds2 Pro,earbuds,2022,1,galaxy-buds,,,,ANC; no advert code found,samsung
-samsung-galaxy-buds3,Samsung,Galaxy Buds3,earbuds,2024,1,galaxy-buds,,,,stem design,samsung
-samsung-galaxy-buds3-fe,Samsung,Galaxy Buds3 FE,earbuds,2025,1,galaxy-buds,,,,,samsung
-samsung-galaxy-buds3-pro,Samsung,Galaxy Buds3 Pro,earbuds,2024,1,galaxy-buds,,,,stem design; ANC,samsung
-samsung-galaxy-buds4-pro,Samsung,Galaxy Buds4 Pro,earbuds,2026,1,galaxy-buds,,,https://github.com/ThePBone/GalaxyBudsClient,GalaxyBudsClient has Buds4Pro tests,samsung
+samsung-galaxy-buds-pro,Samsung,Galaxy Buds Pro,earbuds,2021,1,galaxy-buds,,samsung:0x012A;samsung:0x012B;samsung:0x012C;samsung:0x012D,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x012A Black; 0x012B Silver; 0x012C Violet; 0x012D White; ANC; kept tier 1: still widely owned,samsung
+samsung-galaxy-buds2,Samsung,Galaxy Buds2,earbuds,2021,1,galaxy-buds,,samsung:0x0139;samsung:0x013A;samsung:0x013B;samsung:0x013C;samsung:0x013D;samsung:0x013E;samsung:0x013F;samsung:0x0140;samsung:0x0141,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0139 White; 0x013A Black; 0x013B Yellow (unreleased); 0x013C Green; 0x013D Violet; 0x013E Thom Browne; 0x013F Maison Kitsune; 0x0140 Absolute Black; 0x0141 Grey; ANC; kept tier 1: still widely owned,samsung
+samsung-galaxy-buds2-pro,Samsung,Galaxy Buds2 Pro,earbuds,2022,1,galaxy-buds,,samsung:0x0145;samsung:0x0146;samsung:0x0147;samsung:0x0148,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0145 unnamed (read as grey); 0x0146 Grey; 0x0147 White; 0x0148 Violet; ANC,samsung
+samsung-galaxy-buds3,Samsung,Galaxy Buds3,earbuds,2024,1,galaxy-buds,,samsung:0x014D;samsung:0x014E,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x014D Silver; 0x014E White; stem design,samsung
+samsung-galaxy-buds3-fe,Samsung,Galaxy Buds3 FE,earbuds,2025,1,galaxy-buds,,samsung:0x015B;samsung:0x015C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x015B Silver; 0x015C White,samsung
+samsung-galaxy-buds3-pro,Samsung,Galaxy Buds3 Pro,earbuds,2024,1,galaxy-buds,,samsung:0x0154;samsung:0x0155,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0154 Silver; 0x0155 White; stem design; ANC,samsung
+samsung-galaxy-buds4-pro,Samsung,Galaxy Buds4 Pro,earbuds,2026,1,galaxy-buds,,samsung:0x0167;samsung:0x0168;samsung:0x0169,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0167 Black; 0x0168 White; 0x0169 Apricot,samsung
 samsung-galaxy-watch7,Samsung,Galaxy Watch7,watch,2024,1,,,,,kept tier 1: still widely owned,samsung
 samsung-galaxy-watch8,Samsung,Galaxy Watch8,watch,2025,1,,,,,,samsung
 sennheiser-momentum-4-wireless,Sennheiser,Momentum 4 Wireless,headphones,2022,1,,,,,ANC; 60 h; not in base; no public Fast Pair ID found,premium-audio
@@ -445,22 +445,21 @@ redmi-buds-5a,Redmi,Redmi Buds 5A,earbuds,2024,2,,0x0E2818;0x11CCFF;0x71C275;0xE
 redmi-buds-6-active,Redmi,Redmi Buds 6 Active,earbuds,2024,2,,0x16A28E;0x3A76A0;0x7F4AE2;0xD1040B,,base.csv,India budget,asia-india
 redmi-buds-6-play,Redmi,Redmi Buds 6 Play,earbuds,2024,2,,0x6D06EA;0xCB12DB;0xD8B8EA;0xFB9B72,,base.csv,India budget,asia-india
 redmi-buds-6-pro,Redmi,Redmi Buds 6 Pro,earbuds,2024,2,,0xA45154;0xA4D4F5;0xB69E7B,,base.csv,ANC,asia-india
-samsung-galaxy-buds,Samsung,Galaxy Buds,earbuds,2019,2,galaxy-buds,,,,Original Buds; Samsung advert model codes in Momentum-Apps list are colour-level; not mapped to products here,samsung
-samsung-galaxy-buds-original-colours,Samsung,Galaxy Buds (original colours),earbuds,2019,2,galaxy-buds,,samsung:0xB8B905;samsung:0xD30704;samsung:0x859608;samsung:0x8E4503;samsung:0x9DB006,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,List names these Buds (Pure White; Black; Dark Blue; Pink; French Flag); may include Buds+ - unverified,samsung
-samsung-galaxy-buds-fe,Samsung,Galaxy Buds FE,earbuds,2023,2,galaxy-buds,,,,,samsung
-samsung-galaxy-buds-live,Samsung,Galaxy Buds Live,earbuds,2020,2,galaxy-buds,,samsung:0x850116;samsung:0x101F1A;samsung:0x3F6718;samsung:0x42C519,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"Colours Black, Dark Purple (Mystic), Bronze, Red per the list; bean shape; ANC",samsung
-samsung-galaxy-buds-plus,Samsung,Galaxy Buds+,earbuds,2020,2,galaxy-buds,,,,,samsung
-samsung-galaxy-buds4,Samsung,Galaxy Buds4,earbuds,2026,2,galaxy-buds,,,,existence of Buds4/4 Pro seen in GalaxyBudsClient test files (Buds4Pro); specs unverified,samsung
+samsung-galaxy-buds,Samsung,Galaxy Buds,earbuds,2019,2,galaxy-buds,,samsung:0x0101,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,Original Buds; one id for every colour,samsung
+samsung-galaxy-buds-fe,Samsung,Galaxy Buds FE,earbuds,2023,2,galaxy-buds,,samsung:0x014A;samsung:0x014B,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x014A Graphite; 0x014B White,samsung
+samsung-galaxy-buds-live,Samsung,Galaxy Buds Live,earbuds,2020,2,galaxy-buds,,samsung:0x0116;samsung:0x0117;samsung:0x0118;samsung:0x0119;samsung:0x011A;samsung:0x011B;samsung:0x011C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0116 Black; 0x0117 White; 0x0118 Bronze; 0x0119 Red; 0x011A Blue; 0x011B Thom Browne; 0x011C Grey; bean shape; ANC,samsung
+samsung-galaxy-buds-plus,Samsung,Galaxy Buds+,earbuds,2020,2,galaxy-buds,,samsung:0x0102;samsung:0x0103;samsung:0x0104;samsung:0x0105;samsung:0x0106;samsung:0x0107;samsung:0x0108;samsung:0x0109;samsung:0x010A,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0102 Blue; 0x0103 Pink; 0x0104 Black; 0x0105 White; 0x0106 Thom Browne; 0x0107 Red; 0x0108 Deep Blue; 0x0109 Olympic (unreleased); 0x010A Purple,samsung
+samsung-galaxy-buds4,Samsung,Galaxy Buds4,earbuds,2026,2,galaxy-buds,,samsung:0x0163;samsung:0x0164,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0163 Black; 0x0164 White; specs unverified,samsung
 samsung-galaxy-ring,Samsung,Galaxy Ring,other,2024,2,,,,,smart ring,samsung
 samsung-galaxy-smarttag,Samsung,Galaxy SmartTag,tracker,2021,2,,,,,,samsung
 samsung-galaxy-smarttag2,Samsung,Galaxy SmartTag2,tracker,2023,2,,,,,,samsung
 samsung-galaxy-watch-ultra,Samsung,Galaxy Watch Ultra,watch,2024,2,,,,,,samsung
-samsung-galaxy-watch4,Samsung,Galaxy Watch4,watch,2021,2,,,samsung:0x04;samsung:0x05;samsung:0x06;samsung:0x07;samsung:0x08;samsung:0x09;samsung:0x0A,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,"1-byte watch codes: 0x04-0x09 colour/size variants, 0x0A French edition",samsung
-samsung-galaxy-watch4-classic,Samsung,Galaxy Watch4 Classic,watch,2021,2,,,samsung:0x01;samsung:0x02;samsung:0x03;samsung:0x0B,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,Rotating bezel,samsung
-samsung-galaxy-watch5,Samsung,Galaxy Watch5,watch,2022,2,,,samsung:0x0C;samsung:0x11;samsung:0x12;samsung:0x13;samsung:0x14;samsung:0x17;samsung:0x18;samsung:0xE4;samsung:0xE5,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,0x0C Fox; 0xE4 Golf; 0xE5 Gold edition,samsung
-samsung-galaxy-watch5-pro,Samsung,Galaxy Watch5 Pro,watch,2022,2,,,samsung:0x15;samsung:0x16,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,,samsung
-samsung-galaxy-watch6,Samsung,Galaxy Watch6,watch,2023,2,,,samsung:0x1B;samsung:0x1C;samsung:0x1D;samsung:0xEC;samsung:0xEF,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,0xEC Golf; 0xEF TB edition,samsung
-samsung-galaxy-watch6-classic,Samsung,Galaxy Watch6 Classic,watch,2023,2,,,samsung:0x1E;samsung:0x20,https://raw.githubusercontent.com/Next-Flip/Momentum-Apps/dev/ble_spam/protocols/easysetup.c,,samsung
+samsung-galaxy-watch4,Samsung,Galaxy Watch4,watch,2021,2,,,,,,samsung
+samsung-galaxy-watch4-classic,Samsung,Galaxy Watch4 Classic,watch,2021,2,,,,,Rotating bezel,samsung
+samsung-galaxy-watch5,Samsung,Galaxy Watch5,watch,2022,2,,,,,,samsung
+samsung-galaxy-watch5-pro,Samsung,Galaxy Watch5 Pro,watch,2022,2,,,,,,samsung
+samsung-galaxy-watch6,Samsung,Galaxy Watch6,watch,2023,2,,,,,,samsung
+samsung-galaxy-watch6-classic,Samsung,Galaxy Watch6 Classic,watch,2023,2,,,,,,samsung
 samsung-galaxy-watch8-classic,Samsung,Galaxy Watch8 Classic,watch,2025,2,,,,,,samsung
 sennheiser-accentum-plus-wireless,Sennheiser,Accentum Plus Wireless,headphones,2023,2,,,,,ANC; not in base; no public Fast Pair ID found,premium-audio
 sennheiser-accentum-wireless,Sennheiser,Accentum Wireless,headphones,2023,2,,,,,"ANC, budget Sennheiser; not in base; no public Fast Pair ID found",premium-audio
@@ -982,7 +981,7 @@ redmi-buds-6,Redmi,Redmi Buds 6,earbuds,2024,3,,0x33EB40;0x92BCEB;0xC336A1,,base
 redmi-buds-6-basic,Redmi,Redmi Buds 6 Basic,earbuds,2024,3,,0x0DC039;0x56F1A1;0x583F90;0x7E4021,,base.csv,,asia-india
 redmi-buds-6-lite,Redmi,Redmi Buds 6 Lite,earbuds,2024,3,,0x1F9924;0x695519;0x92E10C;0xBD8E97,,base.csv,,asia-india
 redmi-earbuds-2c,Redmi,Redmi Earbuds 2C,earbuds,2020,3,,,,,India budget,asia-india
-samsung-galaxy-buds-core,Samsung,Galaxy Buds Core,earbuds,2024,3,galaxy-buds,,,,budget; India/Asia,samsung
+samsung-galaxy-buds-core,Samsung,Galaxy Buds Core,earbuds,2024,3,galaxy-buds,,samsung:0x0142;samsung:0x0143,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0142 Onyx; 0x0143 White; budget; India/Asia,samsung
 samsung-galaxy-fit3,Samsung,Galaxy Fit3,band,2024,3,,,,,,samsung
 samsung-galaxy-watch-active2,Samsung,Galaxy Watch Active2,watch,2019,3,,,,,,samsung
 samsung-galaxy-watch-fe,Samsung,Galaxy Watch FE,watch,2024,3,,,,,,samsung
