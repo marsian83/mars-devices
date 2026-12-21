@@ -1,7 +1,7 @@
-brand,categories,extension,protocol
-Samsung,earbuds,galaxy-buds,https://github.com/timschneeb/GalaxyBudsClient
-Apple,earbuds;headphones,airpods,https://github.com/kavishdevar/librepods
-Beats,earbuds;headphones;neckband,airpods,https://github.com/kavishdevar/librepods
-Sony,earbuds;headphones;neckband;open-ear,sony-headphones,https://codeberg.org/Freeyourgadget/Gadgetbridge
-Nothing,earbuds;headphones;open-ear;neckband,nothing-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge
-Anker Soundcore,earbuds;headphones;open-ear,soundcore,https://codeberg.org/Freeyourgadget/Gadgetbridge
+brand,categories,extension,protocol,built
+Samsung,earbuds,galaxy-buds,https://github.com/timschneeb/GalaxyBudsClient,samsung-galaxy-buds-fe;samsung-galaxy-buds2;samsung-galaxy-buds2-pro;samsung-galaxy-buds3-pro;samsung-galaxy-buds4;samsung-galaxy-buds4-pro
+Apple,earbuds;headphones,airpods,https://github.com/kavishdevar/librepods,no
+Beats,earbuds;headphones;neckband,airpods,https://github.com/kavishdevar/librepods,no
+Sony,earbuds;headphones;neckband;open-ear,sony-headphones,https://codeberg.org/Freeyourgadget/Gadgetbridge,no
+Nothing,earbuds;headphones;open-ear;neckband,nothing-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge,no
+Anker Soundcore,earbuds;headphones;open-ear,soundcore,https://codeberg.org/Freeyourgadget/Gadgetbridge,no

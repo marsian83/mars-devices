@@ -178,9 +178,23 @@ def assign_extensions(rows):
 UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid"}
 
 
+def built_extensions():
+    rules = csv.DictReader(open(os.path.join(SOURCES, "extensions.csv"), newline=""))
+    return {rule["extension"]: rule["built"] for rule in rules if rule["built"] != "no"}
+
+
+def built_for(row, built):
+    products = built.get(row["extension"])
+    if products is None:
+        return False
+    return products == "yes" or row["id"] in products.split(";")
+
+
 def write_index(rows):
     brands = sorted({r["brand"] for r in rows})
     categories = sorted({r["category"] for r in rows})
+    built = built_extensions()
+    rows = [dict(r, extension=r["extension"] if built_for(r, built) else "") for r in rows]
     extensions = sorted({r["extension"] for r in rows if r["extension"]})
     products, keys, clashes = [], {}, []
     for n, row in enumerate(rows):
@@ -216,4 +230,5 @@ def write_index(rows):
           f"{count} keys", file=sys.stderr)
 
 
-main()
+if __name__ == "__main__":
+    main()

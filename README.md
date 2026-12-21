@@ -4,7 +4,7 @@
 
 **Which Bluetooth accessory just connected, and how it tells you who it is.**
 
-![Devices](https://img.shields.io/badge/devices-1783-c2562a)
+![Devices](https://img.shields.io/badge/devices-1782-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 </div>
@@ -37,7 +37,7 @@ The `other_ids` schemes:
 | Scheme | Meaning |
 |---|---|
 | `apple:0x2014` | Apple and Beats proximity pairing model number |
-| `samsung:0x850116` | Samsung manufacturer data model code (company 0x0075) |
+| `samsung:0x0167` | Galaxy Buds model and colour ID, 16 bits, big-endian as the buds send it in service data `a7a473e9-19c6-491b-aea6-7ea92b8f043a` and in Samsung manufacturer data (company 0x0075) |
 | `pid:054c:0ce6` | USB or Bluetooth vendor and product ID |
 | `uuid:0xFEED` | A service UUID it advertises, shared by a whole brand |
 | `name:...` | A Bluetooth name pattern |
@@ -71,7 +71,7 @@ its category.
 and test entries taken out. `sources/research/` holds one file per brand group, put together
 from best seller lists, market share reports, review sites and open source projects that read
 these adverts. `sources/extensions.csv` says which brands and categories each extension
-covers, with the open source project that documents the protocol. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
+covers, with the open source project that documents the protocol, and whether Mars has built it yet (`yes`, `no`, or the product ids it supports so far): `index.json` names an extension only on products it supports, so an app never offers one that doesn't exist. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
 follow what people own, so an older model that is still everywhere stays in tier 1.
 
 Rebuild the list and the index after changing a source:
@@ -82,8 +82,8 @@ python3 tools/build.py
 
 ## Help fill it in
 
-Many popular devices still have no ID here, among them most Galaxy Buds, Sennheiser, Shokz
-and Huawei. If you have one, a pull request with the ID and how you read it is very welcome.
+Many popular devices still have no ID here, among them Sennheiser, Shokz and Huawei. If you
+have one, a pull request with the ID and how you read it is very welcome.
 Release years were mostly filled in from memory and are worth checking too.
 
 ## Licence
