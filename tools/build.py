@@ -150,9 +150,17 @@ def assign_ids(rows):
         for row in csv.DictReader(open(old, newline="")):
             if row.get("id"):
                 known[(row["brand"], row["product"])] = row["id"]
+    kept = os.path.join(SOURCES, "ids.csv")
+    if os.path.exists(kept):
+        for row in csv.DictReader(open(kept, newline="")):
+            known[(row["brand"], row["product"])] = row["id"]
     taken = set(known.values())
     for row in rows:
         row["id"] = known.get((row["brand"], row["product"]), "")
+    given = [row["id"] for row in rows if row["id"]]
+    twice = sorted({i for i in given if given.count(i) > 1})
+    if twice:
+        sys.exit(f"ids given to two products: {', '.join(twice)}")
     for row in rows:
         if row["id"]:
             continue
@@ -179,23 +187,48 @@ UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid"}
 
 
 def built_extensions():
-    rules = csv.DictReader(open(os.path.join(SOURCES, "extensions.csv"), newline=""))
-    return {rule["extension"]: rule["built"] for rule in rules if rule["built"] != "no"}
+    built = {}
+    for rule in csv.DictReader(open(os.path.join(SOURCES, "extensions.csv"), newline="")):
+        if rule["built"] != "no":
+            products = built.setdefault((rule["brand"], rule["extension"]), set())
+            products.update(i.strip() for i in rule["built"].split(";"))
+    return built
 
 
 def built_for(row, built):
-    products = built.get(row["extension"])
-    if products is None:
-        return False
-    return products == "yes" or row["id"] in products.split(";")
+    products = built.get((row["brand"], row["extension"]), ())
+    return "yes" in products or row["id"] in products
+
+
+def service_rules():
+    rules = csv.DictReader(open(os.path.join(SOURCES, "extensions.csv"), newline=""))
+    found = [(uuid.strip().lower(), rule)
+             for rule in rules if rule["built"] != "no" and rule.get("listed_only") != "yes"
+             for uuid in rule["services"].split(";") if uuid.strip()]
+    uuids = [uuid for uuid, _ in found]
+    twice = sorted({uuid for uuid in uuids if uuids.count(uuid) > 1})
+    if twice:
+        sys.exit(f"services listed twice: {', '.join(twice)}")
+    return found
+
+
+def service_lines(services, brands, categories, extensions):
+    lines = []
+    for uuid, rule in services:
+        kinds = [kind for kind in rule["categories"].split(";") if kind in categories]
+        lines.append([uuid, brands.index(rule["brand"]), extensions.index(rule["extension"]),
+                      [categories.index(kind) for kind in kinds]])
+    return lines
 
 
 def write_index(rows):
-    brands = sorted({r["brand"] for r in rows})
+    services = service_rules()
+    brands = sorted({r["brand"] for r in rows} | {rule["brand"] for _, rule in services})
     categories = sorted({r["category"] for r in rows})
     built = built_extensions()
     rows = [dict(r, extension=r["extension"] if built_for(r, built) else "") for r in rows]
-    extensions = sorted({r["extension"] for r in rows if r["extension"]})
+    extensions = sorted({r["extension"] for r in rows if r["extension"]} |
+                        {rule["extension"] for _, rule in services})
     products, keys, clashes = [], {}, []
     for n, row in enumerate(rows):
         products.append([row["id"], brands.index(row["brand"]), row["product"],
@@ -219,6 +252,7 @@ def write_index(rows):
     index = {"version": 1, "brands": brands, "categories": categories, "extensions": extensions,
              "fields": ["id", "brand", "name", "category", "tier", "extension", "picture"],
              "products": products,
+             "services": service_lines(services, brands, categories, extensions),
              "keys": {s: dict(sorted(v.items())) for s, v in sorted(keys.items())}}
     data = json.dumps(index, separators=(",", ":"), ensure_ascii=False).encode()
     with open(os.path.join(ROOT, "index.json"), "wb") as f:

@@ -34,15 +34,15 @@ boat-airdopes-131,boAt,boAt Airdopes 131,earbuds,2020,1,,,,,India top seller,asi
 boat-airdopes-141,boAt,boAt Airdopes 141,earbuds,2021,1,,,,,India top seller,asia-india
 boat-rockerz-255-pro-plus,boAt,boAt Rockerz 255 Pro+,neckband,2021,1,,0xB1D058;0xCFF121,,base.csv,India top seller neckband,asia-india
 boat-rockerz-450,boAt,boAt Rockerz 450,headphones,2019,1,,,,,India top selling headphones,asia-india
-bose-quietcomfort-45,Bose,QuietComfort 45,headphones,2021,1,,,,,ANC; no ID found; kept tier 1: still widely owned,premium-audio
-bose-quietcomfort-earbuds-ii,Bose,QuietComfort Earbuds II,earbuds,2022,1,,,,,ANC; no ID found,premium-audio
-bose-quietcomfort-headphones,Bose,QuietComfort Headphones,headphones,2023,1,,,,,ANC; successor of QC45; no Fast Pair ID found,premium-audio
-bose-quietcomfort-headphones-2nd-gen,Bose,QuietComfort Headphones (2nd Gen),headphones,2025,1,,,,https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth,,tier-check
-bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
-bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base,premium-audio
+bose-quietcomfort-45,Bose,QuietComfort 45,headphones,2021,1,bose-audio,,,,ANC; no ID found; kept tier 1: still widely owned,premium-audio
+bose-quietcomfort-earbuds-ii,Bose,QuietComfort Earbuds II,earbuds,2022,1,bose-audio,,,,ANC; no ID found,premium-audio
+bose-quietcomfort-headphones,Bose,QuietComfort Headphones,headphones,2023,1,bose-audio,,,,ANC; successor of QC45; no Fast Pair ID found,premium-audio
+bose-quietcomfort-headphones-2nd-gen,Bose,QuietComfort Headphones (2nd Gen),headphones,2025,1,bose-audio,,,https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth,,tier-check
+bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,bose-audio,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
+bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,bose-audio,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base,premium-audio
 bose-soundlink-flex,Bose,SoundLink Flex,speaker,2021,1,,,,,Fast Pair ID not in base for 1st gen; kept tier 1: still widely owned,premium-audio
 bose-soundlink-flex-2nd-gen,Bose,SoundLink Flex (2nd Gen),speaker,2023,1,,308228;6C5F61;6E7499;AA80A4,,base.csv,,premium-audio
-bose-ultra-open-earbuds,Bose,Ultra Open Earbuds,open-ear,2024,1,,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open,premium-audio
+bose-ultra-open-earbuds,Bose,Ultra Open Earbuds,open-ear,2024,1,bose-audio,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open,premium-audio
 bowers-wilkins-px7-s2,Bowers & Wilkins,Px7 S2,headphones,2022,1,,5E6871,,base.csv,ANC,premium-audio
 bowers-wilkins-px8,Bowers & Wilkins,Px8,headphones,2022,1,,D0101D;60EECA;834EBD,,base.csv,ANC flagship,premium-audio
 fitbit-charge-5,Fitbit,Charge 5,band,2021,1,,0xF40D8E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
@@ -54,8 +54,8 @@ google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,earbuds,2024,1,,0xC55C79;0xFB19E
 google-pixel-watch-3,Google,Pixel Watch 3,watch,2024,1,,0xC030AA;0xA08A64;0x6BDB2D;0x7BEFA9;0xB1D227;0x2C99ED;0xB7DB48;0x4D4FA4;0xE329F2;0xD934F1;0x1E76CE;0x695D58;0x13D425;0x052038,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
 google-pixel-watch-4,Google,Pixel Watch 4,watch,2025,1,,0x455E34;0x0B97BD;0xE1770F;0xCC5C3C;0xF1D441;0xD1D1E3;0x0C79B0;0xDDDB83;0xADEE2F;0x8F2137;0x651110;0xE53DD0;0x252A97;0x6FEBFF,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 huawei-band-9,Huawei,Band 9,band,2024,1,,,,,,asia-india
-huawei-freebuds-pro-3,Huawei,FreeBuds Pro 3,earbuds,2023,1,,,,,ANC,asia-india
-huawei-freeclip,Huawei,FreeClip,open-ear,2023,1,,,,,clip open-ear,asia-india
+huawei-freebuds-pro-3,Huawei,FreeBuds Pro 3,earbuds,2023,1,huawei-audio,,,,ANC,asia-india
+huawei-freeclip,Huawei,FreeClip,open-ear,2023,1,huawei-audio,,,,clip open-ear,asia-india
 huawei-watch-gt-4,Huawei,Watch GT 4,watch,2023,1,,,,,kept tier 1: still widely owned,asia-india
 huawei-watch-gt-5,Huawei,Watch GT 5,watch,2024,1,,,,,,asia-india
 jabra-elite-3,Jabra,Elite 3,earbuds,2022,1,,0xEABD5E;0x95E790;0xC65C51;0xE829FB,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,best-seller,mainstream-audio
@@ -76,17 +76,17 @@ logitech-mx-master-3,Logitech,MX Master 3,mouse,2019,1,,,pid:046d:b023,https://r
 logitech-mx-master-3s,Logitech,MX Master 3S,mouse,2022,1,,,,,"Bluetooth LE or Bolt; BT HID pid not in Solaar descriptors.py, so left blank; best-selling premium mouse; quiet clicks, 8K DPI; ""for Mac"" variant is a colour",non-audio
 logitech-mx-master-4,Logitech,MX Master 4,mouse,2025,1,,,,,"haptic feedback; ids not found; BLE name likely ""MX Master 4""",non-audio
 logitech-pebble-keys-2-k380s,Logitech,Pebble Keys 2 K380s,keyboard,2022,1,,,,,slim Bluetooth keyboard; id unverified,non-audio
-marshall-emberton-ii,Marshall,Emberton II,speaker,2022,1,,0x15AE46,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
-marshall-emberton-iii,Marshall,Emberton III,speaker,2024,1,,0x0A4DB9;0x125663;0x3D0AFC;0x55CFB9;0x60485F;0x69D5A3;0x73F608;0x79B799;0x7B7525;0x81BF08;0x89B946;0x917A54;0x9E2DCF;0xA2DA8B;0xBFC135;0xBFE058;0xC598DB;0xCC3F08;0xCDF233;0xE92390;0xEB8048;0xF98405,,,,mainstream-audio
-marshall-major-v,Marshall,Major V,headphones,2024,1,,0x0B3F9F;0xE6032D;0x0614B8;0xEB9C59;0x6A2F1D;0xC511D8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-emberton-ii,Marshall,Emberton II,speaker,2022,1,marshall,0x15AE46,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
+marshall-emberton-iii,Marshall,Emberton III,speaker,2024,1,marshall,0x0A4DB9;0x125663;0x3D0AFC;0x55CFB9;0x60485F;0x69D5A3;0x73F608;0x79B799;0x7B7525;0x81BF08;0x89B946;0x917A54;0x9E2DCF;0xA2DA8B;0xBFC135;0xBFE058;0xC598DB;0xCC3F08;0xCDF233;0xE92390;0xEB8048;0xF98405,,,,mainstream-audio
+marshall-major-v,Marshall,Major V,headphones,2024,1,marshall,0x0B3F9F;0xE6032D;0x0614B8;0xEB9C59;0x6A2F1D;0xC511D8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 microsoft-xbox-wireless-controller-series-x-s-model-1914,Microsoft,"Xbox Wireless Controller (Series X|S, model 1914)",controller,2020,1,,,pid:045e:0b13;pid:045e:0b12,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b13 is the Bluetooth LE id, 0b12 USB; the default Xbox pad on PC; also sold as Xbox Wireless Controller Series 2 colours/Special Editions",non-audio
 nintendo-joy-con-l,Nintendo,Joy-Con (L),controller,2017,1,,,pid:057e:2006,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (L)""; sold as pair; Joy-Con pair virtual id 057e:2008 (joycond)",non-audio
 nintendo-joy-con-r,Nintendo,Joy-Con (R),controller,2017,1,,,pid:057e:2007,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (R)""; right half of the pair; one picture for the pair is enough",non-audio
 nintendo-switch-pro-controller,Nintendo,Switch Pro Controller,controller,2017,1,,,pid:057e:2009,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Pro Controller""; hid-nintendo driver",non-audio
 noise-buds-vs104,Noise,Noise Buds VS104,earbuds,2021,1,,,,,India top seller,asia-india
 nothing-cmf-buds-2a,Nothing,CMF Buds 2a,earbuds,2025,1,nothing-audio,0x509CAE;0x70F8E3;0xED5412,,base.csv,,asia-india
-nothing-cmf-buds-pro-2,Nothing,CMF Buds Pro 2,earbuds,2024,1,nothing-audio,0x0F1A4F;0x1253C0;0x2B353E;0x2F45F5;0xA7B220;0xCA36A6;0xE1BE45;0xF29566,,base.csv,India best-seller,asia-india
-nothing-cmf-headphone-pro,Nothing,CMF Headphone Pro,headphones,2025,1,nothing-audio,,,,,asia-india
+nothing-cmf-buds-pro-2,Nothing,CMF Buds Pro 2,earbuds,2024,1,nothing-audio,0x0F1A4F;0x1253C0;0x2B353E;0x2F45F5;0xA7B220;0xCA36A6;0xE1BE45;0xF29566;0xF51D3D;0xA544CE;0x9EAC04;0x1D07D4;0x53BFE6;0x072714,,base.csv; ear-web and Gadgetbridge Nothing tables,India best-seller,asia-india
+nothing-cmf-headphone-pro,Nothing,CMF Headphone Pro,headphones,2025,1,nothing-audio,0x1EFB39;0x563DA5;0x73C9EB,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as 24211,asia-india
 nothing-ear,Nothing,Nothing Ear,earbuds,2024,1,nothing-audio,0xA20444;0xFEB1C7,,base.csv,Ear (2024),asia-india
 nothing-ear-1,Nothing,Nothing Ear (1),earbuds,2021,1,nothing-audio,0x31D53D;0x624011,,base.csv,kept tier 1: still widely owned,asia-india
 nothing-ear-2,Nothing,Nothing Ear (2),earbuds,2023,1,nothing-audio,0xACC520;0xDEE8C0,,base.csv,Ear (2); kept tier 1: still widely owned,asia-india
@@ -210,11 +210,11 @@ boat-stone-352,boAt,boAt Stone 352,speaker,2020,2,,,,,India,asia-india
 boat-wave-call,boAt,boAt Wave Call,watch,2022,2,,,,,,asia-india
 boat-xtend,boAt,boAt Xtend,watch,2021,2,,,,,India,asia-india
 boat-nirvana-ivy,boAt,Nirvana Ivy,earbuds,,2,,0x586F0E,,fast-pair-models.csv,,base
-bose-noise-cancelling-headphones-700,Bose,Noise Cancelling Headphones 700,headphones,2019,2,,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
-bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)",premium-audio
-bose-quietcomfort-earbuds-2020,Bose,QuietComfort Earbuds (2020),earbuds,2020,2,,,,,ANC; no ID found,premium-audio
-bose-quietcomfort-earbuds-2024,Bose,QuietComfort Earbuds (2024),earbuds,2024,2,,,,,ANC; no ID found,premium-audio
-bose-quietcomfort-ultra-earbuds-2nd-gen,Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC,premium-audio
+bose-noise-cancelling-headphones-700,Bose,Noise Cancelling Headphones 700,headphones,2019,2,bose-audio,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
+bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,bose-audio,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)",premium-audio
+bose-quietcomfort-earbuds-2020,Bose,QuietComfort Earbuds (2020),earbuds,2020,2,bose-audio,,,,ANC; no ID found,premium-audio
+bose-quietcomfort-earbuds-2024,Bose,QuietComfort Earbuds (2024),earbuds,2024,2,bose-audio,,,,ANC; no ID found,premium-audio
+bose-quietcomfort-ultra-earbuds-2nd-gen,Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,bose-audio,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC,premium-audio
 bose-soundlink-max,Bose,SoundLink Max,speaker,2023,2,,819069;391843,,base.csv,,premium-audio
 bose-soundlink-micro,Bose,SoundLink Micro,speaker,2017,2,,,,,,premium-audio
 bose-soundlink-micro-2nd-gen,Bose,SoundLink Micro (2nd Gen),speaker,2023,2,,905605;5673A2;776E66;890B06;3EBD57;F9E4E6,,base.csv,,premium-audio
@@ -267,21 +267,21 @@ google-pixel-buds-2a,Google,Pixel Buds 2a,earbuds,2025,2,,,,,ID not in base,main
 google-pixel-buds-a-series,Google,Pixel Buds A-Series,earbuds,2021,2,,0x8B66AB;0x718C17;0x68C229;0x3E7540,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 google-pixel-watch,Google,Pixel Watch,watch,2022,2,,0x90613C;0x21CE29;0x4D1789;0x7DE285;0x637582;0x28EF82;0x6ED784;0xD48C2E;0xBAA5F2,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 google-pixel-watch-2,Google,Pixel Watch 2,watch,2023,2,,0x558C12;0xCBCB44;0x56D370;0xCC4FD6;0xAD4581;0x7DEDF3;0x38B14F;0x0F55B7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-honor-choice-earbuds-x5,Honor,Honor Choice Earbuds X5,earbuds,2023,2,,,,,,asia-india
-honor-earbuds-x5,Honor,Honor Earbuds X5,earbuds,2024,2,,,,,India budget,asia-india
+honor-choice-earbuds-x5,Honor,Honor Choice Earbuds X5,earbuds,2023,2,huawei-audio,,,,,asia-india
+honor-earbuds-x5,Honor,Honor Earbuds X5,earbuds,2024,2,huawei-audio,,,,India budget,asia-india
 huawei-band-6,Huawei,Band 6,band,2021,2,,,,,,asia-india
 huawei-band-7,Huawei,Band 7,band,2022,2,,,,,,asia-india
 huawei-band-8,Huawei,Band 8,band,2023,2,,,,,,asia-india
-huawei-freebuds-3,Huawei,FreeBuds 3,earbuds,2019,2,,,,,,asia-india
-huawei-freebuds-4,Huawei,FreeBuds 4,earbuds,2021,2,,,,,,asia-india
-huawei-freebuds-4i,Huawei,FreeBuds 4i,earbuds,2021,2,,,,,ANC budget; big seller,asia-india
-huawei-freebuds-5,Huawei,FreeBuds 5,earbuds,2023,2,,,,,,asia-india
-huawei-freebuds-5i,Huawei,FreeBuds 5i,earbuds,2023,2,,,,,ANC budget,asia-india
-huawei-freebuds-6,Huawei,FreeBuds 6,earbuds,2025,2,,,,,,asia-india
-huawei-freebuds-6i,Huawei,FreeBuds 6i,earbuds,2024,2,,,,,,asia-india
-huawei-freebuds-pro,Huawei,FreeBuds Pro,earbuds,2020,2,,,,,ANC,asia-india
-huawei-freebuds-pro-2,Huawei,FreeBuds Pro 2,earbuds,2022,2,,,,,ANC,asia-india
-huawei-freebuds-pro-4,Huawei,FreeBuds Pro 4,earbuds,2025,2,,,,,,asia-india
+huawei-freebuds-3,Huawei,FreeBuds 3,earbuds,2019,2,huawei-audio,,,,,asia-india
+huawei-freebuds-4,Huawei,FreeBuds 4,earbuds,2021,2,huawei-audio,,,,,asia-india
+huawei-freebuds-4i,Huawei,FreeBuds 4i,earbuds,2021,2,huawei-audio,,,,ANC budget; big seller,asia-india
+huawei-freebuds-5,Huawei,FreeBuds 5,earbuds,2023,2,huawei-audio,,,,,asia-india
+huawei-freebuds-5i,Huawei,FreeBuds 5i,earbuds,2023,2,huawei-audio,,,,ANC budget,asia-india
+huawei-freebuds-6,Huawei,FreeBuds 6,earbuds,2025,2,huawei-audio,,,,,asia-india
+huawei-freebuds-6i,Huawei,FreeBuds 6i,earbuds,2024,2,huawei-audio,,,,,asia-india
+huawei-freebuds-pro,Huawei,FreeBuds Pro,earbuds,2020,2,huawei-audio,,,,ANC,asia-india
+huawei-freebuds-pro-2,Huawei,FreeBuds Pro 2,earbuds,2022,2,huawei-audio,,,,ANC,asia-india
+huawei-freebuds-pro-4,Huawei,FreeBuds Pro 4,earbuds,2025,2,huawei-audio,,,,,asia-india
 huawei-watch-4-pro,Huawei,Watch 4 Pro,watch,2023,2,,,,,,asia-india
 huawei-watch-fit,Huawei,Watch Fit,watch,2020,2,,,,,,asia-india
 huawei-watch-fit-2,Huawei,Watch Fit 2,watch,2021,2,,,,,,asia-india
@@ -342,15 +342,15 @@ logitech-mx-vertical,Logitech,MX Vertical,mouse,2018,2,,,pid:046d:b020;pid:046d:
 logitech-pebble-m350,Logitech,Pebble M350,mouse,2020,2,,,,,Bluetooth or 2.4G; id unverified,non-audio
 logitech-pebble-mouse-2-m350s,Logitech,Pebble Mouse 2 M350s,mouse,2022,2,,,,,"slim, Bluetooth only; very popular budget mouse; M350 (2020) uses Bolt/BT",non-audio
 logitech-signature-m650,Logitech,Signature M650,mouse,2021,2,,,,,Bluetooth or Bolt; L and left-handed variants,non-audio
-marshall-acton-iii,Marshall,Acton III,speaker,2022,2,,0xD0ACAC;0x7C714F;0x972167;0xD31E78;0xAE43D0;0x1FB4C1;0x051690,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-kilburn-ii,Marshall,Kilburn II,speaker,2018,2,,,,,,mainstream-audio
-marshall-major-iv,Marshall,Major IV,headphones,2020,2,,,,,"on-ear, wireless charging; very popular",mainstream-audio
-marshall-minor-iii,Marshall,Minor III,earbuds,2021,2,,0x3C64B8;0xB8DDE4;0xA3D58D;0x052CC7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-minor-iv,Marshall,Minor IV,earbuds,2024,2,,0x7D0E02;0x3D8399;0x63406B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-monitor-ii-a-n-c,Marshall,Monitor II A.N.C.,headphones,2020,2,,0x1AE444,,,,mainstream-audio
-marshall-motif-a-n-c,Marshall,Motif A.N.C.,earbuds,2021,2,,0xF16F1F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-motif-ii-a-n-c,Marshall,Motif II A.N.C.,earbuds,2023,2,,0xEC1974;0xD8058C;0x091827,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-stanmore-iii,Marshall,Stanmore III,speaker,2022,2,,0x26C007,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-acton-iii,Marshall,Acton III,speaker,2022,2,marshall,0xD0ACAC;0x7C714F;0x972167;0xD31E78;0xAE43D0;0x1FB4C1;0x051690,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-kilburn-ii,Marshall,Kilburn II,speaker,2018,2,marshall,,,,,mainstream-audio
+marshall-major-iv,Marshall,Major IV,headphones,2020,2,marshall,,,,"on-ear, wireless charging; very popular",mainstream-audio
+marshall-minor-iii,Marshall,Minor III,earbuds,2021,2,marshall,0x3C64B8;0xB8DDE4;0xA3D58D;0x052CC7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-minor-iv,Marshall,Minor IV,earbuds,2024,2,marshall,0x7D0E02;0x3D8399;0x63406B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-monitor-ii-a-n-c,Marshall,Monitor II A.N.C.,headphones,2020,2,marshall,0x1AE444,,,,mainstream-audio
+marshall-motif-a-n-c,Marshall,Motif A.N.C.,earbuds,2021,2,marshall,0xF16F1F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-motif-ii-a-n-c,Marshall,Motif II A.N.C.,earbuds,2023,2,marshall,0xEC1974;0xD8058C;0x091827,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-stanmore-iii,Marshall,Stanmore III,speaker,2022,2,marshall,0x26C007,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 master-dynamic-mw75,Master & Dynamic,MW75,headphones,2021,2,,,,,ANC,premium-audio
 microsoft-surface-arc-mouse,Microsoft,Surface Arc Mouse,mouse,2017,2,,,,,Bluetooth LE; folds flat,non-audio
 microsoft-xbox-elite-wireless-controller-series-2,Microsoft,Xbox Elite Wireless Controller Series 2,controller,2019,2,,,pid:045e:0b05;pid:045e:0b22;pid:045e:0b00,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b05 BT, 0b22 BLE, 0b00 USB; model 1797; Core variant (2021) is white, same ids",non-audio
@@ -369,9 +369,9 @@ noise-colorfit-ultra,Noise,Noise ColorFit Ultra,watch,2022,2,,,,,,asia-india
 noise-pulse-2-max,Noise,Noise Pulse 2 Max,watch,2023,2,,,,,,asia-india
 noise-pulse-3,Noise,Noise Pulse 3,watch,2024,2,,,,,,asia-india
 nothing-cmf-buds,Nothing,CMF Buds,earbuds,2023,2,nothing-audio,0x150A27;0xACCE54;0xD35E18,,base.csv,,asia-india
-nothing-cmf-buds-2,Nothing,CMF Buds 2,earbuds,2025,2,nothing-audio,0x19EF24;0xD9AB5D;0xFF2AB0,,base.csv,,asia-india
+nothing-cmf-buds-2,Nothing,CMF Buds 2,earbuds,2025,2,nothing-audio,0x19EF24;0xD9AB5D;0xFF2AB0;0x3B1320;0x359A7D;0x00FDED,,base.csv; ear-web and Gadgetbridge Nothing tables,,asia-india
 nothing-cmf-buds-2-plus,Nothing,CMF Buds 2 Plus,earbuds,2025,2,nothing-audio,0x4AEB6E;0x5C587F;0x9630AB,,base.csv,,asia-india
-nothing-cmf-buds-pro,Nothing,CMF Buds Pro,earbuds,2023,2,nothing-audio,,,,,asia-india
+nothing-cmf-buds-pro,Nothing,CMF Buds Pro,earbuds,2023,2,nothing-audio,0x2EB1CA;0x5F8F82;0xADD2C4,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as Buds Pro,asia-india
 nothing-cmf-neckband-pro,Nothing,CMF Neckband Pro,neckband,2024,2,nothing-audio,0x26C190;0x4DFC4A;0xAE35FD,,base.csv,,asia-india
 nothing-cmf-watch-3-pro,Nothing,CMF Watch 3 Pro,watch,2025,2,,,,,,asia-india
 nothing-cmf-watch-pro,Nothing,CMF Watch Pro,watch,2023,2,,,,,India,asia-india
@@ -657,9 +657,9 @@ bose-soundlink-home,Bose,SoundLink Home,speaker,2024,3,,,,,,premium-audio
 bose-soundlink-mini-ii,Bose,SoundLink Mini II,speaker,2015,3,,,,,,premium-audio
 bose-soundlink-plus,Bose,SoundLink Plus,speaker,2023,3,,16C653;AC7F75;134C07,,base.csv,,premium-audio
 bose-soundlink-revolve-ii,Bose,SoundLink Revolve II,speaker,2019,3,,,,,,premium-audio
-bose-soundsport-free,Bose,SoundSport Free,earbuds,2018,3,,,,,,premium-audio
-bose-sport-earbuds,Bose,Sport Earbuds,earbuds,2021,3,,,,,no ID found,premium-audio
-bose-sport-open-earbuds,Bose,Sport Open Earbuds,open-ear,2023,3,,,,,no ID found,premium-audio
+bose-soundsport-free,Bose,SoundSport Free,earbuds,2018,3,bose-audio,,,,,premium-audio
+bose-sport-earbuds,Bose,Sport Earbuds,earbuds,2021,3,bose-audio,,,,no ID found,premium-audio
+bose-sport-open-earbuds,Bose,Sport Open Earbuds,open-ear,2023,3,bose-audio,,,,no ID found,premium-audio
 boult-audio-airbass-combuds,Boult,Boult Audio AirBass Combuds,earbuds,2022,3,,,,,,asia-india
 boult-audio-airbass-y1,Boult,Boult Audio Airbass Y1,earbuds,2022,3,,,,,,asia-india
 boult-audio-bass-buds-q2,Boult,Boult Audio Bass Buds Q2,earbuds,2023,3,,,,,,asia-india
@@ -750,22 +750,22 @@ harman-kardon-soundsticks-5,Harman Kardon,SoundSticks 5,speaker,2025,3,,0x9AE3FE
 honor-band-6,Honor,Honor Band 6,band,2021,3,,,,,,asia-india
 honor-band-7,Honor,Honor Band 7,band,2022,3,,,,,,asia-india
 honor-band-9,Honor,Honor Band 9,band,2024,3,,,,,,asia-india
-honor-choice-earbuds-x3-lite,Honor,Honor Choice Earbuds X3 Lite,earbuds,2022,3,,,,,,asia-india
+honor-choice-earbuds-x3-lite,Honor,Honor Choice Earbuds X3 Lite,earbuds,2022,3,huawei-audio,,,,,asia-india
 honor-choice-moxie-neckband,Honor,Honor Choice Moxie Neckband,neckband,2021,3,,,,,India,asia-india
-honor-earbuds-2-lite,Honor,Honor Earbuds 2 Lite,earbuds,2021,3,,,,,,asia-india
-honor-earbuds-3-pro,Honor,Honor Earbuds 3 Pro,earbuds,2021,3,,,,,,asia-india
-honor-earbuds-x6,Honor,Honor Earbuds X6,earbuds,2024,3,,,,,,asia-india
+honor-earbuds-2-lite,Honor,Honor Earbuds 2 Lite,earbuds,2021,3,huawei-audio,,,,,asia-india
+honor-earbuds-3-pro,Honor,Honor Earbuds 3 Pro,earbuds,2021,3,huawei-audio,,,,,asia-india
+honor-earbuds-x6,Honor,Honor Earbuds X6,earbuds,2024,3,huawei-audio,,,,,asia-india
 honor-watch-4,Honor,Honor Watch 4,watch,2023,3,,,,,,asia-india
 honor-watch-gs-3,Honor,Honor Watch GS 3,watch,2021,3,,,,,,asia-india
-huawei-am61-sport-bluetooth-earphones,Huawei,AM61 Sport Bluetooth Earphones,neckband,2020,3,,,,,,asia-india
+huawei-am61-sport-bluetooth-earphones,Huawei,AM61 Sport Bluetooth Earphones,neckband,2020,3,huawei-audio,,,,,asia-india
 huawei-band-4-pro,Huawei,Band 4 Pro,band,2020,3,,,,,,asia-india
-huawei-freearc,Huawei,FreeArc,open-ear,2023,3,,,,,,asia-india
-huawei-freebuds-3i,Huawei,FreeBuds 3i,earbuds,2020,3,,,,,,asia-india
-huawei-freebuds-se,Huawei,FreeBuds SE,earbuds,2021,3,,,,,,asia-india
-huawei-freebuds-se-2,Huawei,FreeBuds SE 2,earbuds,2023,3,,,,,,asia-india
-huawei-freebuds-studio,Huawei,FreeBuds Studio,headphones,2021,3,,,,,,asia-india
-huawei-freelace,Huawei,FreeLace,neckband,2020,3,,,,,,asia-india
-huawei-freelace-pro,Huawei,FreeLace Pro,neckband,2021,3,,,,,,asia-india
+huawei-freearc,Huawei,FreeArc,open-ear,2023,3,huawei-audio,,,,,asia-india
+huawei-freebuds-3i,Huawei,FreeBuds 3i,earbuds,2020,3,huawei-audio,,,,,asia-india
+huawei-freebuds-se,Huawei,FreeBuds SE,earbuds,2021,3,huawei-audio,,,,,asia-india
+huawei-freebuds-se-2,Huawei,FreeBuds SE 2,earbuds,2023,3,huawei-audio,,,,,asia-india
+huawei-freebuds-studio,Huawei,FreeBuds Studio,headphones,2021,3,huawei-audio,,,,,asia-india
+huawei-freelace,Huawei,FreeLace,neckband,2020,3,huawei-audio,,,,,asia-india
+huawei-freelace-pro,Huawei,FreeLace Pro,neckband,2021,3,huawei-audio,,,,,asia-india
 huawei-sound-joy,Huawei,Sound Joy,speaker,2020,3,,,,,,asia-india
 huawei-watch-d2,Huawei,Watch D2,watch,2024,3,,,,,,asia-india
 huawei-watch-gt-2-pro,Huawei,Watch GT 2 Pro,watch,2020,3,,,,,,asia-india
@@ -853,18 +853,18 @@ logitech-mx-mechanical-mx-mechanical-mini,Logitech,MX Mechanical / MX Mechanical
 logitech-pop-keys,Logitech,POP Keys,keyboard,2021,3,,,,,"mechanical, emoji keys; Bluetooth",non-audio
 logitech-pop-mouse,Logitech,POP Mouse,mouse,2021,3,,,,,emoji button; Bluetooth,non-audio
 logitech-spotlight-presentation-remote,Logitech,Spotlight Presentation Remote,other,2017,3,,,,,BLE presenter; pointer,non-audio
-marshall-emberton,Marshall,Emberton,speaker,2019,3,,,,,,mainstream-audio
-marshall-kilburn-iii,Marshall,Kilburn III,speaker,2025,3,,0x52E173;0x535A68;0x76C34F;0x789103;0xA5E54F;0xC3732D;0xF6B47A;0xF97622,,,,mainstream-audio
-marshall-mid-a-n-c,Marshall,Mid A.N.C.,headphones,2019,3,,,,,,mainstream-audio
-marshall-mid-iii,Marshall,Mid III,headphones,2025,3,,,,,,mainstream-audio
-marshall-middleton,Marshall,Middleton,speaker,2022,3,,0xCCBB7E;0x2417AE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-mode-ii,Marshall,Mode II,earbuds,2023,3,,0x85CEA9,,,,mainstream-audio
-marshall-monitor-iii-a-n-c,Marshall,Monitor III A.N.C.,headphones,2024,3,,0x4A7EA6;0x72F8CF;0x95622E,,,,mainstream-audio
-marshall-stockwell-ii,Marshall,Stockwell II,speaker,2021,3,,,,,,mainstream-audio
-marshall-tufton,Marshall,Tufton,speaker,2023,3,,,,,,mainstream-audio
-marshall-willen,Marshall,Willen,speaker,2021,3,,0xBA523B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-willen-ii,Marshall,Willen II,speaker,2024,3,,0x1A5B93;0x6C6F9E;0xBEB6AD;0xE3AA16;0xF9A631,,,,mainstream-audio
-marshall-woburn-iii,Marshall,Woburn III,speaker,2022,3,,0x711163;0x728F55;0xD2CB82,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-emberton,Marshall,Emberton,speaker,2019,3,marshall,,,,,mainstream-audio
+marshall-kilburn-iii,Marshall,Kilburn III,speaker,2025,3,marshall,0x52E173;0x535A68;0x76C34F;0x789103;0xA5E54F;0xC3732D;0xF6B47A;0xF97622,,,,mainstream-audio
+marshall-mid-a-n-c,Marshall,Mid A.N.C.,headphones,2019,3,marshall,,,,,mainstream-audio
+marshall-mid-iii,Marshall,Mid III,headphones,2025,3,marshall,,,,,mainstream-audio
+marshall-middleton,Marshall,Middleton,speaker,2022,3,marshall,0xCCBB7E;0x2417AE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-mode-ii,Marshall,Mode II,earbuds,2023,3,marshall,0x85CEA9,,,,mainstream-audio
+marshall-monitor-iii-a-n-c,Marshall,Monitor III A.N.C.,headphones,2024,3,marshall,0x4A7EA6;0x72F8CF;0x95622E,,,,mainstream-audio
+marshall-stockwell-ii,Marshall,Stockwell II,speaker,2021,3,marshall,,,,,mainstream-audio
+marshall-tufton,Marshall,Tufton,speaker,2023,3,marshall,,,,,mainstream-audio
+marshall-willen,Marshall,Willen,speaker,2021,3,marshall,0xBA523B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-willen-ii,Marshall,Willen II,speaker,2024,3,marshall,0x1A5B93;0x6C6F9E;0xBEB6AD;0xE3AA16;0xF9A631,,,,mainstream-audio
+marshall-woburn-iii,Marshall,Woburn III,speaker,2022,3,marshall,0x711163;0x728F55;0xD2CB82,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
 master-dynamic-ma770,Master & Dynamic,MA770,speaker,2021,3,,,,,,premium-audio
 master-dynamic-mw07-plus,Master & Dynamic,MW07 Plus,earbuds,2019,3,,,,,,premium-audio
 master-dynamic-mw08,Master & Dynamic,MW08,earbuds,2020,3,,,,,ANC,premium-audio
@@ -1247,6 +1247,8 @@ boat-rockerz-650-pro,boAt,Rockerz 650 Pro,headphones,,,,0xBCF5B2,,fast-pair-mode
 boat-rockerz-prime-205,boAt,Rockerz Prime 205,headphones,,,,0x7A84F8,,fast-pair-models.csv,,base
 boat-rockerz-prime-255z,boAt,Rockerz Prime 255Z,headphones,,,,0x059103,,fast-pair-models.csv,,base
 boat-rockerz-prime-415,boAt,Rockerz Prime 415,headphones,,,,0xCF853E,,fast-pair-models.csv,,base
+bose-quietcomfort-35,Bose,QuietComfort 35,headphones,2016,,bose-audio,,,based-connect; bosectl,ANC; the first QC35; no ID found,premium-audio
+bose-quietcomfort-ultra-headphones-2nd-gen,Bose,QuietComfort Ultra Headphones (2nd Gen),headphones,2025,,bose-audio,,,based-connect; bosectl,ANC flagship; no ID found,premium-audio
 britz-international-co-ltd-britz-bt6000-anc,"Britz International Co.,Ltd.",Britz BT6000 ANC,headphones,,,,0x232D01,,fast-pair-models.csv,,base
 cambridge-audio-melomania-m100,Cambridge Audio,Melomania M100,earbuds,,,,0x533FA3;0x64DF93,,fast-pair-models.csv,,base
 cleer-flow,Cleer,Cleer FLOW Ⅱ,headphones,,,,0x003D8A;0x8A3D00,,fast-pair-models.csv,,base
@@ -1309,6 +1311,8 @@ hmd-global-oy-nokia-solo-bud-plus,Hmd Global Oy,Nokia Solo Bud+,headphones,,,,0x
 hmd-global-oy-nokia-tws-222,Hmd Global Oy,Nokia TWS-222,earbuds,,,,0x7B93AF;0x846536,,fast-pair-models.csv,,base
 hmd-global-oy-nokia-tws-842w,Hmd Global Oy,Nokia TWS-842W,earbuds,,,,0x3BF2B8;0x672415;0x77ABFF,,fast-pair-models.csv,,base
 hmd-global-oy-nokia-tws-852w,Hmd Global Oy,Nokia TWS-852W,earbuds,,,,0xF54EC0,,fast-pair-models.csv,,base
+honor-earbuds-s2,Honor,Honor Earbuds S2,earbuds,2026,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC,asia-india
+honor-earbuds-x10-pro,Honor,Honor Earbuds X10 Pro,earbuds,2026,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC,asia-india
 hp-inc-hyperx-cloud-mini,Hp Inc.,HyperX Cloud Mini,headphones,,,,0x058057;0x5EF9D9,,fast-pair-models.csv,,base
 hp-inc-hyperx-cloud-mix-2,Hp Inc.,HyperX Cloud MIX 2,headphones,,,,0x1297A5,,fast-pair-models.csv,,base
 hp-inc-hyperx-cloud-mix-buds-2,Hp Inc.,HyperX Cloud MIX Buds 2,earbuds,,,,0x356575,,fast-pair-models.csv,,base
@@ -1318,6 +1322,13 @@ hp-inc-hp-695-qi-charging-wireless-mouse,"Hp, Inc.",HP 695 Qi-Charging Wireless 
 hp-inc-poly-vfree-20,"Hp, Inc.",Poly VFree 20,earbuds,,,,0x036F5D;0x1BB317;0x200020,,fast-pair-models.csv,,base
 hp-inc-poly-vlegend-30,"Hp, Inc.",Poly VLegend 30,headphones,,,,0x245F00,,fast-pair-models.csv,,base
 hp-inc-poly-vlegend-50,"Hp, Inc.",Poly VLegend 50,headphones,,,,0x7FD38D,,fast-pair-models.csv,,base
+huawei-freebuds-7,Huawei,FreeBuds 7,earbuds,2026,,huawei-audio,,,OpenFreebuds; Gadgetbridge,,asia-india
+huawei-freebuds-7i,Huawei,FreeBuds 7i,earbuds,2025,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC budget,asia-india
+huawei-freebuds-pro-5,Huawei,FreeBuds Pro 5,earbuds,2025,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC,asia-india
+huawei-freebuds-se-3,Huawei,FreeBuds SE 3,earbuds,2024,,huawei-audio,,,OpenFreebuds; Gadgetbridge,,asia-india
+huawei-freebuds-se-4-anc,Huawei,FreeBuds SE 4 ANC,earbuds,2025,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC budget,asia-india
+huawei-freeclip-2,Huawei,FreeClip 2,open-ear,2025,,huawei-audio,,,OpenFreebuds; Gadgetbridge,clip open-ear,asia-india
+huawei-freelace-pro-2,Huawei,FreeLace Pro 2,neckband,2024,,huawei-audio,,,OpenFreebuds; Gadgetbridge,ANC,asia-india
 inplay-inc-arctic-fox-tracker-one,"Inplay, Inc.",Arctic Fox Tracker One,tracker,,,,0x32AB90,,fast-pair-models.csv,,base
 inplay-inc-carbon-finder,"Inplay, Inc.",Carbon Finder,tracker,,,,0x0EC157;0x815E88;0xEEFCB2,,fast-pair-models.csv,,base
 inplay-inc-incard-finder,"Inplay, Inc.",InCard Finder,tracker,,,,0x2AE153,,fast-pair-models.csv,,base
@@ -1508,11 +1519,11 @@ logitech-zone-wireless-2,Logitech,Zone Wireless 2,headphones,,,,0x4C71C0;0xE5E2E
 logitech-international-sa-logi-zone-wireless-2-es,Logitech International Sa,Logi Zone Wireless 2 ES,headphones,,,,0x2699A3;0x2B414B;0x92933A;0xCB8273,,fast-pair-models.csv,,base
 logitech-international-sa-logi-zone-wireless-2-es-b2b,Logitech International Sa,Logi Zone Wireless 2 ES B2B,headphones,,,,0x12EC9A;0x49CAB9;0x4E13EC,,fast-pair-models.csv,,base
 market-maker-music-db-pulse,Market Maker Music,dB-Pulse,headphones,,,,0xD3544F,,fast-pair-models.csv,,base
-marshall-adidas-rpd-01,Marshall,adidas RPD-01,headphones,,,,0x5B1D23,,fast-pair-models.csv,,base
-marshall-adidas-z-n-e-01,Marshall,adidas Z.N.E. 01,earbuds,,,,0xA83C10,,fast-pair-models.csv,,base
-marshall-bromley-750,Marshall,BROMLEY 750,speaker,,,,0x08A2A6,,fast-pair-models.csv,,base
-marshall-major-iii-voice,Marshall,Major III Voice,headphones,,,,0x050F0C,,fast-pair-models.csv,,base
-marshall-middleton-ii,Marshall,MIDDLETON II,speaker,,,,0x045090;0x1FDDC7;0x939379;0x9CEF52;0xF02050,,fast-pair-models.csv,,base
+marshall-adidas-rpd-01,Marshall,adidas RPD-01,headphones,,,marshall,0x5B1D23,,fast-pair-models.csv,,base
+marshall-adidas-z-n-e-01,Marshall,adidas Z.N.E. 01,earbuds,,,marshall,0xA83C10,,fast-pair-models.csv,,base
+marshall-bromley-750,Marshall,BROMLEY 750,speaker,,,marshall,0x08A2A6,,fast-pair-models.csv,,base
+marshall-major-iii-voice,Marshall,Major III Voice,headphones,,,marshall,0x050F0C,,fast-pair-models.csv,,base
+marshall-middleton-ii,Marshall,MIDDLETON II,speaker,,,marshall,0x045090;0x1FDDC7;0x939379;0x9CEF52;0xF02050,,fast-pair-models.csv,,base
 masimo-corp-ah-c500w,Masimo Corp,AH-C500W,earbuds,,,,0x39982B;0x852A0F;0xD60C1B,,fast-pair-models.csv,,base
 masimo-corp-denon-ah-c840ncw,Masimo Corp,Denon AH-C840NCW,earbuds,,,,0x2F9E96;0x7D8631,,fast-pair-models.csv,,base
 masimo-corp-px7-s3,Masimo Corp,Px7 S3,headphones,,,,0xFF3EEC,,fast-pair-models.csv,,base
@@ -1555,11 +1566,10 @@ new-audio-llc-m-d-mh40w,New Audio Llc,M&D MH40W,headphones,,,,0x35BE07,,fast-pai
 new-audio-llc-m-d-mw09,New Audio Llc,M&D MW09,earbuds,,,,0x41DF91,,fast-pair-models.csv,,base
 new-audio-llc-m-d-mw75,New Audio Llc,M&D MW75,headphones,,,,0x682891,,fast-pair-models.csv,,base
 nexxbase-marketing-pvt-ltd-buds-play,Nexxbase Marketing Pvt. Ltd.,Buds Play,earbuds,,,,0x13A794;0x539C01;0xACF6E8;0xFFE695,,fast-pair-models.csv,,base
-nothing-24211,Nothing,24211,headphones,,,nothing-audio,0x1EFB39;0x563DA5;0x73C9EB,,fast-pair-models.csv,,base
-nothing-buds-pro,Nothing,Buds Pro,earbuds,,,nothing-audio,0x2EB1CA;0x5F8F82;0xADD2C4,,fast-pair-models.csv,,base
 nothing-corsola,Nothing,Corsola,earbuds,,,nothing-audio,0x1E5E76,,fast-pair-models.csv,,base
+nothing-feraligatr,Nothing,Ear (3),earbuds,2025,,nothing-audio,0x7D46E5;0xC1EBFD;0x056133;0x77FDD8,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as Feraligatr,asia-india
+nothing-ear-3a,Nothing,Ear (3a),earbuds,2026,,nothing-audio,0x7B2328;0xE9C3BE;0x148887;0xDB45D3,,ear-web and Gadgetbridge Nothing tables,,asia-india
 nothing-espeon,Nothing,Espeon,earbuds,,,nothing-audio,0xF3D6B4,,fast-pair-models.csv,,base
-nothing-feraligatr,Nothing,Feraligatr,earbuds,,,nothing-audio,0x7D46E5;0xC1EBFD,,fast-pair-models.csv,,base
 nothing-particles,Nothing,Particles,earbuds,,,nothing-audio,0x3F74DB,,fast-pair-models.csv,,base
 oladance-wearable-stereo,Oladance,Oladance Wearable Stereo,earbuds,,,,0x36ABBA;0x71C5CA;0x8E4666;0xE57363,,fast-pair-models.csv,,base
 oladance-whisper-e1,Oladance,Oladance Whisper E1,earbuds,,,,0x8BF79A,,fast-pair-models.csv,,base

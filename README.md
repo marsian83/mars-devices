@@ -4,7 +4,7 @@
 
 **Which Bluetooth accessory just connected, and how it tells you who it is.**
 
-![Devices](https://img.shields.io/badge/devices-1782-c2562a)
+![Devices](https://img.shields.io/badge/devices-1792-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 </div>
@@ -59,6 +59,21 @@ A key maps to one product, or to a list when the value is shared, as a Bluetooth
 "AirPods Pro" is by several generations. Tier 0 means not rated yet. `picture` is 1 when
 [`art/<id>/still.webp`](art) exists.
 
+`index.services` finds an extension for a paired device the list has no ID for, from the
+control service its brand's protocol sits behind, which Bluetooth lists once it is paired:
+
+```js
+const [uuid, brand, extension, categories] = index.services[n]
+device.uuids.some(u => u.toLowerCase().startsWith(uuid))   // uuid is lower-case
+index.extensions[extension]                                // "sony-headphones"
+categories.map(c => index.categories[c])                   // ["earbuds", "headphones"]
+```
+
+`uuid` is a whole UUID or, for a brand that ends it in the model, its start; no two lines share
+one. `categories` are the kinds of device the extension covers, so an app can pick the one the
+device's own class fits, or show no shape when several do. A product's own `extension` comes
+first, and only a product of the service's brand takes the service's extension.
+
 ## Pictures
 
 `art/<id>/still.webp` is a product's own picture, drawn for this repo (never a maker's photo),
@@ -71,7 +86,7 @@ its category.
 and test entries taken out. `sources/research/` holds one file per brand group, put together
 from best seller lists, market share reports, review sites and open source projects that read
 these adverts. `sources/extensions.csv` says which brands and categories each extension
-covers, with the open source project that documents the protocol, and whether Mars has built it yet (`yes`, `no`, or the product ids it supports so far): `index.json` names an extension only on products it supports, so an app never offers one that doesn't exist. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
+covers, with the open source project that documents the protocol, and whether Mars has built it yet (`yes`, `no`, or the product ids it supports so far): `index.json` names an extension only on products it supports, so an app never offers one that doesn't exist. Its `services` column holds the brand's control service UUIDs, or the start of one, separated by `;`; `index.services` lists them for every extension that is built, for the whole brand or for some products, so a model the list has no ID for is still reached. `listed_only` set to `yes` keeps an extension's services out: it is offered on the products in `built` and no others (Galaxy Buds). A brand with its own row lists its own products in `built`. `sources/ids.csv` keeps the `id` of a product whose name was corrected. `sources/tier-changes.csv` records each tier change and the evidence for it. Tiers
 follow what people own, so an older model that is still everywhere stays in tier 1.
 
 Rebuild the list and the index after changing a source:

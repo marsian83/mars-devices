@@ -1,7 +1,11 @@
-brand,categories,extension,protocol,built
-Samsung,earbuds,galaxy-buds,https://github.com/timschneeb/GalaxyBudsClient,samsung-galaxy-buds-fe;samsung-galaxy-buds2;samsung-galaxy-buds2-pro;samsung-galaxy-buds3-pro;samsung-galaxy-buds4;samsung-galaxy-buds4-pro
-Apple,earbuds;headphones,airpods,https://github.com/kavishdevar/librepods,no
-Beats,earbuds;headphones;neckband,airpods,https://github.com/kavishdevar/librepods,no
-Sony,earbuds;headphones;neckband;open-ear,sony-headphones,https://codeberg.org/Freeyourgadget/Gadgetbridge,no
-Nothing,earbuds;headphones;open-ear;neckband,nothing-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge,no
-Anker Soundcore,earbuds;headphones;open-ear,soundcore,https://codeberg.org/Freeyourgadget/Gadgetbridge,no
+brand,categories,extension,protocol,built,services,listed_only
+Samsung,earbuds,galaxy-buds,https://github.com/timschneeb/GalaxyBudsClient,samsung-galaxy-buds-fe;samsung-galaxy-buds2;samsung-galaxy-buds2-pro;samsung-galaxy-buds3-pro;samsung-galaxy-buds4;samsung-galaxy-buds4-pro,2e73a4ad-332d-41fc-90e2-16bef06523f2,yes
+Apple,earbuds;headphones,airpods,https://github.com/kavishdevar/librepods,no,,
+Beats,earbuds;headphones;neckband,airpods,https://github.com/kavishdevar/librepods,no,,
+Sony,earbuds;headphones;neckband;open-ear,sony-headphones,https://codeberg.org/Freeyourgadget/Gadgetbridge,sony-wh-1000xm2;sony-wh-1000xm3;sony-wh-1000xm4;sony-wh-1000xm5;sony-wh-1000xm6;sony-wf-1000xm3;sony-wf-1000xm4;sony-wf-1000xm5;sony-linkbuds;sony-linkbuds-s;sony-wf-c500;sony-wf-c510;sony-wf-c700n;sony-wf-c710n;sony-wh-ch720n;sony-ult-wear-wh-ult900n;sony-wf-sp800n;sony-wi-sp600n;sony-wi-c100,96cc203e-5068-46ad-b32d-e316f5e069ba;956c7b26-d49a-4ba8-b03f-b17d393cb6e2,
+Nothing,earbuds;headphones;open-ear;neckband,nothing-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge,nothing-ear-1;nothing-ear-2;nothing-ear;nothing-ear-a;nothing-feraligatr;nothing-headphone-1;nothing-cmf-buds-pro-2;nothing-cmf-buds-2;nothing-cmf-buds-2-plus;nothing-cmf-buds-2a,aeac4a03-dff5-498f-843a-34487cf133eb,
+Anker Soundcore,earbuds;headphones;open-ear,soundcore,https://codeberg.org/Freeyourgadget/Gadgetbridge,anker-soundcore-life-q30;anker-soundcore-liberty-4-nc;anker-soundcore-liberty-3-pro;anker-soundcore-soundcore-q20i;anker-soundcore-liberty-air-2-pro,0cf12d31-fac3-4553-bd80-d6832e7,
+Bose,earbuds;headphones;open-ear,bose-audio,https://github.com/Denton-L/based-connect,bose-quietcomfort-35-ii;bose-noise-cancelling-headphones-700;bose-quietcomfort-45;bose-quietcomfort-headphones;bose-quietcomfort-ultra-earbuds-2nd-gen;bose-quietcomfort-earbuds-2020;bose-ultra-open-earbuds;bose-quietcomfort-ultra-headphones-2nd-gen,00000000-deca-fade-deca-deafdecacaff,
+Huawei,earbuds;headphones;open-ear;neckband,huawei-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge,huawei-freebuds-4i;huawei-freebuds-5i;huawei-freebuds-6i;huawei-freebuds-pro-4;huawei-freebuds-se;huawei-freebuds-se-2;huawei-freeclip;huawei-freebuds-pro;huawei-freebuds-7;huawei-freebuds-7i;huawei-freebuds-se-4-anc;huawei-freebuds-pro-5;huawei-freeclip-2;huawei-freelace-pro-2,,
+Honor,earbuds,huawei-audio,https://codeberg.org/Freeyourgadget/Gadgetbridge,honor-earbuds-2-lite;honor-earbuds-s2,,
+Marshall,speaker;headphones;earbuds,marshall,read from an Emberton II,marshall-emberton-ii;marshall-emberton-iii;marshall-major-v;marshall-acton-iii;marshall-kilburn-iii;marshall-minor-iii;marshall-minor-iv;marshall-motif-a-n-c;marshall-motif-ii-a-n-c;marshall-stanmore-iii;marshall-middleton;marshall-middleton-ii;marshall-mode-ii;marshall-monitor-iii-a-n-c;marshall-willen;marshall-willen-ii;marshall-woburn-iii;marshall-bromley-750,0000aa00-0000-1000-8000-00805f9b34fb;0000fccd-0000-1000-8000-00805f9b34fb,

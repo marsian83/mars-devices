@@ -59,10 +59,17 @@ Huawei,FreeBuds SE 2,earbuds,2023,3,no,,,,
 Huawei,FreeBuds 6i,earbuds,2024,2,no,,,,
 Huawei,FreeBuds 6,earbuds,2025,2,no,,,,
 Huawei,FreeBuds Pro 4,earbuds,2025,2,no,,,,
+Huawei,FreeBuds Pro 5,earbuds,2025,,no,,,OpenFreebuds; Gadgetbridge,ANC
+Huawei,FreeBuds 7,earbuds,2026,,no,,,OpenFreebuds; Gadgetbridge,
+Huawei,FreeBuds 7i,earbuds,2025,,no,,,OpenFreebuds; Gadgetbridge,ANC budget
+Huawei,FreeBuds SE 3,earbuds,2024,,no,,,OpenFreebuds; Gadgetbridge,
+Huawei,FreeBuds SE 4 ANC,earbuds,2025,,no,,,OpenFreebuds; Gadgetbridge,ANC budget
 Huawei,FreeBuds Studio,headphones,2021,3,no,,,,
 Huawei,FreeClip,open-ear,2023,1,no,,,,clip open-ear
+Huawei,FreeClip 2,open-ear,2025,,no,,,OpenFreebuds; Gadgetbridge,clip open-ear
 Huawei,FreeArc,open-ear,2023,3,no,,,,
 Huawei,FreeLace Pro,neckband,2021,3,no,,,,
+Huawei,FreeLace Pro 2,neckband,2024,,no,,,OpenFreebuds; Gadgetbridge,ANC
 Huawei,FreeLace,neckband,2020,3,no,,,,
 Huawei,AM61 Sport Bluetooth Earphones,neckband,2020,3,no,,,,
 Huawei,Watch GT 4,watch,2023,1,no,,,,
@@ -89,6 +96,8 @@ Honor,Honor Earbuds X6,earbuds,2024,3,no,,,,
 Honor,Honor Choice Earbuds X5,earbuds,2023,2,no,,,,
 Honor,Honor Earbuds 3 Pro,earbuds,2021,3,no,,,,
 Honor,Honor Earbuds 2 Lite,earbuds,2021,3,no,,,,
+Honor,Honor Earbuds S2,earbuds,2026,,no,,,OpenFreebuds; Gadgetbridge,ANC
+Honor,Honor Earbuds X10 Pro,earbuds,2026,,no,,,OpenFreebuds; Gadgetbridge,ANC
 Honor,Honor Choice Earbuds X3 Lite,earbuds,2022,3,no,,,,
 Honor,Honor Choice Moxie Neckband,neckband,2021,3,no,,,,India
 Honor,Honor Watch GS 3,watch,2021,3,no,,,,
@@ -128,22 +137,24 @@ OnePlus,OnePlus Nord Band,band,2022,3,no,,,,
 OnePlus,OnePlus Band,band,2021,3,no,,,,
 Nothing,Nothing Ear (a),earbuds,2024,1,yes,0x03464E;0x404D6D;0x441312;0x5E3FBC;0x839E9A;0x8B6380;0xC34F3B,,base.csv,ANC; India
 Nothing,Nothing Ear,earbuds,2024,1,yes,0xA20444;0xFEB1C7,,base.csv,Ear (2024)
+Nothing,Ear (3),earbuds,2025,,yes,0x7D46E5;0xC1EBFD;0x056133;0x77FDD8,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as Feraligatr
+Nothing,Ear (3a),earbuds,2026,,no,0x7B2328;0xE9C3BE;0x148887;0xDB45D3,,ear-web and Gadgetbridge Nothing tables,
 Nothing,Nothing Ear (2),earbuds,2023,1,yes,0xACC520;0xDEE8C0,,base.csv,Ear (2)
 Nothing,Nothing Ear (1),earbuds,2021,1,yes,0x31D53D;0x624011,,base.csv,
 Nothing,Nothing Ear (stick),earbuds,2022,2,yes,0x1016DD,,base.csv,
 Nothing,Nothing Ear (open),open-ear,2024,2,yes,0xCC3444;0xFC3AAF,,base.csv,
 Nothing,Nothing Headphone (1),headphones,2025,1,yes,0x2D6FDA;0xC19ECD,,base.csv,
-Nothing,CMF Buds Pro 2,earbuds,2024,1,yes,0x0F1A4F;0x1253C0;0x2B353E;0x2F45F5;0xA7B220;0xCA36A6;0xE1BE45;0xF29566,,base.csv,India best-seller
-Nothing,CMF Buds Pro,earbuds,2023,2,no,,,,
+Nothing,CMF Buds Pro 2,earbuds,2024,1,yes,0x0F1A4F;0x1253C0;0x2B353E;0x2F45F5;0xA7B220;0xCA36A6;0xE1BE45;0xF29566;0xF51D3D;0xA544CE;0x9EAC04;0x1D07D4;0x53BFE6;0x072714,,base.csv; ear-web and Gadgetbridge Nothing tables,India best-seller
+Nothing,CMF Buds Pro,earbuds,2023,2,yes,0x2EB1CA;0x5F8F82;0xADD2C4,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as Buds Pro
 Nothing,CMF Buds,earbuds,2023,2,yes,0x150A27;0xACCE54;0xD35E18,,base.csv,
 Nothing,CMF Buds 2 Plus,earbuds,2025,2,yes,0x4AEB6E;0x5C587F;0x9630AB,,base.csv,
-Nothing,CMF Buds 2,earbuds,2025,2,yes,0x19EF24;0xD9AB5D;0xFF2AB0,,base.csv,
+Nothing,CMF Buds 2,earbuds,2025,2,yes,0x19EF24;0xD9AB5D;0xFF2AB0;0x3B1320;0x359A7D;0x00FDED,,base.csv; ear-web and Gadgetbridge Nothing tables,
 Nothing,CMF Buds 2a,earbuds,2025,2,yes,0x509CAE;0x70F8E3;0xED5412,,base.csv,
 Nothing,CMF Neckband Pro,neckband,2024,2,yes,0x26C190;0x4DFC4A;0xAE35FD,,base.csv,
 Nothing,CMF Watch Pro 2,watch,2024,1,no,,,,India
 Nothing,CMF Watch Pro,watch,2023,2,no,,,,India
 Nothing,CMF Watch 3 Pro,watch,2025,2,no,,,,
-Nothing,CMF Headphone Pro,headphones,2025,2,no,,,,
+Nothing,CMF Headphone Pro,headphones,2025,2,yes,0x1EFB39;0x563DA5;0x73C9EB,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as 24211
 Nothing,Nothing Neckband Pro,neckband,2024,3,yes,0xBBB613,,base.csv,
 realme,realme Buds Air 3,earbuds,2021,2,yes,0x4B3428;0x7B7259;0xA6FF23,,base.csv,
 realme,realme Buds Air 3S,earbuds,2022,2,yes,0x1ADEDB;0x60BB55;0x8C6B6A;0xBB937C,,base.csv,

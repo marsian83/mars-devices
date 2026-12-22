@@ -68,12 +68,14 @@ Sony,SRS-XB32,speaker,2018,3,no,,,,
 Sony,BRAVIA Theatre U,speaker,2024,3,yes,8C1706,,base.csv,neckband speaker for TV
 Sony,HT-AX7,speaker,2022,3,yes,AD0012,,base.csv,portable theatre system
 Bose,QuietComfort Ultra Headphones,headphones,2023,1,yes,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base
+Bose,QuietComfort Ultra Headphones (2nd Gen),headphones,2025,,no,,,based-connect; bosectl,ANC flagship; no ID found
 Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,yes,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
 Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,yes,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC
 Bose,Ultra Open Earbuds,open-ear,2024,1,yes,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open
 Bose,QuietComfort Headphones,headphones,2023,1,no,,,,ANC; successor of QC45; no Fast Pair ID found
 Bose,QuietComfort 45,headphones,2021,1,no,,,,ANC; no ID found
 Bose,QuietComfort 35 II,headphones,2017,2,no,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)"
+Bose,QuietComfort 35,headphones,2016,,no,,,based-connect; bosectl,ANC; the first QC35; no ID found
 Bose,Noise Cancelling Headphones 700,headphones,2019,2,yes,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
 Bose,QuietComfort Earbuds II,earbuds,2022,1,no,,,,ANC; no ID found
 Bose,QuietComfort Earbuds (2020),earbuds,2020,2,no,,,,ANC; no ID found
