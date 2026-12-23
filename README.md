@@ -4,7 +4,7 @@
 
 **Which Bluetooth accessory just connected, and how it tells you who it is.**
 
-![Devices](https://img.shields.io/badge/devices-1792-c2562a)
+![Devices](https://img.shields.io/badge/devices-1795-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 </div>
@@ -57,7 +57,7 @@ extension && index.extensions[extension - 1]
 
 A key maps to one product, or to a list when the value is shared, as a Bluetooth name like
 "AirPods Pro" is by several generations. Tier 0 means not rated yet. `picture` is 1 when
-[`art/<id>/still.webp`](art) exists.
+[`art/<id>/still.webp`](art) exists, 2 when `intro.avif` is beside it, and 0 with neither.
 
 `index.services` finds an extension for a paired device the list has no ID for, from the
 control service its brand's protocol sits behind, which Bluetooth lists once it is paired:
@@ -76,9 +76,18 @@ first, and only a product of the service's brand takes the service's extension.
 
 ## Pictures
 
-`art/<id>/still.webp` is a product's own picture, drawn for this repo (never a maker's photo),
-on a transparent ground, 512 px on its longest side. A device with none shows a generic shape for
-its category.
+176 products have their own pictures, every tier 1 product among them. Each was modelled and
+rendered for this repo, never copied from a maker's photo or app, on a transparent ground,
+384 x 384.
+
+| File | What it is |
+|---|---|
+| `art/<id>/intro.avif` | A 2 to 3 second animation, 30 frames a second, meant to play once |
+| `art/<id>/still.webp` | Its last frame, to show before, after or instead |
+| `art/generic/<kind>.webp` | A plain, brandless picture for a device with no picture of its own |
+
+Stop the animation on its last frame yourself: some players loop it whatever the file says.
+There is one colour per product for now, usually the most common one.
 
 ## Where it comes from
 
@@ -103,4 +112,6 @@ Release years were mostly filled in from memory and are worth checking too.
 
 ## Licence
 
-[CC0](LICENSE). The data is public domain.
+[CC0](LICENSE). The data is public domain. So are the pictures, as far as our own
+work in them goes. Product names, logos and designs belong to their makers and are here only to
+tell devices apart. This project isn't affiliated with or endorsed by any of them.

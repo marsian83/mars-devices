@@ -221,6 +221,14 @@ def service_lines(services, brands, categories, extensions):
     return lines
 
 
+def pictures(device_id):
+    has = [os.path.exists(os.path.join(ROOT, "art", device_id, name))
+           for name in ("still.webp", "intro.avif")]
+    if has[1] and not has[0]:
+        sys.exit(f"{device_id} has an intro and no still")
+    return sum(has)
+
+
 def write_index(rows):
     services = service_rules()
     brands = sorted({r["brand"] for r in rows} | {rule["brand"] for _, rule in services})
@@ -234,7 +242,7 @@ def write_index(rows):
         products.append([row["id"], brands.index(row["brand"]), row["product"],
                          categories.index(row["category"]), int(row["tier"] or 0),
                          extensions.index(row["extension"]) + 1 if row["extension"] else 0,
-                         int(os.path.exists(os.path.join(ROOT, "art", row["id"], "still.webp")))])
+                         pictures(row["id"])])
         found = [f"fastpair:{i}" for i in ids(row["fastpair_ids"])] + \
                 [i.strip() for i in row["other_ids"].split(";") if i.strip()]
         for k in found:
