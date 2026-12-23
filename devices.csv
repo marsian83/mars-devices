@@ -151,8 +151,8 @@ shokz-openrun-pro-2,Shokz,OpenRun Pro 2,open-ear,2024,1,,,,,bone conduction + ai
 sonos-ace,Sonos,Ace,headphones,2024,1,,7001CF;69034F,,base.csv,ANC,premium-audio
 sonos-roam,Sonos,Roam,speaker,2021,1,,,,,portable; no Fast Pair ID found,premium-audio
 sonos-roam-2,Sonos,Roam 2,speaker,2024,1,,,,,portable,premium-audio
-sony-dualsense-wireless-controller-ps5,Sony,DualSense Wireless Controller (PS5),controller,2020,1,,,pid:054c:0ce6;name:DualSense Wireless Controller,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h; read from the controller,"hid-playstation driver; BT name ""Wireless Controller""; many colours and Special Editions share the id",non-audio
-sony-dualshock-4-cuh-zct2-v2,Sony,"DualShock 4 (CUH-ZCT2, v2)",controller,2016,1,,,pid:054c:09cc,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Wireless Controller""; widely used on PC; v1 and v2 differ only by id; kept tier 1: still widely owned",non-audio
+sony-dualsense-wireless-controller-ps5,Sony,DualSense Wireless Controller (PS5),controller,2020,1,playstation,,pid:054c:0ce6;name:DualSense Wireless Controller,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h; read from the controller,"hid-playstation driver; BT name ""Wireless Controller""; many colours and Special Editions share the id",non-audio
+sony-dualshock-4-cuh-zct2-v2,Sony,"DualShock 4 (CUH-ZCT2, v2)",controller,2016,1,playstation,,pid:054c:09cc,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Wireless Controller""; widely used on PC; v1 and v2 differ only by id; kept tier 1: still widely owned",non-audio
 sony-srs-xb100,Sony,SRS-XB100,speaker,2023,1,,901DE3;388CC3;988701;BF7D2F,,base.csv,compact; popular,premium-audio
 sony-wf-1000xm4,Sony,WF-1000XM4,earbuds,2021,1,sony-headphones,DBE5B1;2D7A23;C8D335;C9186B;5A2B4A;CF8E40,,base.csv,ANC; kept tier 1: still widely owned,premium-audio
 sony-wf-1000xm5,Sony,WF-1000XM5,earbuds,2023,1,sony-headphones,9AE05C;E5B4B0;676036;47ECDB;F823ED;BEBAAA;14471F;5F6FCD;8A8F23,,base.csv,ANC,premium-audio
@@ -497,8 +497,8 @@ skullcandy-indy-evo,Skullcandy,Indy Evo,earbuds,2021,2,,,,,,mainstream-audio
 skullcandy-sesh-evo,Skullcandy,Sesh Evo,earbuds,2020,2,,,,,,mainstream-audio
 sonos-move,Sonos,Move,speaker,2019,2,,,,,portable,premium-audio
 sonos-move-2,Sonos,Move 2,speaker,2023,2,,,,,,premium-audio
-sony-dualsense-edge-wireless-controller,Sony,DualSense Edge Wireless Controller,controller,2023,2,,,pid:054c:0df2,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Pro pad for PS5; replaceable sticks/back buttons,non-audio
-sony-dualshock-4-cuh-zct1-v1,Sony,"DualShock 4 (CUH-ZCT1, v1)",controller,2013,2,,,pid:054c:05c4,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,original PS4 pad; older but still in use,non-audio
+sony-dualsense-edge-wireless-controller,Sony,DualSense Edge Wireless Controller,controller,2023,2,playstation,,pid:054c:0df2,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,Pro pad for PS5; replaceable sticks/back buttons,non-audio
+sony-dualshock-4-cuh-zct1-v1,Sony,"DualShock 4 (CUH-ZCT1, v1)",controller,2013,2,playstation,,pid:054c:05c4,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,original PS4 pad; older but still in use,non-audio
 sony-linkbuds,Sony,LinkBuds,earbuds,2022,2,sony-headphones,86A3FC;917E46;0D2602;64264A;8F2264;AA323D,,base.csv,ring-shaped open driver,premium-audio
 sony-linkbuds-fit,Sony,LinkBuds Fit,earbuds,2024,2,sony-headphones,DB1CDD;20D4D1;06654B;869605;615FB5;7C18F9;FC7A72;E76F1C;CCE9D5;4D9139;B841D0;42F35D;8E720E;2933B2;CEB0DF;AEE065;64565C;F46384;4FAFAE;6FEAD4,,base.csv,ANC,premium-audio
 sony-linkbuds-open,Sony,LinkBuds Open,open-ear,2024,2,sony-headphones,50D858;0686A8;0140EE;474125;D8DC4F;C37F14;78D81D;593A2C;E42C3C;2F167B;FA0496;DF80A6,,base.csv,,premium-audio
@@ -1034,7 +1034,7 @@ sonos-arc-ultra,Sonos,Arc Ultra,speaker,2024,3,,,,,soundbar,premium-audio
 sonos-era-100,Sonos,Era 100,speaker,2023,3,,,,,,premium-audio
 sonos-era-300,Sonos,Era 300,speaker,2023,3,,,,,,premium-audio
 sony-bravia-theatre-u,Sony,BRAVIA Theatre U,speaker,2024,3,,8C1706,,base.csv,neckband speaker for TV,premium-audio
-sony-dualshock-3,Sony,DualShock 3,controller,2006,3,,,pid:054c:0268,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,old; Sixaxis family; discontinued,non-audio
+sony-dualshock-3,Sony,DualShock 3,controller,2006,3,playstation,,pid:054c:0268,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,old; Sixaxis family; discontinued,non-audio
 sony-ht-ax7,Sony,HT-AX7,speaker,2022,3,,AD0012,,base.csv,portable theatre system,premium-audio
 sony-linkbuds-speaker,Sony,LinkBuds Speaker,speaker,2025,3,,102DAB;0BDE52,,base.csv,,premium-audio
 sony-linkbuds-uc,Sony,LinkBuds UC,earbuds,2024,3,sony-headphones,6133D8;BA6858,,base.csv,business,premium-audio
