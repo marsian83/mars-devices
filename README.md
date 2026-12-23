@@ -19,7 +19,7 @@
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
 ![Pictures](https://img.shields.io/badge/pictures-176-c2562a)
-![Colours](https://img.shields.io/badge/colours-99-c2562a)
+![Colours](https://img.shields.io/badge/colours-129-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 [What you get](#what-you-get) · [Match a device](#match-a-device) · [Colours](#colours) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
@@ -74,7 +74,7 @@ connects. It's public domain, so use it in your own app.
 </tr>
 </table>
 
-**The right colour, when the device says which one it is.** 99 colours of 42 products so
+**The right colour, when the device says which one it is.** 129 colours of 45 products so
 far, each with its own picture and animation:
 
 <table>
