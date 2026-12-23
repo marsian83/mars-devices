@@ -2,17 +2,210 @@
 
 <h1>mars-devices</h1>
 
-**Which Bluetooth accessory just connected, and how it tells you who it is.**
+**Which Bluetooth accessory just connected, and what it looks like.**
+
+<img src="art/sony-wh-1000xm6/still.webp" width="120" alt="Sony WH-1000XM6">
+<img src="art/samsung-galaxy-buds4-pro/still.webp" width="120" alt="Samsung Galaxy Buds4 Pro">
+<img src="art/marshall-emberton-iii/still.webp" width="120" alt="Marshall Emberton III">
+<img src="art/samsung-galaxy-watch-ultra2/still.webp" width="120" alt="Samsung Galaxy Watch Ultra2">
+<img src="art/sony-dualsense-wireless-controller-ps5/still.webp" width="120" alt="Sony DualSense controller">
+<img src="art/google-pixel-buds-pro-2/still.webp" width="120" alt="Google Pixel Buds Pro 2"><br>
+<img src="art/xiaomi-smart-band-10/still.webp" width="120" alt="Xiaomi Smart Band 10">
+<img src="art/logitech-mx-master-4/still.webp" width="120" alt="Logitech MX Master 4">
+<img src="art/nothing-ear/still.webp" width="120" alt="Nothing Ear">
+<img src="art/samsung-galaxy-smarttag2/still.webp" width="120" alt="Samsung Galaxy SmartTag2">
+<img src="art/shokz-openrun-pro-2/still.webp" width="120" alt="Shokz OpenRun Pro 2">
+<img src="art/jbl-flip-7/still.webp" width="120" alt="JBL Flip 7">
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
+![Pictures](https://img.shields.io/badge/pictures-176-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
+
+[What you get](#what-you-get) · [Match a device](#match-a-device) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
 
 </div>
 
 A list of the earbuds, headphones, speakers, watches, bands, trackers, controllers,
-keyboards and mice people actually own, with the IDs each one sends over Bluetooth. Mars uses
-it to show the right picture and settings when a device connects. It's public domain, so use it
-in your own app.
+keyboards and mice people actually own, with the IDs they send over Bluetooth and pictures
+of the popular ones. Mars uses it to show the right picture and settings when a device
+connects. It's public domain, so use it in your own app.
+
+## What you get
+
+**A name for what a device sends.** Look up the ID and get the product:
+
+| The device sends | Look up in `index.json` | You get | Picture |
+|---|---|---|---|
+| Fast Pair service data `DA 2D B1` | `fastpair["DA2DB1"]` | Google Pixel Buds Pro 2 | <img src="art/google-pixel-buds-pro-2/still.webp" width="72" alt="Google Pixel Buds Pro 2"> |
+| Samsung service data `01 67 …` | `samsung["0x0167"]` | Samsung Galaxy Buds4 Pro | <img src="art/samsung-galaxy-buds4-pro/still.webp" width="72" alt="Samsung Galaxy Buds4 Pro"> |
+| Apple manufacturer data `07 19 01 27 20 …` | `apple["0x2027"]` | Apple AirPods Pro 3 | <img src="art/apple-airpods-pro-3/still.webp" width="72" alt="Apple AirPods Pro 3"> |
+| Device ID `usb:v054Cp0CE6d0100` | `pid["054c:0ce6"]` | Sony DualSense | <img src="art/sony-dualsense-wireless-controller-ps5/still.webp" width="72" alt="Sony DualSense"> |
+
+**A record for each product**, here one row of `devices.csv` with some columns left out:
+
+```json
+{
+  "id": "samsung-galaxy-buds4-pro",
+  "brand": "Samsung",
+  "product": "Galaxy Buds4 Pro",
+  "category": "earbuds",
+  "year": "2026",
+  "tier": "1",
+  "other_ids": "samsung:0x0167;samsung:0x0168;samsung:0x0169",
+  "notes": "0x0167 Black; 0x0168 White; 0x0169 Apricot"
+}
+```
+
+**A picture and a short intro animation** for 176 products, on a transparent ground:
+
+<table>
+<tr>
+<td align="center"><img src="art/apple-airpods-pro-3/intro.avif" width="180" alt="AirPods Pro 3 intro animation"></td>
+<td align="center"><img src="art/google-pixel-buds-pro-2/intro.avif" width="180" alt="Pixel Buds Pro 2 intro animation"></td>
+<td align="center"><img src="art/sony-wh-1000xm6/intro.avif" width="180" alt="WH-1000XM6 intro animation"></td>
+<td align="center"><img src="art/sony-dualsense-wireless-controller-ps5/intro.avif" width="180" alt="DualSense intro animation"></td>
+</tr>
+<tr>
+<td align="center"><code>apple-airpods-pro-3</code></td>
+<td align="center"><code>google-pixel-buds-pro-2</code></td>
+<td align="center"><code>sony-wh-1000xm6</code></td>
+<td align="center"><code>sony-dualsense-wireless-controller-ps5</code></td>
+</tr>
+</table>
+
+**A plain picture for everything else**, one for each of 27 kinds of device:
+
+<p>
+<img src="art/generic/earbuds.webp" width="100" alt="Generic earbuds">
+<img src="art/generic/headphones.webp" width="100" alt="Generic headphones">
+<img src="art/generic/speaker.webp" width="100" alt="Generic speaker">
+<img src="art/generic/watch.webp" width="100" alt="Generic watch">
+<img src="art/generic/controller.webp" width="100" alt="Generic controller">
+<img src="art/generic/keyboard.webp" width="100" alt="Generic keyboard">
+<img src="art/generic/tracker.webp" width="100" alt="Generic tracker">
+</p>
+
+## Match a device
+
+Everything you need is `index.json` and the `art` folder. Copy them into your project, or
+fetch them:
+
+```
+https://raw.githubusercontent.com/marsian83/mars-devices/main/index.json
+https://raw.githubusercontent.com/marsian83/mars-devices/main/art/<id>/still.webp
+```
+
+Put a commit hash in place of `main` and your app only changes when you say so.
+
+### Where each ID is
+
+Try these from top to bottom and stop at the first one the index knows.
+
+| Kind | Where to read it | Index key |
+|---|---|---|
+| Fast Pair | Service data `0xFE2C`, when it is exactly 3 bytes | `fastpair`, 6 upper-case hex digits |
+| Galaxy Buds | Service data `a7a473e9-19c6-491b-aea6-7ea92b8f043a`, bytes 0 and 1, big-endian | `samsung`, such as `0x0167` |
+| AirPods and Beats | Manufacturer data of company `0x004C` that starts `07 19 00` or `07 19 01`, bytes 3 and 4, little-endian | `apple`, such as `0x2027` |
+| Controllers, keyboards, mice | Vendor and product ID, `Modalias` in BlueZ | `pid`, such as `054c:0ce6` |
+| Anything with a name | The Bluetooth name | `name`, then the product names |
+
+### In Python
+
+This needs nothing but the standard library. It returns a list, because a name like
+"AirPods Pro" belongs to several generations.
+
+```python
+import json
+import re
+
+index = json.load(open("index.json"))
+FAST_PAIR = "0000fe2c-0000-1000-8000-00805f9b34fb"
+GALAXY_BUDS = "a7a473e9-19c6-491b-aea6-7ea92b8f043a"
+APPLE = 0x004C
+
+
+def plain(name):
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def products(found):
+    return [dict(zip(index["fields"], index["products"][i]))
+            for i in (found if isinstance(found, list) else [found])]
+
+
+def by_name(name):
+    names = {}
+    for i, product in enumerate(index["products"]):
+        names.setdefault(plain(product[2]), []).append(i)
+    names |= {plain(k): v for k, v in index["keys"]["name"].items()}
+    inside = [n for n in names if len(n) >= 6 and n in plain(name)]
+    return products(names[max(inside, key=len)]) if inside else []
+
+
+def match(service_data={}, manufacturer_data={}, modalias="", name=""):
+    ids = []
+    fast_pair = service_data.get(FAST_PAIR, b"")
+    if len(fast_pair) == 3:
+        ids.append(("fastpair", fast_pair.hex().upper()))
+    buds = service_data.get(GALAXY_BUDS, b"")
+    if len(buds) >= 2:
+        ids.append(("samsung", f"0x{int.from_bytes(buds[:2], 'big'):04X}"))
+    apple = manufacturer_data.get(APPLE, b"")
+    if len(apple) >= 5 and apple[:3] in (b"\x07\x19\x00", b"\x07\x19\x01"):
+        ids.append(("apple", f"0x{int.from_bytes(apple[3:5], 'little'):04X}"))
+    if m := re.match(r"(?:usb|bluetooth):v(\w{4})p(\w{4})", modalias):
+        ids.append(("pid", f"{m[1]}:{m[2]}".lower()))
+    for scheme, value in ids:
+        if value in index["keys"][scheme]:
+            return products(index["keys"][scheme][value])
+    return by_name(name)
+
+
+def picture(product):
+    if product["picture"]:
+        return f"art/{product['id']}/still.webp"
+    return f"art/generic/{index['categories'][product['category']]}.webp"
+```
+
+```python
+>>> [buds] = match(service_data={FAST_PAIR: bytes.fromhex("DA2DB1")})
+>>> index["brands"][buds["brand"]], buds["name"]
+('Google', 'Pixel Buds Pro 2')
+>>> picture(buds)
+'art/google-pixel-buds-pro-2/still.webp'
+>>> [p["name"] for p in match(name="Alice's AirPods Pro")]
+['AirPods Pro (1st gen)', 'AirPods Pro 2 (Lightning)', 'AirPods Pro 2 (USB-C)']
+```
+
+### With a live scan
+
+[Bleak](https://github.com/hbldh/bleak) works on Linux, Windows, macOS and Android, and its
+scan results fit `match` as they are. Add this below the code above:
+
+```python
+import asyncio
+from bleak import BleakScanner
+
+
+async def main():
+    found = await BleakScanner.discover(timeout=10, return_adv=True)
+    for device, advert in found.values():
+        for product in match(advert.service_data, advert.manufacturer_data,
+                             name=advert.local_name or ""):
+            print(device.address, product["name"], picture(product))
+
+
+asyncio.run(main())
+```
+
+### Good to know
+
+- **Fast Pair IDs are only sent in pairing mode.** Remember the product when someone pairs a
+  device, because it won't tell you again once it is connected.
+- **A name is a guess.** People rename their devices, so trust an ID over a name.
+- **About a third of the list has no ID yet.** Those products can only be found by name.
+- **The AirPods and Galaxy Buds layouts aren't documented by their makers.** They come from
+  open source apps that read them, and could change with new models.
 
 ## The list
 
@@ -26,7 +219,7 @@ in your own app.
 | `year` | Release year |
 | `tier` | 1 for flagships and best sellers, 2 for popular, 3 for niche, blank for not rated yet |
 | `extension` | The Mars extension that holds its settings (noise control, EQ and so on), if one is planned |
-| `fastpair_ids` | Google Fast Pair model IDs in hex, every colour, separated by `;` |
+| `fastpair_ids` | Google Fast Pair model IDs in hex, every colour, separated by `;`, some written with `0x` in front and some without |
 | `other_ids` | Other ways it announces itself, as `scheme:value` |
 | `id_source` | Where the IDs came from |
 | `notes` | Anything else worth knowing |
