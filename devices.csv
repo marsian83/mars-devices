@@ -48,21 +48,21 @@ boat-airdopes-131,boAt,boAt Airdopes 131,earbuds,2020,1,,,,,India top seller,asi
 boat-airdopes-141,boAt,boAt Airdopes 141,earbuds,2021,1,,,,,India top seller,asia-india
 boat-rockerz-255-pro-plus,boAt,boAt Rockerz 255 Pro+,neckband,2021,1,,0xB1D058;0xCFF121,,base.csv,India top seller neckband,asia-india
 boat-rockerz-450,boAt,boAt Rockerz 450,headphones,2019,1,,,,,India top selling headphones,asia-india
-bose-quietcomfort-45,Bose,QuietComfort 45,headphones,2021,1,bose-audio,,,,ANC; no ID found; kept tier 1: still widely owned,premium-audio
-bose-quietcomfort-earbuds-ii,Bose,QuietComfort Earbuds II,earbuds,2022,1,bose-audio,,,,ANC; no ID found,premium-audio
-bose-quietcomfort-headphones,Bose,QuietComfort Headphones,headphones,2023,1,bose-audio,,,,ANC; successor of QC45; no Fast Pair ID found,premium-audio
-bose-quietcomfort-headphones-2nd-gen,Bose,QuietComfort Headphones (2nd Gen),headphones,2025,1,bose-audio,,,https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth,,tier-check
-bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,bose-audio,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv,ANC,premium-audio
-bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,bose-audio,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv,ANC flagship; 8A31B7 also in base,premium-audio
-bose-soundlink-flex,Bose,SoundLink Flex,speaker,2021,1,,,,,Fast Pair ID not in base for 1st gen; kept tier 1: still widely owned,premium-audio
-bose-soundlink-flex-2nd-gen,Bose,SoundLink Flex (2nd Gen),speaker,2023,1,,308228;6C5F61;6E7499;AA80A4,,base.csv,,premium-audio
-bose-ultra-open-earbuds,Bose,Ultra Open Earbuds,open-ear,2024,1,bose-audio,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open,premium-audio
+bose-quietcomfort-45,Bose,QuietComfort 45,headphones,2021,1,bose-audio,,btpid:009e:4039;name:Bose QC45,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://learn.microsoft.com/en-us/answers/questions/4108392,ANC; no ID found; kept tier 1: still widely owned,premium-audio
+bose-quietcomfort-earbuds-ii,Bose,QuietComfort Earbuds II,earbuds,2022,1,bose-audio,,btpid:009e:4064,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC; no ID found,premium-audio
+bose-quietcomfort-headphones,Bose,QuietComfort Headphones,headphones,2023,1,bose-audio,,btpid:009e:4075;name:Bose QC Headphones,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://forum.endeavouros.com/t/62697,ANC; successor of QC45; no Fast Pair ID found,premium-audio
+bose-quietcomfort-headphones-2nd-gen,Bose,QuietComfort Headphones (2nd Gen),headphones,2025,1,bose-audio,,btpid:009e:4083,https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,tier-check
+bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,bose-audio,00A2E2;5BACD6;76DACF;AD194F;45284E,btpid:009e:4072,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC,premium-audio
+bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,bose-audio,E19581;57559D;8A31B7;0FBFE4;0496F2,btpid:009e:4066;name:Bose QC Ultra Headphones,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://github.com/bluez/bluez/issues/1266,ANC flagship; 8A31B7 also in base,premium-audio
+bose-soundlink-flex,Bose,SoundLink Flex,speaker,2021,1,,,btpid:009e:bc59,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,Fast Pair ID not in base for 1st gen; kept tier 1: still widely owned,premium-audio
+bose-soundlink-flex-2nd-gen,Bose,SoundLink Flex (2nd Gen),speaker,2023,1,,308228;6C5F61;6E7499;AA80A4,btpid:009e:bc60;btpid:009e:bc61,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
+bose-ultra-open-earbuds,Bose,Ultra Open Earbuds,open-ear,2024,1,bose-audio,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,btpid:009e:4068,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,clip-on open,premium-audio
 bowers-wilkins-px7-s2,Bowers & Wilkins,Px7 S2,headphones,2022,1,,5E6871,,base.csv,ANC,premium-audio
 bowers-wilkins-px8,Bowers & Wilkins,Px8,headphones,2022,1,,D0101D;60EECA;834EBD,,base.csv,ANC flagship,premium-audio
 fitbit-charge-5,Fitbit,Charge 5,band,2021,1,,0xF40D8E,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
 fitbit-charge-6,Fitbit,Charge 6,band,2023,1,,0xA79037,,base.csv (Google Fast Pair model list),,mainstream-audio
 garmin-forerunner-265,Garmin,Forerunner 265,watch,2023,1,,,,,AMOLED running watch; best-seller; 265S smaller; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-vivoactive-5,Garmin,Vivoactive 5,watch,2023,1,,,,,popular mid-price; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-vivoactive-5,Garmin,Vivoactive 5,watch,2023,1,,,name:vívoactive 5,https://codeberg.org/Freeyourgadget/Gadgetbridge,popular mid-price; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 google-pixel-buds-pro,Google,Pixel Buds Pro,earbuds,2022,1,,0x9ADB11;0xF58DE7;0xF2020E;0xA7D7A0;0xD87A3E;0xC8E228;0x08A97F;0x6EDAF7;0x5A36A5,,base.csv (Google Fast Pair model list),,mainstream-audio
 google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,earbuds,2024,1,,0xC55C79;0xFB19ED;0x05D40E;0xC193F7;0x02FC97;0x2EE57B;0xDA2DB1,,base.csv (Google Fast Pair model list),,mainstream-audio
 google-pixel-watch-3,Google,Pixel Watch 3,watch,2024,1,,0xC030AA;0xA08A64;0x6BDB2D;0x7BEFA9;0xB1D227;0x2C99ED;0xB7DB48;0x4D4FA4;0xE329F2;0xD934F1;0x1E76CE;0x695D58;0x13D425;0x052038,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
@@ -82,14 +82,14 @@ jbl-tour-one-m2,JBL,Tour One M2,headphones,2022,1,,0x7BAE15;0x3E9645;0xEA3F99,,b
 jbl-tour-pro-2,JBL,Tour Pro 2,earbuds,2023,1,,0x863E48;0x2C2B35;0x28EF54,,base.csv (Google Fast Pair model list),flagship; smart case screen,mainstream-audio
 jbl-vibe-beam,JBL,Vibe Beam,earbuds,2023,1,,0xF00E97;0x2C8FC9;0x3DAD85;0x0F1B8D;0x2A12A0,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-go-air-pop,JLab,Go Air Pop,earbuds,2021,1,,,,,best-seller budget,mainstream-audio
-keychron-k2-k2-pro-k2-max,Keychron,K2 / K2 Pro / K2 Max,keyboard,2020,1,,,,,75% wireless mechanical; vendor id 3434; per-model pid unknown; Keychron Link receiver 3434:d030 per hid-ids.h,non-audio
+keychron-k2-k2-pro-k2-max,Keychron,K2 / K2 Pro / K2 Max,keyboard,2020,1,,,name:Keychron K2;name:Keychron K2 Pro;name:Keychron K2 Max,the product names in the row,75% wireless mechanical; vendor id 3434; per-model pid unknown; Keychron Link receiver 3434:d030 per hid-ids.h,non-audio
 logitech-k380-multi-device-bluetooth-keyboard,Logitech,K380 Multi-Device Bluetooth Keyboard,keyboard,2015,1,,,pid:046d:b342,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,best-selling Bluetooth keyboard; Solaar notes its HID descriptor cannot be parsed; Pebble Keys 2 K380s is the 2022 successor,non-audio
-logitech-mx-anywhere-3s,Logitech,MX Anywhere 3S,mouse,2022,1,,,,,compact travel mouse; Bluetooth LE or Bolt; id unverified,non-audio
-logitech-mx-keys-s,Logitech,MX Keys S,keyboard,2022,1,,,,,full size; Bluetooth or Bolt; predecessor MX Keys uses b35b; id of S unverified,non-audio
+logitech-mx-anywhere-3s,Logitech,MX Anywhere 3S,mouse,2022,1,,,pid:046d:b037;pid:046d:b038,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,compact travel mouse; Bluetooth LE or Bolt; id unverified,non-audio
+logitech-mx-keys-s,Logitech,MX Keys S,keyboard,2022,1,,,pid:046d:b378;pid:046d:b380,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,full size; Bluetooth or Bolt; predecessor MX Keys uses b35b; id of S unverified,non-audio
 logitech-mx-master-3,Logitech,MX Master 3,mouse,2019,1,,,pid:046d:b023,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"Bluetooth LE or Unifying; wpid 4082; BLE name ""MX Master 3""",non-audio
-logitech-mx-master-3s,Logitech,MX Master 3S,mouse,2022,1,,,,,"Bluetooth LE or Bolt; BT HID pid not in Solaar descriptors.py, so left blank; best-selling premium mouse; quiet clicks, 8K DPI; ""for Mac"" variant is a colour",non-audio
-logitech-mx-master-4,Logitech,MX Master 4,mouse,2025,1,,,,,"haptic feedback; ids not found; BLE name likely ""MX Master 4""",non-audio
-logitech-pebble-keys-2-k380s,Logitech,Pebble Keys 2 K380s,keyboard,2022,1,,,,,slim Bluetooth keyboard; id unverified,non-audio
+logitech-mx-master-3s,Logitech,MX Master 3S,mouse,2022,1,,,pid:046d:b034,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,"Bluetooth LE or Bolt; BT HID pid not in Solaar descriptors.py, so left blank; best-selling premium mouse; quiet clicks, 8K DPI; ""for Mac"" variant is a colour",non-audio
+logitech-mx-master-4,Logitech,MX Master 4,mouse,2025,1,,,pid:046d:b042,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,"haptic feedback; ids not found; BLE name likely ""MX Master 4""",non-audio
+logitech-pebble-keys-2-k380s,Logitech,Pebble Keys 2 K380s,keyboard,2022,1,,,pid:046d:b377,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,slim Bluetooth keyboard; id unverified,non-audio
 marshall-emberton-ii,Marshall,Emberton II,speaker,2022,1,marshall,0x15AE46,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
 marshall-emberton-iii,Marshall,Emberton III,speaker,2024,1,marshall,0x0A4DB9;0x125663;0x3D0AFC;0x55CFB9;0x60485F;0x69D5A3;0x73F608;0x79B799;0x7B7525;0x81BF08;0x89B946;0x917A54;0x9E2DCF;0xA2DA8B;0xBFC135;0xBFE058;0xC598DB;0xCC3F08;0xCDF233;0xE92390;0xEB8048;0xF98405,,,,mainstream-audio
 marshall-major-iv,Marshall,Major IV,headphones,2020,1,marshall,,,,"on-ear, wireless charging; very popular",mainstream-audio
@@ -104,7 +104,7 @@ nothing-cmf-buds-pro-2,Nothing,CMF Buds Pro 2,earbuds,2024,1,nothing-audio,0x0F1
 nothing-cmf-headphone-pro,Nothing,CMF Headphone Pro,headphones,2025,1,nothing-audio,0x1EFB39;0x563DA5;0x73C9EB,,base.csv; ear-web and Gadgetbridge Nothing tables,Fast Pair lists it as 24211,asia-india
 nothing-ear,Nothing,Nothing Ear,earbuds,2024,1,nothing-audio,0xA20444;0xFEB1C7,,base.csv,Ear (2024),asia-india
 nothing-ear-1,Nothing,Nothing Ear (1),earbuds,2021,1,nothing-audio,0x31D53D;0x624011,,base.csv,kept tier 1: still widely owned,asia-india
-nothing-ear-2,Nothing,Nothing Ear (2),earbuds,2023,1,nothing-audio,0xACC520;0xDEE8C0,,base.csv,Ear (2); kept tier 1: still widely owned,asia-india
+nothing-ear-2,Nothing,Nothing Ear (2),earbuds,2023,1,nothing-audio,0xACC520;0xDEE8C0,name:Ear (2),base.csv; https://codeberg.org/Freeyourgadget/Gadgetbridge,Ear (2); kept tier 1: still widely owned,asia-india
 nothing-ear-a,Nothing,Nothing Ear (a),earbuds,2024,1,nothing-audio,0x03464E;0x404D6D;0x441312;0x5E3FBC;0x839E9A;0x8B6380;0xC34F3B,,base.csv,ANC; India,asia-india
 nothing-headphone-1,Nothing,Nothing Headphone (1),headphones,2025,1,nothing-audio,0x2D6FDA;0xC19ECD,,base.csv,,asia-india
 oneplus-buds-pro-2,OnePlus,OnePlus Buds Pro 2,earbuds,2023,1,,0x0BE22D;0x84A27D;0xD23406,,base.csv,ANC; kept tier 1: still widely owned,asia-india
@@ -143,7 +143,7 @@ samsung-galaxy-watch7,Samsung,Galaxy Watch7,watch,2024,1,,,,,kept tier 1: still 
 samsung-galaxy-watch8,Samsung,Galaxy Watch8,watch,2025,1,,,,,,samsung
 samsung-galaxy-watch8-classic,Samsung,Galaxy Watch8 Classic,watch,2025,1,,,,,,samsung
 samsung-galaxy-watch9,Samsung,Galaxy Watch9,watch,2026,1,,,,,https://www.samsung.com/sg/mobile/mobile-phone-buying-guide/galaxy-watch9-watch-ultra2-specs-features/,samsung
-sennheiser-momentum-4-wireless,Sennheiser,Momentum 4 Wireless,headphones,2022,1,,,,,ANC; 60 h; not in base; no public Fast Pair ID found,premium-audio
+sennheiser-momentum-4-wireless,Sennheiser,Momentum 4 Wireless,headphones,2022,1,,,name:MOMENTUM 4,https://github.com/bluez/bluez/issues/1134,ANC; 60 h; not in base; no public Fast Pair ID found,premium-audio
 shokz-openfit,Shokz,OpenFit,open-ear,2023,1,,,,,air conduction clip-on; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
 shokz-openrun,Shokz,OpenRun,open-ear,2020,1,,,,,bone conduction; formerly Aeropex; formerly AfterShokz; not in base; no Fast Pair ID found; kept tier 1: still widely owned,premium-audio
 shokz-openrun-pro,Shokz,OpenRun Pro,open-ear,2021,1,,,,,bone conduction; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
@@ -151,7 +151,7 @@ shokz-openrun-pro-2,Shokz,OpenRun Pro 2,open-ear,2024,1,,,,,bone conduction + ai
 sonos-ace,Sonos,Ace,headphones,2024,1,,7001CF;69034F,,base.csv,ANC,premium-audio
 sonos-roam,Sonos,Roam,speaker,2021,1,,,,,portable; no Fast Pair ID found,premium-audio
 sonos-roam-2,Sonos,Roam 2,speaker,2024,1,,,,,portable,premium-audio
-sony-dualsense-wireless-controller-ps5,Sony,DualSense Wireless Controller (PS5),controller,2020,1,,,pid:054c:0ce6,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"hid-playstation driver; BT name ""Wireless Controller""; many colours and Special Editions share the id",non-audio
+sony-dualsense-wireless-controller-ps5,Sony,DualSense Wireless Controller (PS5),controller,2020,1,,,pid:054c:0ce6;name:DualSense Wireless Controller,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h; read from the controller,"hid-playstation driver; BT name ""Wireless Controller""; many colours and Special Editions share the id",non-audio
 sony-dualshock-4-cuh-zct2-v2,Sony,"DualShock 4 (CUH-ZCT2, v2)",controller,2016,1,,,pid:054c:09cc,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Wireless Controller""; widely used on PC; v1 and v2 differ only by id; kept tier 1: still widely owned",non-audio
 sony-srs-xb100,Sony,SRS-XB100,speaker,2023,1,,901DE3;388CC3;988701;BF7D2F,,base.csv,compact; popular,premium-audio
 sony-wf-1000xm4,Sony,WF-1000XM4,earbuds,2021,1,sony-headphones,DBE5B1;2D7A23;C8D335;C9186B;5A2B4A;CF8E40,,base.csv,ANC; kept tier 1: still widely owned,premium-audio
@@ -238,13 +238,13 @@ boat-wave-call,boAt,boAt Wave Call,watch,2022,2,,,,,,asia-india
 boat-xtend,boAt,boAt Xtend,watch,2021,2,,,,,India,asia-india
 boat-nirvana-ivy,boAt,Nirvana Ivy,earbuds,,2,,0x586F0E,,fast-pair-models.csv,,base
 bose-noise-cancelling-headphones-700,Bose,Noise Cancelling Headphones 700,headphones,2019,2,bose-audio,2BE547;CD8256;A7E52B;DF9BA4,,base.csv,ANC,premium-audio
-bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,bose-audio,0000F0;0100F0;F00000;F00001,,,ANC,premium-audio
-bose-quietcomfort-earbuds-2020,Bose,QuietComfort Earbuds (2020),earbuds,2020,2,bose-audio,,,,ANC; no ID found,premium-audio
+bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,bose-audio,0000F0;0100F0;F00000;F00001,btpid:009e:4020,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC,premium-audio
+bose-quietcomfort-earbuds-2020,Bose,QuietComfort Earbuds (2020),earbuds,2020,2,bose-audio,,btpid:009e:402f,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC; no ID found,premium-audio
 bose-quietcomfort-earbuds-2024,Bose,QuietComfort Earbuds (2024),earbuds,2024,2,bose-audio,,,,ANC; no ID found,premium-audio
-bose-quietcomfort-ultra-earbuds-2nd-gen,Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,bose-audio,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC,premium-audio
+bose-quietcomfort-ultra-earbuds-2nd-gen,Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,bose-audio,708AA3;31DE8F;FD97B2;F9C818;A501E2,btpid:009e:4062,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC,premium-audio
 bose-soundlink-max,Bose,SoundLink Max,speaker,2023,2,,819069;391843,,base.csv,,premium-audio
-bose-soundlink-micro,Bose,SoundLink Micro,speaker,2017,2,,,,,,premium-audio
-bose-soundlink-micro-2nd-gen,Bose,SoundLink Micro (2nd Gen),speaker,2023,2,,905605;5673A2;776E66;890B06;3EBD57;F9E4E6,,base.csv,,premium-audio
+bose-soundlink-micro,Bose,SoundLink Micro,speaker,2017,2,,,btpid:009e:4022,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
+bose-soundlink-micro-2nd-gen,Bose,SoundLink Micro (2nd Gen),speaker,2023,2,,905605;5673A2;776E66;890B06;3EBD57;F9E4E6,btpid:009e:bc58,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
 bose-soundlink-revolve-plus-ii,Bose,SoundLink Revolve+ II,speaker,2019,2,,,,,,premium-audio
 boult-audio-probass-curve,Boult,Boult Audio ProBass Curve,neckband,2021,2,,,,,India,asia-india
 boult-audio-z40,Boult,Boult Audio Z40,earbuds,2023,2,,,,,India,asia-india
@@ -282,12 +282,12 @@ garmin-fenix-8,Garmin,Fenix 8,watch,2024,2,,,,,AMOLED; 8 Pro 2025; Garmin BLE ad
 garmin-forerunner-165,Garmin,Forerunner 165,watch,2024,2,,,,,budget AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-forerunner-255,Garmin,Forerunner 255,watch,2022,2,,,,,running watch; 255S/255 Music; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-forerunner-55,Garmin,Forerunner 55,watch,2021,2,,,,,entry running watch; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-forerunner-570-970,Garmin,Forerunner 570 / 970,watch,2025,2,,,,,new 2025 lineup; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-forerunner-570-970,Garmin,Forerunner 570 / 970,watch,2025,2,,,name:Forerunner 570;name:Forerunner 970,https://codeberg.org/Freeyourgadget/Gadgetbridge,new 2025 lineup; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-forerunner-965,Garmin,Forerunner 965,watch,2023,2,,,,,premium AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-instinct-2-instinct-3,Garmin,Instinct 2 / Instinct 3,watch,2022,2,,,,,rugged; Instinct Crossover; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-venu-3-venu-3s,Garmin,Venu 3 / Venu 3S,watch,2023,2,,,,,lifestyle AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-vivoactive-6,Garmin,vivoactive 6,watch,2025,2,,,,https://us.amazon.com/gp/bestsellers/electronics/7939901011,,tier-check
-garmin-vivosmart-5,Garmin,Vivosmart 5,band,2022,2,,,,,fitness band; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-instinct-2-instinct-3,Garmin,Instinct 2 / Instinct 3,watch,2022,2,,,name:Instinct 2;name:Instinct 3,https://codeberg.org/Freeyourgadget/Gadgetbridge,rugged; Instinct Crossover; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-venu-3-venu-3s,Garmin,Venu 3 / Venu 3S,watch,2023,2,,,name:Venu 3;name:Venu 3S,https://codeberg.org/Freeyourgadget/Gadgetbridge,lifestyle AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-vivoactive-6,Garmin,vivoactive 6,watch,2025,2,,,name:vívoactive 6,https://us.amazon.com/gp/bestsellers/electronics/7939901011; https://codeberg.org/Freeyourgadget/Gadgetbridge,,tier-check
+garmin-vivosmart-5,Garmin,Vivosmart 5,band,2022,2,,,name:vívosmart 5,https://codeberg.org/Freeyourgadget/Gadgetbridge,fitness band; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 google-pixel-buds-2020,Google,Pixel Buds (2020),earbuds,2020,2,,0x0582FD;0x6B1C64;0x96FEB2;0x1CC144;0x87BD86;0xAD0FAB;0x92BBBD;0x641C2C;0xD46C23,,base.csv (Google Fast Pair model list),,mainstream-audio
 google-pixel-buds-2a,Google,Pixel Buds 2a,earbuds,2025,2,,,,,ID not in base,mainstream-audio
 google-pixel-buds-a-series,Google,Pixel Buds A-Series,earbuds,2021,2,,0x8B66AB;0x718C17;0x68C229;0x3E7540,,base.csv (Google Fast Pair model list),,mainstream-audio
@@ -356,14 +356,14 @@ jbl-xtreme-4,JBL,Xtreme 4,speaker,2024,2,,0xD654CD;0x8723EC;0x6C9BA5;0xE7C26C;0x
 jlab-epic-air-anc,JLab,Epic Air ANC,earbuds,2021,2,,0x9CF08F,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-go-air,JLab,GO Air,earbuds,2021,2,,,,,,mainstream-audio
 jlab-jbuds-air,JLab,JBuds Air,earbuds,2019,2,,,,,,mainstream-audio
-keychron-k3-k3-pro-k3-max,Keychron,K3 / K3 Pro / K3 Max,keyboard,2020,2,,,,,low-profile wireless mechanical,non-audio
-keychron-k8-k8-pro-k8-max,Keychron,K8 / K8 Pro / K8 Max,keyboard,2020,2,,,,,tenkeyless wireless mechanical,non-audio
-keychron-q1-pro-q1-max,Keychron,Q1 Pro / Q1 Max,keyboard,2023,2,,,,,QMK/VIA aluminium; Bluetooth,non-audio
+keychron-k3-k3-pro-k3-max,Keychron,K3 / K3 Pro / K3 Max,keyboard,2020,2,,,name:Keychron K3;name:Keychron K3 Pro;name:Keychron K3 Max,the product names in the row,low-profile wireless mechanical,non-audio
+keychron-k8-k8-pro-k8-max,Keychron,K8 / K8 Pro / K8 Max,keyboard,2020,2,,,name:Keychron K8;name:Keychron K8 Pro;name:Keychron K8 Max,the product names in the row,tenkeyless wireless mechanical,non-audio
+keychron-q1-pro-q1-max,Keychron,Q1 Pro / Q1 Max,keyboard,2023,2,,,name:Keychron Q1 Pro;name:Keychron Q1 Max,the product names in the row,QMK/VIA aluminium; Bluetooth,non-audio
 logitech-lift-vertical-ergonomic-mouse,Logitech,Lift (Vertical Ergonomic Mouse),mouse,2022,2,,,,,"small vertical mouse, Bluetooth or Bolt; left-hand version; id unverified",non-audio
-logitech-mx-anywhere-3,Logitech,MX Anywhere 3,mouse,2020,2,,,,,travel mouse; id not in Solaar descriptors.py,non-audio
-logitech-mx-ergo-mx-ergo-s,Logitech,MX Ergo / MX Ergo S,mouse,2017,2,,,,,trackball; Bluetooth or Unifying; id unverified; Ergo S 2022,non-audio
-logitech-mx-keys-original,Logitech,MX Keys (original),keyboard,2019,2,,,pid:046d:b35b,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"wpid 408A; BLE name ""MX Keys""; still common",non-audio
-logitech-mx-keys-mini,Logitech,MX Keys Mini,keyboard,2021,2,,,,,compact; Bluetooth or Bolt; id unverified,non-audio
+logitech-mx-anywhere-3,Logitech,MX Anywhere 3,mouse,2020,2,,,pid:046d:b025,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,travel mouse; id not in Solaar descriptors.py,non-audio
+logitech-mx-ergo-mx-ergo-s,Logitech,MX Ergo / MX Ergo S,mouse,2017,2,,,pid:046d:b01d;name:MX Ergo,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,trackball; Bluetooth or Unifying; id unverified; Ergo S 2022,non-audio
+logitech-mx-keys-original,Logitech,MX Keys (original),keyboard,2019,2,,,pid:046d:b35b;name:MX Keys,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py; https://github.com/pwr-Solaar/Solaar/blob/master/lib/logitech_receiver/descriptors.py,"wpid 408A; BLE name ""MX Keys""; still common",non-audio
+logitech-mx-keys-mini,Logitech,MX Keys Mini,keyboard,2021,2,,,pid:046d:b369;pid:046d:b36e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,compact; Bluetooth or Bolt; id unverified,non-audio
 logitech-mx-vertical,Logitech,MX Vertical,mouse,2018,2,,,pid:046d:b020;pid:046d:c08a,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,"ergonomic vertical; b020 BT, c08a USB",non-audio
 logitech-pebble-m350,Logitech,Pebble M350,mouse,2020,2,,,,,Bluetooth or 2.4G; id unverified,non-audio
 logitech-pebble-mouse-2-m350s,Logitech,Pebble Mouse 2 M350s,mouse,2022,2,,,,,"slim, Bluetooth only; very popular budget mouse; M350 (2020) uses Bolt/BT",non-audio
@@ -402,7 +402,7 @@ nothing-cmf-watch-3-pro,Nothing,CMF Watch 3 Pro,watch,2025,2,,,,,,asia-india
 nothing-cmf-watch-pro,Nothing,CMF Watch Pro,watch,2023,2,,,,,India,asia-india
 nothing-cmf-watch-pro-2,Nothing,CMF Watch Pro 2,watch,2024,2,,,,,India,asia-india
 nothing-ear-open,Nothing,Nothing Ear (open),open-ear,2024,2,nothing-audio,0xCC3444;0xFC3AAF,,base.csv,,asia-india
-nothing-ear-stick,Nothing,Nothing Ear (stick),earbuds,2022,2,nothing-audio,0x1016DD,,base.csv,,asia-india
+nothing-ear-stick,Nothing,Nothing Ear (stick),earbuds,2022,2,nothing-audio,0x1016DD,name:Ear (stick),base.csv; https://codeberg.org/Freeyourgadget/Gadgetbridge,,asia-india
 oneplus-buds-3,OnePlus,OnePlus Buds 3,earbuds,2024,2,,0x347C9F;0x7EA496;0xA7E966;0xF33254,,base.csv,,asia-india
 oneplus-buds-4,OnePlus,OnePlus Buds 4,earbuds,2025,2,,0x672861;0x75410D;0xBA3A3A;0xE91E15,,base.csv,,asia-india
 oneplus-buds-pro,OnePlus,OnePlus Buds Pro,earbuds,2021,2,,,,,ANC,asia-india
@@ -509,7 +509,7 @@ sony-srs-xe200,Sony,SRS-XE200,speaker,2022,2,,5E980E;6408B5;F42307;5EC677,,base.
 sony-srs-xe300,Sony,SRS-XE300,speaker,2022,2,,1101E3;C6EC5F;EE98D7,,base.csv,,premium-audio
 sony-ult-field-1,Sony,ULT FIELD 1,speaker,2024,2,,00FBAF;91E74F;C7B7E3;D96FDB,,base.csv,ULT line,premium-audio
 sony-ult-field-3,Sony,ULT FIELD 3,speaker,2024,2,,B65628;F47744;29F981,,base.csv,ULT line,premium-audio
-sony-ult-wear-wh-ult900n,Sony,ULT WEAR (WH-ULT900N),headphones,2024,2,sony-headphones,005896;F12D3D;F7402F;1CFD18;E8B089;499BF0,,base.csv,ULT line ANC,premium-audio
+sony-ult-wear-wh-ult900n,Sony,ULT WEAR (WH-ULT900N),headphones,2024,2,sony-headphones,005896;F12D3D;F7402F;1CFD18;E8B089;499BF0,name:ULT WEAR,base.csv; https://codeberg.org/Freeyourgadget/Gadgetbridge,ULT line ANC,premium-audio
 sony-wf-1000xm3,Sony,WF-1000XM3,earbuds,2019,2,sony-headphones,3AC95C;3BC95C;5CC938;5CC939;5CC93A;5CC93B;38C95C;39C95C,,base.csv,ANC,premium-audio
 sony-wf-c500,Sony,WF-C500,earbuds,2022,2,sony-headphones,909541;F0E18C;82BE45;DE215D,,base.csv,,premium-audio
 sony-wf-c510,Sony,WF-C510,earbuds,2024,2,sony-headphones,006E9D;CC93A6;3D1A49;9A7398,,base.csv,,premium-audio
@@ -661,14 +661,14 @@ boat-storm,boAt,boAt Storm,watch,2021,3,,,,,,asia-india
 boat-tag,boAt,boAt Tag,tracker,2024,3,,0x5DC04D;0xAF8CEF;0xD5B69E,,base.csv,,asia-india
 boat-wave-lite,boAt,boAt Wave Lite,watch,2022,3,,,,,,asia-india
 boat-wave-prime,boAt,boAt Wave Prime,watch,2022,3,,,,,,asia-india
-bose-soundlink-color-ii,Bose,SoundLink Color II,speaker,2017,3,,,,,,premium-audio
+bose-soundlink-color-ii,Bose,SoundLink Color II,speaker,2017,3,,,btpid:009e:400d,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
 bose-soundlink-home,Bose,SoundLink Home,speaker,2024,3,,,,,,premium-audio
 bose-soundlink-mini-ii,Bose,SoundLink Mini II,speaker,2015,3,,,,,,premium-audio
-bose-soundlink-plus,Bose,SoundLink Plus,speaker,2023,3,,16C653;AC7F75;134C07,,base.csv,,premium-audio
+bose-soundlink-plus,Bose,SoundLink Plus,speaker,2023,3,,16C653;AC7F75;134C07,btpid:009e:4085,base.csv; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
 bose-soundlink-revolve-ii,Bose,SoundLink Revolve II,speaker,2019,3,,,,,,premium-audio
-bose-soundsport-free,Bose,SoundSport Free,earbuds,2018,3,bose-audio,,,,,premium-audio
-bose-sport-earbuds,Bose,Sport Earbuds,earbuds,2021,3,bose-audio,,,,no ID found,premium-audio
-bose-sport-open-earbuds,Bose,Sport Open Earbuds,open-ear,2023,3,bose-audio,,,,no ID found,premium-audio
+bose-soundsport-free,Bose,SoundSport Free,earbuds,2018,3,bose-audio,,btpid:009e:4018,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,,premium-audio
+bose-sport-earbuds,Bose,Sport Earbuds,earbuds,2021,3,bose-audio,,btpid:009e:402d,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,no ID found,premium-audio
+bose-sport-open-earbuds,Bose,Sport Open Earbuds,open-ear,2023,3,bose-audio,,btpid:009e:403a,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,no ID found,premium-audio
 boult-audio-airbass-combuds,Boult,Boult Audio AirBass Combuds,earbuds,2022,3,,,,,,asia-india
 boult-audio-airbass-y1,Boult,Boult Audio Airbass Y1,earbuds,2022,3,,,,,,asia-india
 boult-audio-bass-buds-q2,Boult,Boult Audio Bass Buds Q2,earbuds,2023,3,,,,,,asia-india
@@ -741,12 +741,12 @@ fitbit-versa-lite,Fitbit,Versa Lite,watch,2019,3,,,,,,mainstream-audio
 fossil-gen-5-gen-5e-gen-5-lte,Fossil,Gen 5 / Gen 5E / Gen 5 LTE,watch,2019,3,,,,,Wear OS; discontinued,non-audio
 fossil-hybrid-hr,Fossil,Hybrid HR,watch,2018,3,,,,,no touchscreen,non-audio
 gamesir-g8-galileo-x2-pro-mobile-controller,GameSir,G8 Galileo / X2 Pro mobile controller,controller,2022,3,,,,,"phone clip pads; mostly USB-C, G8 is wired; T4 Kaleid and Nova use BT/2.4G",non-audio
-garmin-enduro-2-3,Garmin,Enduro 2 / 3,watch,2022,3,,,,,ultra distance; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-epix-gen-2-epix-pro,Garmin,Epix (Gen 2) / Epix Pro,watch,2022,3,,,,,AMOLED premium; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-enduro-2-3,Garmin,Enduro 2 / 3,watch,2022,3,,,name:Enduro 2;name:Enduro 3,https://codeberg.org/Freeyourgadget/Gadgetbridge,ultra distance; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-epix-gen-2-epix-pro,Garmin,Epix (Gen 2) / Epix Pro,watch,2022,3,,,name:epix;name:EPIX PRO,https://codeberg.org/Freeyourgadget/Gadgetbridge,AMOLED premium; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-lily-2,Garmin,Lily 2,watch,2023,3,,,,,small fashion; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-venu-sq-2,Garmin,Venu Sq 2,watch,2022,3,,,,,budget; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-venu-x1,Garmin,Venu X1,watch,2025,3,,,,,new 2025; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-vivomove-sport-trend,Garmin,Vivomove Sport / Trend,watch,2022,3,,,,,hybrid; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+garmin-vivomove-sport-trend,Garmin,Vivomove Sport / Trend,watch,2022,3,,,name:vívomove Sport;name:vívomove Trend,https://codeberg.org/Freeyourgadget/Gadgetbridge,hybrid; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 google-pixel-buds-2017,Google,Pixel Buds (2017),headphones,2017,3,,0x000006;0x060000,,base.csv (Google Fast Pair model list),neckband-style wired-link buds,mainstream-audio
 google-stadia-controller,Google,Stadia Controller,controller,2019,3,,,pid:18d1:9400,from memory (SDL gamecontrollerdb / kernel xpad lists); not re-verified,Bluetooth unlock firmware exists after Stadia shutdown; discontinued,non-audio
 hama-finder,Hama,Finder,tracker,2023,3,,0x1E5341,,base.csv,,non-audio
@@ -846,16 +846,16 @@ jlab-jbuds-open-sport,JLab,JBuds Open Sport,open-ear,2024,3,,0xD2C8F9,,base.csv 
 jlab-studio-anc,JLab,Studio ANC,headphones,2022,3,,,,,,mainstream-audio
 jlab-studio-pro-wireless-plus,JLab,Studio Pro Wireless+,headphones,2023,3,,0x2DFC43,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-work-buds,JLab,Work Buds,earbuds,2023,3,,0xB2B5DB,,base.csv (Google Fast Pair model list),,mainstream-audio
-keychron-k6-k6-pro,Keychron,K6 / K6 Pro,keyboard,2021,3,,,,,65% wireless,non-audio
+keychron-k6-k6-pro,Keychron,K6 / K6 Pro,keyboard,2021,3,,,name:Keychron K6;name:Keychron K6 Pro,the product names in the row,65% wireless,non-audio
 keychron-m3-m6-m7-wireless-mice,Keychron,M3 / M6 / M7 wireless mice,mouse,2022,3,,,,,Bluetooth or 2.4G,non-audio
 keychron-q-pro-v-max-lemokey-l3-family,Keychron,Q Pro / V Max / Lemokey L3 family,keyboard,2023,3,,,,,various; Lemokey is sub-brand,non-audio
 logitech-craft-advanced-keyboard,Logitech,Craft Advanced Keyboard,keyboard,2017,3,,,pid:046d:b350,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4066; crown dial; discontinued,non-audio
 logitech-ergo-k860,Logitech,Ergo K860,keyboard,2019,3,,,,,split ergonomic; Bluetooth or Bolt,non-audio
 logitech-ergo-m575,Logitech,Ergo M575,mouse,2020,3,,,,,trackball; Bluetooth or Unifying,non-audio
 logitech-k480-bluetooth-multi-device-keyboard,Logitech,K480 Bluetooth Multi-Device Keyboard,keyboard,2015,3,,,,,tablet cradle keyboard; in many offices; id unverified,non-audio
-logitech-keys-to-go-2,Logitech,Keys-To-Go 2,keyboard,2022,3,,,,,ultra-slim Bluetooth,non-audio
+logitech-keys-to-go-2,Logitech,Keys-To-Go 2,keyboard,2022,3,,,pid:046d:b38c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,ultra-slim Bluetooth,non-audio
 logitech-m585-m590-multi-device-silent,Logitech,M585 / M590 Multi-Device Silent,mouse,2017,3,,,,,Bluetooth LE or Unifying,non-audio
-logitech-m720-triathlon,Logitech,M720 Triathlon,mouse,2015,3,,,,,Bluetooth or Unifying; discontinued but common,non-audio
+logitech-m720-triathlon,Logitech,M720 Triathlon,mouse,2015,3,,,pid:046d:b015,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c,Bluetooth or Unifying; discontinued but common,non-audio
 logitech-mx-master-original,Logitech,MX Master (original),mouse,2015,3,,,pid:046d:b012,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4041; discontinued,non-audio
 logitech-mx-master-2s,Logitech,MX Master 2S,mouse,2017,3,,,pid:046d:b019,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,wpid 4069; discontinued; still common,non-audio
 logitech-mx-mechanical-mx-mechanical-mini,Logitech,MX Mechanical / MX Mechanical Mini,keyboard,2022,3,,,,,low-profile mechanical; id unverified,non-audio
@@ -1251,8 +1251,8 @@ boat-rockerz-650-pro,boAt,Rockerz 650 Pro,headphones,,,,0xBCF5B2,,fast-pair-mode
 boat-rockerz-prime-205,boAt,Rockerz Prime 205,headphones,,,,0x7A84F8,,fast-pair-models.csv,,base
 boat-rockerz-prime-255z,boAt,Rockerz Prime 255Z,headphones,,,,0x059103,,fast-pair-models.csv,,base
 boat-rockerz-prime-415,boAt,Rockerz Prime 415,headphones,,,,0xCF853E,,fast-pair-models.csv,,base
-bose-quietcomfort-35,Bose,QuietComfort 35,headphones,2016,,bose-audio,,,based-connect; bosectl,ANC; the first QC35; no ID found,premium-audio
-bose-quietcomfort-ultra-headphones-2nd-gen,Bose,QuietComfort Ultra Headphones (2nd Gen),headphones,2025,,bose-audio,,,based-connect; bosectl,ANC flagship; no ID found,premium-audio
+bose-quietcomfort-35,Bose,QuietComfort 35,headphones,2016,,bose-audio,,btpid:009e:400c,based-connect; bosectl; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py,ANC; the first QC35; no ID found,premium-audio
+bose-quietcomfort-ultra-headphones-2nd-gen,Bose,QuietComfort Ultra Headphones (2nd Gen),headphones,2025,,bose-audio,,btpid:009e:4082;name:Bose QC Ultra Headphones 2,based-connect; bosectl; https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://github.com/aaronsb/bosectl/issues/44,ANC flagship; no ID found,premium-audio
 britz-international-co-ltd-britz-bt6000-anc,"Britz International Co.,Ltd.",Britz BT6000 ANC,headphones,,,,0x232D01,,fast-pair-models.csv,,base
 cambridge-audio-melomania-m100,Cambridge Audio,Melomania M100,earbuds,,,,0x533FA3;0x64DF93,,fast-pair-models.csv,,base
 cleer-flow,Cleer,Cleer FLOW Ⅱ,headphones,,,,0x003D8A;0x8A3D00,,fast-pair-models.csv,,base

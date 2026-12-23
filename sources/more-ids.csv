@@ -1,0 +1,52 @@
+id,other_ids,source
+sony-dualsense-wireless-controller-ps5,name:DualSense Wireless Controller,read from the controller
+logitech-mx-master-3s,pid:046d:b034,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-anywhere-3s,pid:046d:b037;pid:046d:b038,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-keys-s,pid:046d:b378;pid:046d:b380,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-master-4,pid:046d:b042,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-pebble-keys-2-k380s,pid:046d:b377,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-anywhere-3,pid:046d:b025,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-ergo-mx-ergo-s,pid:046d:b01d;name:MX Ergo,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-keys-mini,pid:046d:b369;pid:046d:b36e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-m720-triathlon,pid:046d:b015,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-keys-to-go-2,pid:046d:b38c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-logitech-hidpp.c
+logitech-mx-keys-original,name:MX Keys,https://github.com/pwr-Solaar/Solaar/blob/master/lib/logitech_receiver/descriptors.py
+bose-quietcomfort-45,btpid:009e:4039;name:Bose QC45,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://learn.microsoft.com/en-us/answers/questions/4108392
+bose-quietcomfort-headphones,btpid:009e:4075;name:Bose QC Headphones,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://forum.endeavouros.com/t/62697
+bose-quietcomfort-headphones-2nd-gen,btpid:009e:4083,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-ultra-headphones,btpid:009e:4066;name:Bose QC Ultra Headphones,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://github.com/bluez/bluez/issues/1266
+bose-quietcomfort-ultra-headphones-2nd-gen,btpid:009e:4082;name:Bose QC Ultra Headphones 2,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py ; https://github.com/aaronsb/bosectl/issues/44
+bose-quietcomfort-35,btpid:009e:400c,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-35-ii,btpid:009e:4020,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-earbuds-2020,btpid:009e:402f,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-earbuds-ii,btpid:009e:4064,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-ultra-earbuds,btpid:009e:4072,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-quietcomfort-ultra-earbuds-2nd-gen,btpid:009e:4062,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-ultra-open-earbuds,btpid:009e:4068,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-flex,btpid:009e:bc59,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-flex-2nd-gen,btpid:009e:bc60;btpid:009e:bc61,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-micro,btpid:009e:4022,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-micro-2nd-gen,btpid:009e:bc58,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-plus,btpid:009e:4085,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundlink-color-ii,btpid:009e:400d,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-soundsport-free,btpid:009e:4018,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-sport-earbuds,btpid:009e:402d,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+bose-sport-open-earbuds,btpid:009e:403a,https://github.com/aaronsb/bosectl/blob/main/python/pybmap/catalog.py
+sennheiser-momentum-4-wireless,name:MOMENTUM 4,https://github.com/bluez/bluez/issues/1134
+garmin-vivoactive-5,name:vívoactive 5,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-vivoactive-6,name:vívoactive 6,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-vivosmart-5,name:vívosmart 5,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-vivomove-sport-trend,name:vívomove Sport;name:vívomove Trend,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-forerunner-570-970,name:Forerunner 570;name:Forerunner 970,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-venu-3-venu-3s,name:Venu 3;name:Venu 3S,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-instinct-2-instinct-3,name:Instinct 2;name:Instinct 3,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-enduro-2-3,name:Enduro 2;name:Enduro 3,https://codeberg.org/Freeyourgadget/Gadgetbridge
+garmin-epix-gen-2-epix-pro,name:epix;name:EPIX PRO,https://codeberg.org/Freeyourgadget/Gadgetbridge
+keychron-k2-k2-pro-k2-max,name:Keychron K2;name:Keychron K2 Pro;name:Keychron K2 Max,the product names in the row
+keychron-k3-k3-pro-k3-max,name:Keychron K3;name:Keychron K3 Pro;name:Keychron K3 Max,the product names in the row
+keychron-k8-k8-pro-k8-max,name:Keychron K8;name:Keychron K8 Pro;name:Keychron K8 Max,the product names in the row
+keychron-q1-pro-q1-max,name:Keychron Q1 Pro;name:Keychron Q1 Max,the product names in the row
+keychron-k6-k6-pro,name:Keychron K6;name:Keychron K6 Pro,the product names in the row
+nothing-ear-2,name:Ear (2),https://codeberg.org/Freeyourgadget/Gadgetbridge
+nothing-ear-stick,name:Ear (stick),https://codeberg.org/Freeyourgadget/Gadgetbridge
+sony-ult-wear-wh-ult900n,name:ULT WEAR,https://codeberg.org/Freeyourgadget/Gadgetbridge

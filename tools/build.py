@@ -127,6 +127,7 @@ def main():
     rows.sort(key=lambda r: (r["tier"] or "9", r["brand"].lower(), r["product"].lower()))
     assign_ids(rows)
     assign_extensions(rows)
+    add_more_ids(rows)
     out = os.path.join(ROOT, "devices.csv")
     with open(out, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
@@ -172,6 +173,17 @@ def assign_ids(rows):
             candidate, n = f"{base}-{n}", n + 1
         row["id"] = candidate
         taken.add(candidate)
+
+
+def add_more_ids(rows):
+    by_id = {row["id"]: row for row in rows}
+    for more in csv.DictReader(open(os.path.join(SOURCES, "more-ids.csv"), newline="")):
+        row = by_id.get(more["id"])
+        if not row:
+            sys.exit(f"more-ids.csv names {more['id']}, which isn't a product")
+        for column, text in (("other_ids", more["other_ids"]), ("id_source", more["source"])):
+            row[column] = "; ".join([row[column], text]) if row[column] and column == "id_source" \
+                else ";".join(t for t in (row[column], text) if t)
 
 
 def assign_extensions(rows):
