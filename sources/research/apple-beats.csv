@@ -29,18 +29,18 @@ Beats,Beats Solo 4,headphones,2024,2,yes,0x2F4F0A,apple:0x2025;name:Beats Solo 4
 Beats,Beats Studio3 Wireless,headphones,2017,1,no,,apple:0x2009;name:Beats Studio3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Over-ear ANC; W1
 Beats,Beats Studio Pro,headphones,2023,1,yes,0xA1C671,apple:0x2017;name:Beats Studio Pro,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Over-ear ANC; Fast Pair and Apple
 Beats,Beats Pill,speaker,2024,2,yes,0x4CF8E0,name:Beats Pill,base.csv,Speaker; base display name X3198; no Apple Continuity ID found
-Apple,Magic Mouse (1st gen),mouse,2009,3,no,,pid:05ac:030d;pid:004c:030d,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Battery AA; vendor 05ac USB / 004c BT
-Apple,Magic Mouse 2 (Lightning),mouse,2015,1,no,,pid:05ac:0269;pid:004c:0269,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Charges from bottom
-Apple,Magic Mouse (USB-C),mouse,2024,1,no,,pid:05ac:0323;pid:004c:0323,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name MAGICMOUSE2_USBC
-Apple,Magic Trackpad (1st gen),trackpad,2010,3,no,,pid:05ac:030e;pid:004c:030e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Category trackpad; AA batteries
-Apple,Magic Trackpad 2 (Lightning),trackpad,2015,2,no,,pid:05ac:0265;pid:004c:0265,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad
-Apple,Magic Trackpad (USB-C),trackpad,2024,2,no,,pid:05ac:0324;pid:004c:0324,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad
-Apple,Magic Keyboard (2015),keyboard,2015,2,no,,pid:05ac:0267;pid:004c:0267,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning
-Apple,Magic Keyboard with Numeric Keypad (2015),keyboard,2015,3,no,,pid:05ac:026c;pid:004c:026c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning
-Apple,Magic Keyboard (2021),keyboard,2021,1,no,,pid:05ac:029c;pid:004c:029c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,USB-C or Lightning by year
-Apple,Magic Keyboard with Touch ID (2021),keyboard,2021,2,no,,pid:05ac:029a;pid:004c:029a,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_FINGERPRINT_2021
-Apple,Magic Keyboard with Touch ID and Numeric Keypad (2021),keyboard,2021,2,no,,pid:05ac:029f;pid:004c:029f,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_NUMPAD_2021
-Apple,Magic Keyboard (USB-C),keyboard,2024,1,no,,pid:05ac:0320;pid:004c:0320,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
-Apple,Magic Keyboard with Touch ID (USB-C),keyboard,2024,2,no,,pid:05ac:0321;pid:004c:0321,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
-Apple,Magic Keyboard with Touch ID and Numeric Keypad (USB-C),keyboard,2024,2,no,,pid:05ac:0322;pid:004c:0322,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
+Apple,Magic Mouse (1st gen),mouse,2009,3,no,,pid:05ac:030d;btpid:004c:030d,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Battery AA; vendor 05ac USB / 004c BT
+Apple,Magic Mouse 2 (Lightning),mouse,2015,1,no,,pid:05ac:0269;btpid:004c:0269,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Charges from bottom
+Apple,Magic Mouse (USB-C),mouse,2024,1,no,,pid:05ac:0323;btpid:004c:0323,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name MAGICMOUSE2_USBC
+Apple,Magic Trackpad (1st gen),trackpad,2010,3,no,,pid:05ac:030e;btpid:004c:030e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Category trackpad; AA batteries
+Apple,Magic Trackpad 2 (Lightning),trackpad,2015,2,no,,pid:05ac:0265;btpid:004c:0265,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad
+Apple,Magic Trackpad (USB-C),trackpad,2024,2,no,,pid:05ac:0324;btpid:004c:0324,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad
+Apple,Magic Keyboard (2015),keyboard,2015,2,no,,pid:05ac:0267;btpid:004c:0267,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning
+Apple,Magic Keyboard with Numeric Keypad (2015),keyboard,2015,3,no,,pid:05ac:026c;btpid:004c:026c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning
+Apple,Magic Keyboard (2021),keyboard,2021,1,no,,pid:05ac:029c;btpid:004c:029c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,USB-C or Lightning by year
+Apple,Magic Keyboard with Touch ID (2021),keyboard,2021,2,no,,pid:05ac:029a;btpid:004c:029a,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_FINGERPRINT_2021
+Apple,Magic Keyboard with Touch ID and Numeric Keypad (2021),keyboard,2021,2,no,,pid:05ac:029f;btpid:004c:029f,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_NUMPAD_2021
+Apple,Magic Keyboard (USB-C),keyboard,2024,1,no,,pid:05ac:0320;btpid:004c:0320,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
+Apple,Magic Keyboard with Touch ID (USB-C),keyboard,2024,2,no,,pid:05ac:0321;btpid:004c:0321,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
+Apple,Magic Keyboard with Touch ID and Numeric Keypad (USB-C),keyboard,2024,2,no,,pid:05ac:0322;btpid:004c:0322,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh
 Beats,Beats 360,headphones,2026,1,no,,,,Launched September 2026; https://www.businesswire.com/news/home/20260922033697/en/Introducing-Beats-360-The-First-Customizable-Over-Ear-Headphone-from-Beats

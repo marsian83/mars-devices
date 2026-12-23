@@ -183,7 +183,7 @@ def assign_extensions(rows):
         row["extension"] = rules.get((row["brand"], row["category"]), "")
 
 
-UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid"}
+UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid", "btpid"}
 
 
 def built_extensions():

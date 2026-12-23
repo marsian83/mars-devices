@@ -106,7 +106,7 @@ Try these from top to bottom and stop at the first one the index knows.
 | Fast Pair | Service data `0xFE2C`, when it is exactly 3 bytes | `fastpair`, 6 upper-case hex digits |
 | Galaxy Buds | Service data `a7a473e9-19c6-491b-aea6-7ea92b8f043a`, bytes 0 and 1, big-endian | `samsung`, such as `0x0167` |
 | AirPods and Beats | Manufacturer data of company `0x004C` that starts `07 19 00` or `07 19 01`, bytes 3 and 4, little-endian | `apple`, such as `0x2027` |
-| Controllers, keyboards, mice | Vendor and product ID, `Modalias` in BlueZ | `pid`, such as `054c:0ce6` |
+| Controllers, keyboards, mice | Vendor and product ID, `Modalias` in BlueZ | `pid` when it starts with `usb:`, `btpid` when it starts with `bluetooth:`, such as `054c:0ce6` |
 | Anything with a name | The Bluetooth name | `name`, then the product names |
 
 ### In Python
@@ -153,8 +153,8 @@ def match(service_data={}, manufacturer_data={}, modalias="", name=""):
     apple = manufacturer_data.get(APPLE, b"")
     if len(apple) >= 5 and apple[:3] in (b"\x07\x19\x00", b"\x07\x19\x01"):
         ids.append(("apple", f"0x{int.from_bytes(apple[3:5], 'little'):04X}"))
-    if m := re.match(r"(?:usb|bluetooth):v(\w{4})p(\w{4})", modalias):
-        ids.append(("pid", f"{m[1]}:{m[2]}".lower()))
+    if m := re.match(r"(usb|bluetooth):v(\w{4})p(\w{4})", modalias):
+        ids.append(("pid" if m[1] == "usb" else "btpid", f"{m[2]}:{m[3]}".lower()))
     for scheme, value in ids:
         if value in index["keys"][scheme]:
             return products(index["keys"][scheme][value])
@@ -231,7 +231,8 @@ The `other_ids` schemes:
 |---|---|
 | `apple:0x2014` | Apple and Beats proximity pairing model number |
 | `samsung:0x0167` | Galaxy Buds model and colour ID, 16 bits, big-endian as the buds send it in service data `a7a473e9-19c6-491b-aea6-7ea92b8f043a` and in Samsung manufacturer data (company 0x0075) |
-| `pid:054c:0ce6` | USB or Bluetooth vendor and product ID |
+| `pid:054c:0ce6` | USB vendor and product ID (BlueZ's `Modalias` `usb:v054Cp0CE6`) |
+| `btpid:009e:4066` | Bluetooth company and product ID (`Modalias` `bluetooth:v009Ep4066`) |
 | `uuid:0xFEED` | A service UUID it advertises, shared by a whole brand |
 | `name:...` | A Bluetooth name pattern |
 
@@ -241,7 +242,7 @@ The `other_ids` schemes:
 gzipped), for looking a device up from what it announces:
 
 ```js
-const i = index.keys.fastpair["DA2DB1"]   // fastpair, apple, samsung, pid, uuid, name
+const i = index.keys.fastpair["DA2DB1"]   // fastpair, apple, samsung, pid, btpid, uuid, name
 const [id, brand, name, category, tier, extension, picture] = index.products[i]
 index.brands[brand]                        // "Google"
 index.categories[category]                 // "earbuds"
