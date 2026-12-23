@@ -19,9 +19,10 @@
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
 ![Pictures](https://img.shields.io/badge/pictures-176-c2562a)
+![Colours](https://img.shields.io/badge/colours-26-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
-[What you get](#what-you-get) · [Match a device](#match-a-device) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
+[What you get](#what-you-get) · [Match a device](#match-a-device) · [Colours](#colours) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
 
 </div>
 
@@ -70,6 +71,36 @@ connects. It's public domain, so use it in your own app.
 <td align="center"><code>google-pixel-buds-pro-2</code></td>
 <td align="center"><code>sony-wh-1000xm6</code></td>
 <td align="center"><code>sony-dualsense-wireless-controller-ps5</code></td>
+</tr>
+</table>
+
+**The right colour, when the device says which one it is.** 26 colours of 11 Galaxy Buds models so
+far, each with its own picture and animation:
+
+<table>
+<tr>
+<td align="center"><img src="art/samsung-galaxy-buds-plus/red/still.webp" width="130" alt="Galaxy Buds+, red"></td>
+<td align="center"><img src="art/samsung-galaxy-buds-plus/deep-blue/still.webp" width="130" alt="Galaxy Buds+, deep blue"></td>
+<td align="center"><img src="art/samsung-galaxy-buds-live/blue/still.webp" width="130" alt="Galaxy Buds Live, blue"></td>
+<td align="center"><img src="art/samsung-galaxy-buds-pro/violet/still.webp" width="130" alt="Galaxy Buds Pro, violet"></td>
+</tr>
+<tr>
+<td align="center">Galaxy Buds+, red</td>
+<td align="center">Galaxy Buds+, deep blue</td>
+<td align="center">Galaxy Buds Live, blue</td>
+<td align="center">Galaxy Buds Pro, violet</td>
+</tr>
+<tr>
+<td align="center"><img src="art/samsung-galaxy-buds2/olive/still.webp" width="130" alt="Galaxy Buds2, olive"></td>
+<td align="center"><img src="art/samsung-galaxy-buds2/lavender/still.webp" width="130" alt="Galaxy Buds2, lavender"></td>
+<td align="center"><img src="art/samsung-galaxy-buds2-pro/purple/still.webp" width="130" alt="Galaxy Buds2 Pro, purple"></td>
+<td align="center"><img src="art/samsung-galaxy-buds4-pro/pink-gold/still.webp" width="130" alt="Galaxy Buds4 Pro, pink gold"></td>
+</tr>
+<tr>
+<td align="center">Galaxy Buds2, olive</td>
+<td align="center">Galaxy Buds2, lavender</td>
+<td align="center">Galaxy Buds2 Pro, purple</td>
+<td align="center">Galaxy Buds4 Pro, pink gold</td>
 </tr>
 </table>
 
@@ -142,6 +173,9 @@ def by_name(name):
     return products(names[max(inside, key=len)]) if inside else []
 
 
+COLOURS = {key: colour for _, colour, keys in index["colours"] for key in keys}
+
+
 def match(service_data={}, manufacturer_data={}, modalias="", name=""):
     ids = []
     fast_pair = service_data.get(FAST_PAIR, b"")
@@ -157,11 +191,14 @@ def match(service_data={}, manufacturer_data={}, modalias="", name=""):
         ids.append(("pid" if m[1] == "usb" else "btpid", f"{m[2]}:{m[3]}".lower()))
     for scheme, value in ids:
         if value in index["keys"][scheme]:
-            return products(index["keys"][scheme][value])
+            colour = COLOURS.get(f"{scheme}:{value}")
+            return [p | {"colour": colour} for p in products(index["keys"][scheme][value])]
     return by_name(name)
 
 
 def picture(product):
+    if product.get("colour"):
+        return f"art/{product['id']}/{product['colour']}/still.webp"
     if product["picture"]:
         return f"art/{product['id']}/still.webp"
     return f"art/generic/{index['categories'][product['category']]}.webp"
@@ -173,6 +210,9 @@ def picture(product):
 ('Google', 'Pixel Buds Pro 2')
 >>> picture(buds)
 'art/google-pixel-buds-pro-2/still.webp'
+>>> [red] = match(service_data={GALAXY_BUDS: bytes.fromhex("0107")})
+>>> picture(red)
+'art/samsung-galaxy-buds-plus/red/still.webp'
 >>> [p["name"] for p in match(name="Alice's AirPods Pro")]
 ['AirPods Pro (1st gen)', 'AirPods Pro 2 (Lightning)', 'AirPods Pro 2 (USB-C)']
 ```
@@ -206,6 +246,33 @@ asyncio.run(main())
 - **About a third of the list has no ID yet.** Those products can only be found by name.
 - **The AirPods and Galaxy Buds layouts aren't documented by their makers.** They come from
   open source apps that read them, and could change with new models.
+
+## Colours
+
+Some makers give each colour its own model number, so the number a device sends also says which
+colour it is. A colour with art of its own has the same two files as the product, one folder down:
+
+```
+art/samsung-galaxy-buds-plus/still.webp        the usual picture
+art/samsung-galaxy-buds-plus/red/still.webp    the red ones
+art/samsung-galaxy-buds-plus/red/intro.avif
+```
+
+`index.colours` says which numbers mean which colour, written `scheme:value` as in `other_ids`:
+
+```js
+const [product, colour, keys] = index.colours[n]           // [120, "red", ["samsung:0x0107"]]
+keys.includes("samsung:0x0107")                            // these are the red ones
+`art/${index.products[product][0]}/${colour}/still.webp`
+```
+
+- **No match means the usual picture.** A number that isn't in `index.colours` is still in
+  `index.keys`, so you know the product and show its picture from `art/<id>/`.
+- **Never guess a colour from a name.** Names don't carry it.
+- **Remember it with the product.** Galaxy Buds always send their number, but a Fast Pair ID is only
+  sent in pairing mode.
+- **Only colours with art are listed.** [`sources/colours.csv`](sources/colours.csv) holds them, with
+  where each number came from.
 
 ## The list
 
@@ -281,7 +348,8 @@ rendered for this repo, never copied from a maker's photo or app, on a transpare
 | `art/generic/<kind>.webp` | A plain, brandless picture for a device with no picture of its own |
 
 Stop the animation on its last frame yourself: some players loop it whatever the file says.
-There is one colour per product for now, usually the most common one.
+The files directly in `art/<id>/` show the product's most common colour. The others are under
+[Colours](#colours).
 
 ## Where it comes from
 
