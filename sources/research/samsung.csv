@@ -13,7 +13,7 @@ Samsung,Galaxy Buds3 FE,earbuds,2025,2,no,,samsung:0x015B;samsung:0x015C,https:/
 Samsung,Galaxy Buds4,earbuds,2026,2,no,,samsung:0x0163;samsung:0x0164,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0163 Black; 0x0164 White; specs unverified
 Samsung,Galaxy Buds4 Pro,earbuds,2026,1,no,,samsung:0x0167;samsung:0x0168;samsung:0x0169,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0167 Black; 0x0168 White; 0x0169 Apricot
 Samsung,Galaxy Watch4,watch,2021,2,no,,,,
-Samsung,Galaxy Watch4 Classic,watch,2021,2,no,,,,"Rotating bezel"
+Samsung,Galaxy Watch4 Classic,watch,2021,2,no,,,,Rotating bezel
 Samsung,Galaxy Watch5,watch,2022,2,no,,,,
 Samsung,Galaxy Watch5 Pro,watch,2022,2,no,,,,
 Samsung,Galaxy Watch6,watch,2023,2,no,,,,
@@ -26,6 +26,10 @@ Samsung,Galaxy Watch FE,watch,2024,3,no,,,,
 Samsung,Galaxy Watch8,watch,2025,1,no,,,,
 Samsung,Galaxy Watch8 Classic,watch,2025,2,no,,,,
 Samsung,Galaxy Fit3,band,2024,3,no,,,,
-Samsung,Galaxy Ring,other,2024,2,no,,,,smart ring
+Samsung,Galaxy Ring,ring,2024,2,no,,,,smart ring
 Samsung,Galaxy SmartTag2,tracker,2023,2,no,,,,
 Samsung,Galaxy SmartTag,tracker,2021,2,no,,,,
+Samsung,Galaxy Watch9,watch,2026,1,no,,,,https://www.samsung.com/sg/mobile/mobile-phone-buying-guide/galaxy-watch9-watch-ultra2-specs-features/
+Samsung,Galaxy Watch Ultra2,watch,2026,1,no,,,,https://www.samsungmobilepress.com/articles/galaxy-unpacked-2026-first-look-watch-ultra2-watch9
+Samsung,Galaxy Buds On,open-ear,2026,1,no,,,,clip-on; https://www.samsungmobilepress.com/articles/galaxy-buds-on-comfortable-open-ear-listening-us
+Samsung,Galaxy SmartTag3,tracker,2026,1,no,,,,https://news.samsung.com/us/samsung-galaxy-smarttag3-makes-easier-keep-track-matters/

@@ -3,32 +3,46 @@ id,brand,product,category,year,tier,extension,fastpair_ids,other_ids,id_source,n
 8bitdo-ultimate-2-wireless-bluetooth-controller,8BitDo,Ultimate 2 Wireless / Bluetooth Controller,controller,2024,1,,,pid:2dc8:6011;pid:2dc8:6012,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6011 Bluetooth, 6012 wireless dongle-mode id; check exact mapping",non-audio
 8bitdo-ultimate-2c-wireless,8BitDo,Ultimate 2C Wireless,controller,2024,1,,,pid:2dc8:301b;pid:2dc8:301c;pid:2dc8:301d,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"301b BT, 301c 2.4G, 301d wired",non-audio
 8bitdo-ultimate-3-mode-controller-2-4g-bluetooth,8BitDo,Ultimate 3-mode Controller (2.4G / Bluetooth),controller,2022,1,,,,,the Ultimate Bluetooth/2.4G model (with charging dock) is the best-selling 8BitDo pad; ids not found in SDL header (2dc8:3106 recalled but unverified); Xbox and Switch editions exist,non-audio
-anker-soundcore-liberty-4-nc,Anker Soundcore,Liberty 4 NC,earbuds,2023,1,soundcore,0x06D8FC;0xD1E4E3;0x528C42;0xCE9C29;0xE9BB8F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
+anker-soundcore-liberty-4-nc,Anker Soundcore,Liberty 4 NC,earbuds,2023,1,soundcore,0x06D8FC;0xD1E4E3;0x528C42;0xCE9C29;0xE9BB8F,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
 anker-soundcore-life-p3,Anker Soundcore,Life P3,earbuds,2021,1,soundcore,,,,best-seller ANC budget; kept tier 1: still widely owned,mainstream-audio
-anker-soundcore-life-q30,Anker Soundcore,Life Q30,headphones,2020,1,soundcore,0x0685AA;0x6858CE;0x88BBD2,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
+anker-soundcore-life-q30,Anker Soundcore,Life Q30,headphones,2020,1,soundcore,0x0685AA;0x6858CE;0x88BBD2,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
 anker-soundcore-soundcore-p20i,Anker Soundcore,Soundcore P20i,earbuds,2023,1,soundcore,,,https://www.ladbible.com/technology/news/amazon-earbuds-black-friday-deals-reviews-001581-20251124,,tier-check
 anker-soundcore-soundcore-q20i,Anker Soundcore,Soundcore Q20i,headphones,2024,1,soundcore,,,https://www.amazon.com/gp/bestsellers/electronics/12097479011,,tier-check
 anker-soundcore-space-q45,Anker Soundcore,Space Q45,headphones,2023,1,soundcore,,,,,mainstream-audio
-apple-airpods-2nd-gen,Apple,AirPods (2nd gen),earbuds,2019,1,airpods,,apple:0x200F;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,H1; Lightning or wireless case; kept tier 1: still widely owned,apple-beats
+apple-airpods-1st-gen,Apple,AirPods (1st gen),earbuds,2016,1,airpods,,apple:0x2002;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Lightning case; W1,apple-beats
+apple-airpods-2nd-gen,Apple,AirPods (2nd gen),earbuds,2019,1,airpods,,apple:0x200F;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,H1; Lightning or wireless case; kept tier 1: still widely owned,apple-beats
+apple-airpods-3rd-gen,Apple,AirPods (3rd gen),earbuds,2021,1,airpods,,apple:0x2013;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,MagSafe case,apple-beats
 apple-airpods-4,Apple,AirPods 4,earbuds,2024,1,airpods,,apple:0x2019;name:AirPods 4,https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65,No ANC; 0x2019 from one source only (not on Apple Wiki list),apple-beats
 apple-airpods-4-anc,Apple,AirPods 4 (ANC),earbuds,2024,1,airpods,,apple:0x201B;name:AirPods 4,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,USB-C case; ANC,apple-beats
-apple-airpods-pro-1st-gen,Apple,AirPods Pro (1st gen),earbuds,2019,1,airpods,,apple:0x200E;name:AirPods Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,ANC; Lightning case; kept tier 1: still widely owned,apple-beats
-apple-airpods-pro-2-lightning,Apple,AirPods Pro 2 (Lightning),earbuds,2022,1,airpods,,apple:0x2014;name:AirPods Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,H2; ANC; kept tier 1: still widely owned,apple-beats
+apple-airpods-5,Apple,AirPods 5,earbuds,2026,1,airpods,,apple:0x2030;apple:0x2036,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,From one source; unverified product,apple-beats
+apple-airpods-max-lightning,Apple,AirPods Max (Lightning),headphones,2020,1,airpods,,apple:0x200A;name:AirPods Max,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,ANC over-ear,apple-beats
+apple-airpods-max-usb-c,Apple,AirPods Max (USB-C),headphones,2024,1,airpods,,apple:0x201F;name:AirPods Max,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,USB-C,apple-beats
+apple-airpods-max-2,Apple,AirPods Max 2,headphones,2026,1,airpods,,apple:0x202D,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,From one source; unverified product,apple-beats
+apple-airpods-pro-1st-gen,Apple,AirPods Pro (1st gen),earbuds,2019,1,airpods,,apple:0x200E;name:AirPods Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,ANC; Lightning case; kept tier 1: still widely owned,apple-beats
+apple-airpods-pro-2-lightning,Apple,AirPods Pro 2 (Lightning),earbuds,2022,1,airpods,,apple:0x2014;name:AirPods Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,H2; ANC; kept tier 1: still widely owned,apple-beats
 apple-airpods-pro-2-usb-c,Apple,AirPods Pro 2 (USB-C),earbuds,2023,1,airpods,,apple:0x2024;name:AirPods Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,H2; ANC; USB-C case,apple-beats
 apple-airpods-pro-3,Apple,AirPods Pro 3,earbuds,2025,1,airpods,,apple:0x2027;name:AirPods Pro 3,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Released 2025; heart-rate sensing; ID verified on hardware by pods-control,apple-beats
+apple-magic-keyboard-2015,Apple,Magic Keyboard (2015),keyboard,2015,1,,,pid:05ac:0267;pid:004c:0267,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning,apple-beats
 apple-magic-keyboard-2021,Apple,Magic Keyboard (2021),keyboard,2021,1,,,pid:05ac:029c;pid:004c:029c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,USB-C or Lightning by year; kept tier 1: still widely owned,apple-beats
 apple-magic-keyboard-usb-c,Apple,Magic Keyboard (USB-C),keyboard,2024,1,,,pid:05ac:0320;pid:004c:0320,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh,apple-beats
+apple-magic-keyboard-with-touch-id-2021,Apple,Magic Keyboard with Touch ID (2021),keyboard,2021,1,,,pid:05ac:029a;pid:004c:029a,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_FINGERPRINT_2021,apple-beats
+apple-magic-keyboard-with-touch-id-usb-c,Apple,Magic Keyboard with Touch ID (USB-C),keyboard,2024,1,,,pid:05ac:0321;pid:004c:0321,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh,apple-beats
+apple-magic-keyboard-with-touch-id-and-numeric-keypad-2021,Apple,Magic Keyboard with Touch ID and Numeric Keypad (2021),keyboard,2021,1,,,pid:05ac:029f;pid:004c:029f,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_NUMPAD_2021,apple-beats
+apple-magic-keyboard-with-touch-id-and-numeric-keypad-usb-c,Apple,Magic Keyboard with Touch ID and Numeric Keypad (USB-C),keyboard,2024,1,,,pid:05ac:0322;pid:004c:0322,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh,apple-beats
 apple-magic-mouse-usb-c,Apple,Magic Mouse (USB-C),mouse,2024,1,,,pid:05ac:0323;pid:004c:0323,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name MAGICMOUSE2_USBC,apple-beats
 apple-magic-mouse-2-lightning,Apple,Magic Mouse 2 (Lightning),mouse,2015,1,,,pid:05ac:0269;pid:004c:0269,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Charges from bottom; kept tier 1: still widely owned,apple-beats
+apple-magic-trackpad-usb-c,Apple,Magic Trackpad (USB-C),trackpad,2024,1,,,pid:05ac:0324;pid:004c:0324,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad,apple-beats
+apple-magic-trackpad-2-lightning,Apple,Magic Trackpad 2 (Lightning),trackpad,2015,1,,,pid:05ac:0265;pid:004c:0265,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad,apple-beats
 audio-technica-ath-m50xbt2,Audio-Technica,ATH-M50xBT2,headphones,2019,1,,75E11F;9C3997;66E913;5D7D5F;BE17EC,,base.csv,,premium-audio
-beats-fit-pro,Beats,Beats Fit Pro,earbuds,2021,1,airpods,,apple:0x2012;name:Beats Fit Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,H1; ANC; wing tips,apple-beats
+beats-360,Beats,Beats 360,headphones,2026,1,airpods,,,,Launched September 2026; https://www.businesswire.com/news/home/20260922033697/en/Introducing-Beats-360-The-First-Customizable-Over-Ear-Headphone-from-Beats,apple-beats
+beats-fit-pro,Beats,Beats Fit Pro,earbuds,2021,1,airpods,,apple:0x2012;name:Beats Fit Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,H1; ANC; wing tips,apple-beats
 beats-solo-4,Beats,Beats Solo 4,headphones,2024,1,airpods,0x2F4F0A,apple:0x2025;name:Beats Solo 4,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs,On-ear; base display name X3093,apple-beats
-beats-solo3-wireless,Beats,Beats Solo3 Wireless,headphones,2016,1,airpods,,apple:0x2006;name:Beats Solo3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,On-ear; W1; very common; kept tier 1: still widely owned,apple-beats
-beats-studio-buds,Beats,Beats Studio Buds,earbuds,2021,1,airpods,0x038F16,apple:0x2011;name:Beats Studio Buds,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Supports Fast Pair and Apple; ANC; kept tier 1: still widely owned,apple-beats
-beats-studio-buds-plus,Beats,Beats Studio Buds +,earbuds,2023,1,airpods,0x1C4758,apple:0x2016;name:Beats Studio Buds +,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Fast Pair and Apple; ANC; transparent variant exists,apple-beats
-beats-studio-pro,Beats,Beats Studio Pro,headphones,2023,1,airpods,0xA1C671,apple:0x2017;name:Beats Studio Pro,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Over-ear ANC; Fast Pair and Apple,apple-beats
-beats-studio3-wireless,Beats,Beats Studio3 Wireless,headphones,2017,1,airpods,,apple:0x2009;name:Beats Studio3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Over-ear ANC; W1; kept tier 1: still widely owned,apple-beats
-beats-powerbeats-pro,Beats,Powerbeats Pro,earbuds,2019,1,airpods,,apple:0x200B;name:Powerbeats Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Ear hooks; H1; kept tier 1: still widely owned,apple-beats
+beats-solo3-wireless,Beats,Beats Solo3 Wireless,headphones,2016,1,airpods,,apple:0x2006;name:Beats Solo3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,On-ear; W1; very common; kept tier 1: still widely owned,apple-beats
+beats-studio-buds,Beats,Beats Studio Buds,earbuds,2021,1,airpods,0x038F16,apple:0x2011;name:Beats Studio Buds,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Supports Fast Pair and Apple; ANC; kept tier 1: still widely owned,apple-beats
+beats-studio-buds-plus,Beats,Beats Studio Buds +,earbuds,2023,1,airpods,0x1C4758,apple:0x2016;name:Beats Studio Buds +,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Fast Pair and Apple; ANC; transparent variant exists,apple-beats
+beats-studio-pro,Beats,Beats Studio Pro,headphones,2023,1,airpods,0xA1C671,apple:0x2017;name:Beats Studio Pro,base.csv; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Over-ear ANC; Fast Pair and Apple,apple-beats
+beats-studio3-wireless,Beats,Beats Studio3 Wireless,headphones,2017,1,airpods,,apple:0x2009;name:Beats Studio3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Over-ear ANC; W1; kept tier 1: still widely owned,apple-beats
+beats-powerbeats-pro,Beats,Powerbeats Pro,earbuds,2019,1,airpods,,apple:0x200B;name:Powerbeats Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Ear hooks; H1; kept tier 1: still widely owned,apple-beats
 beats-powerbeats-pro-2,Beats,Powerbeats Pro 2,earbuds,2025,1,airpods,,apple:0x201D;name:Powerbeats Pro 2,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,H2; ANC; heart-rate; Device1 8221 on appledb.dev; verified on hardware,apple-beats
 boat-airdopes-131,boAt,boAt Airdopes 131,earbuds,2020,1,,,,,India top seller,asia-india
 boat-airdopes-141,boAt,boAt Airdopes 141,earbuds,2021,1,,,,,India top seller,asia-india
@@ -38,35 +52,35 @@ bose-quietcomfort-45,Bose,QuietComfort 45,headphones,2021,1,bose-audio,,,,ANC; n
 bose-quietcomfort-earbuds-ii,Bose,QuietComfort Earbuds II,earbuds,2022,1,bose-audio,,,,ANC; no ID found,premium-audio
 bose-quietcomfort-headphones,Bose,QuietComfort Headphones,headphones,2023,1,bose-audio,,,,ANC; successor of QC45; no Fast Pair ID found,premium-audio
 bose-quietcomfort-headphones-2nd-gen,Bose,QuietComfort Headphones (2nd Gen),headphones,2025,1,bose-audio,,,https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth,,tier-check
-bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,bose-audio,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
-bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,bose-audio,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base,premium-audio
+bose-quietcomfort-ultra-earbuds,Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,bose-audio,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv,ANC,premium-audio
+bose-quietcomfort-ultra-headphones,Bose,QuietComfort Ultra Headphones,headphones,2023,1,bose-audio,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv,ANC flagship; 8A31B7 also in base,premium-audio
 bose-soundlink-flex,Bose,SoundLink Flex,speaker,2021,1,,,,,Fast Pair ID not in base for 1st gen; kept tier 1: still widely owned,premium-audio
 bose-soundlink-flex-2nd-gen,Bose,SoundLink Flex (2nd Gen),speaker,2023,1,,308228;6C5F61;6E7499;AA80A4,,base.csv,,premium-audio
 bose-ultra-open-earbuds,Bose,Ultra Open Earbuds,open-ear,2024,1,bose-audio,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open,premium-audio
 bowers-wilkins-px7-s2,Bowers & Wilkins,Px7 S2,headphones,2022,1,,5E6871,,base.csv,ANC,premium-audio
 bowers-wilkins-px8,Bowers & Wilkins,Px8,headphones,2022,1,,D0101D;60EECA;834EBD,,base.csv,ANC flagship,premium-audio
-fitbit-charge-5,Fitbit,Charge 5,band,2021,1,,0xF40D8E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
-fitbit-charge-6,Fitbit,Charge 6,band,2023,1,,0xA79037,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+fitbit-charge-5,Fitbit,Charge 5,band,2021,1,,0xF40D8E,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
+fitbit-charge-6,Fitbit,Charge 6,band,2023,1,,0xA79037,,base.csv (Google Fast Pair model list),,mainstream-audio
 garmin-forerunner-265,Garmin,Forerunner 265,watch,2023,1,,,,,AMOLED running watch; best-seller; 265S smaller; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-vivoactive-5,Garmin,vivoactive 5,watch,2023,1,,,,https://us.amazon.com/gp/bestsellers/electronics/7939901011,,tier-check
-google-pixel-buds-pro,Google,Pixel Buds Pro,earbuds,2022,1,,0x9ADB11;0xF58DE7;0xF2020E;0xA7D7A0;0xD87A3E;0xC8E228;0x08A97F;0x6EDAF7;0x5A36A5,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,earbuds,2024,1,,0xC55C79;0xFB19ED;0x05D40E;0xC193F7;0x02FC97;0x2EE57B;0xDA2DB1,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-google-pixel-watch-3,Google,Pixel Watch 3,watch,2024,1,,0xC030AA;0xA08A64;0x6BDB2D;0x7BEFA9;0xB1D227;0x2C99ED;0xB7DB48;0x4D4FA4;0xE329F2;0xD934F1;0x1E76CE;0x695D58;0x13D425;0x052038,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
-google-pixel-watch-4,Google,Pixel Watch 4,watch,2025,1,,0x455E34;0x0B97BD;0xE1770F;0xCC5C3C;0xF1D441;0xD1D1E3;0x0C79B0;0xDDDB83;0xADEE2F;0x8F2137;0x651110;0xE53DD0;0x252A97;0x6FEBFF,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+garmin-vivoactive-5,Garmin,Vivoactive 5,watch,2023,1,,,,,popular mid-price; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
+google-pixel-buds-pro,Google,Pixel Buds Pro,earbuds,2022,1,,0x9ADB11;0xF58DE7;0xF2020E;0xA7D7A0;0xD87A3E;0xC8E228;0x08A97F;0x6EDAF7;0x5A36A5,,base.csv (Google Fast Pair model list),,mainstream-audio
+google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,earbuds,2024,1,,0xC55C79;0xFB19ED;0x05D40E;0xC193F7;0x02FC97;0x2EE57B;0xDA2DB1,,base.csv (Google Fast Pair model list),,mainstream-audio
+google-pixel-watch-3,Google,Pixel Watch 3,watch,2024,1,,0xC030AA;0xA08A64;0x6BDB2D;0x7BEFA9;0xB1D227;0x2C99ED;0xB7DB48;0x4D4FA4;0xE329F2;0xD934F1;0x1E76CE;0x695D58;0x13D425;0x052038,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
+google-pixel-watch-4,Google,Pixel Watch 4,watch,2025,1,,0x455E34;0x0B97BD;0xE1770F;0xCC5C3C;0xF1D441;0xD1D1E3;0x0C79B0;0xDDDB83;0xADEE2F;0x8F2137;0x651110;0xE53DD0;0x252A97;0x6FEBFF,,base.csv (Google Fast Pair model list),,mainstream-audio
 huawei-band-9,Huawei,Band 9,band,2024,1,,,,,,asia-india
 huawei-freebuds-pro-3,Huawei,FreeBuds Pro 3,earbuds,2023,1,huawei-audio,,,,ANC,asia-india
 huawei-freeclip,Huawei,FreeClip,open-ear,2023,1,huawei-audio,,,,clip open-ear,asia-india
 huawei-watch-gt-4,Huawei,Watch GT 4,watch,2023,1,,,,,kept tier 1: still widely owned,asia-india
 huawei-watch-gt-5,Huawei,Watch GT 5,watch,2024,1,,,,,,asia-india
-jabra-elite-3,Jabra,Elite 3,earbuds,2022,1,,0xEABD5E;0x95E790;0xC65C51;0xE829FB,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,best-seller,mainstream-audio
+jabra-elite-3,Jabra,Elite 3,earbuds,2022,1,,0xEABD5E;0x95E790;0xC65C51;0xE829FB,,base.csv (Google Fast Pair model list),best-seller,mainstream-audio
 jbl-charge-5,JBL,Charge 5,speaker,2021,1,,,,,power bank; ID not public; kept tier 1: still widely owned,mainstream-audio
-jbl-charge-6,JBL,Charge 6,speaker,2025,1,,0xA11718;0x867568;0x814C5F;0x4C5DB7;0xB1BB91;0xBC9091;0xA26B89;0x2D5F24;0x82C643;0xB85FBC;0x49327D;0x742E52;0x8FE661;0x0FB376,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-flip-6,JBL,Flip 6,speaker,2021,1,,0xAB61D5;0xF1128C;0x5BE3D4;0x3C0E94;0x071C74;0x821F66;0x92BDAD;0x6F116A;0xAA0A7D,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,IP67 portable; kept tier 1: still widely owned,mainstream-audio
-jbl-flip-7,JBL,Flip 7,speaker,2025,1,,0x4B0A86;0xE5E1F9;0x3B8D9C;0x71A9D4;0x3C8E8D;0x5D1200;0xEDC923;0x9DD38B;0xBE1C59;0x8E6260;0xAE620F;0xBEBCF8;0x9F190C;0x255215,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-charge-6,JBL,Charge 6,speaker,2025,1,,0xA11718;0x867568;0x814C5F;0x4C5DB7;0xB1BB91;0xBC9091;0xA26B89;0x2D5F24;0x82C643;0xB85FBC;0x49327D;0x742E52;0x8FE661;0x0FB376,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-flip-6,JBL,Flip 6,speaker,2021,1,,0xAB61D5;0xF1128C;0x5BE3D4;0x3C0E94;0x071C74;0x821F66;0x92BDAD;0x6F116A;0xAA0A7D,,base.csv (Google Fast Pair model list),IP67 portable; kept tier 1: still widely owned,mainstream-audio
+jbl-flip-7,JBL,Flip 7,speaker,2025,1,,0x4B0A86;0xE5E1F9;0x3B8D9C;0x71A9D4;0x3C8E8D;0x5D1200;0xEDC923;0x9DD38B;0xBE1C59;0x8E6260;0xAE620F;0xBEBCF8;0x9F190C;0x255215,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-go-3,JBL,Go 3,speaker,2020,1,,,,,best-seller; ID not public; kept tier 1: still widely owned,mainstream-audio
-jbl-tour-one-m2,JBL,Tour One M2,headphones,2022,1,,0x7BAE15;0x3E9645;0xEA3F99,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,flagship ANC,mainstream-audio
-jbl-tour-pro-2,JBL,Tour Pro 2,earbuds,2023,1,,0x863E48;0x2C2B35;0x28EF54,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,flagship; smart case screen,mainstream-audio
-jbl-vibe-beam,JBL,Vibe Beam,earbuds,2023,1,,0xF00E97;0x2C8FC9;0x3DAD85;0x0F1B8D;0x2A12A0,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-tour-one-m2,JBL,Tour One M2,headphones,2022,1,,0x7BAE15;0x3E9645;0xEA3F99,,base.csv (Google Fast Pair model list),flagship ANC,mainstream-audio
+jbl-tour-pro-2,JBL,Tour Pro 2,earbuds,2023,1,,0x863E48;0x2C2B35;0x28EF54,,base.csv (Google Fast Pair model list),flagship; smart case screen,mainstream-audio
+jbl-vibe-beam,JBL,Vibe Beam,earbuds,2023,1,,0xF00E97;0x2C8FC9;0x3DAD85;0x0F1B8D;0x2A12A0,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-go-air-pop,JLab,Go Air Pop,earbuds,2021,1,,,,,best-seller budget,mainstream-audio
 keychron-k2-k2-pro-k2-max,Keychron,K2 / K2 Pro / K2 Max,keyboard,2020,1,,,,,75% wireless mechanical; vendor id 3434; per-model pid unknown; Keychron Link receiver 3434:d030 per hid-ids.h,non-audio
 logitech-k380-multi-device-bluetooth-keyboard,Logitech,K380 Multi-Device Bluetooth Keyboard,keyboard,2015,1,,,pid:046d:b342,https://raw.githubusercontent.com/pwr-Solaar/Solaar/master/lib/logitech_receiver/descriptors.py,best-selling Bluetooth keyboard; Solaar notes its HID descriptor cannot be parsed; Pebble Keys 2 K380s is the 2022 successor,non-audio
@@ -76,9 +90,10 @@ logitech-mx-master-3,Logitech,MX Master 3,mouse,2019,1,,,pid:046d:b023,https://r
 logitech-mx-master-3s,Logitech,MX Master 3S,mouse,2022,1,,,,,"Bluetooth LE or Bolt; BT HID pid not in Solaar descriptors.py, so left blank; best-selling premium mouse; quiet clicks, 8K DPI; ""for Mac"" variant is a colour",non-audio
 logitech-mx-master-4,Logitech,MX Master 4,mouse,2025,1,,,,,"haptic feedback; ids not found; BLE name likely ""MX Master 4""",non-audio
 logitech-pebble-keys-2-k380s,Logitech,Pebble Keys 2 K380s,keyboard,2022,1,,,,,slim Bluetooth keyboard; id unverified,non-audio
-marshall-emberton-ii,Marshall,Emberton II,speaker,2022,1,marshall,0x15AE46,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
+marshall-emberton-ii,Marshall,Emberton II,speaker,2022,1,marshall,0x15AE46,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
 marshall-emberton-iii,Marshall,Emberton III,speaker,2024,1,marshall,0x0A4DB9;0x125663;0x3D0AFC;0x55CFB9;0x60485F;0x69D5A3;0x73F608;0x79B799;0x7B7525;0x81BF08;0x89B946;0x917A54;0x9E2DCF;0xA2DA8B;0xBFC135;0xBFE058;0xC598DB;0xCC3F08;0xCDF233;0xE92390;0xEB8048;0xF98405,,,,mainstream-audio
-marshall-major-v,Marshall,Major V,headphones,2024,1,marshall,0x0B3F9F;0xE6032D;0x0614B8;0xEB9C59;0x6A2F1D;0xC511D8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-major-iv,Marshall,Major IV,headphones,2020,1,marshall,,,,"on-ear, wireless charging; very popular",mainstream-audio
+marshall-major-v,Marshall,Major V,headphones,2024,1,marshall,0x0B3F9F;0xE6032D;0x0614B8;0xEB9C59;0x6A2F1D;0xC511D8,,base.csv (Google Fast Pair model list),,mainstream-audio
 microsoft-xbox-wireless-controller-series-x-s-model-1914,Microsoft,"Xbox Wireless Controller (Series X|S, model 1914)",controller,2020,1,,,pid:045e:0b13;pid:045e:0b12,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b13 is the Bluetooth LE id, 0b12 USB; the default Xbox pad on PC; also sold as Xbox Wireless Controller Series 2 colours/Special Editions",non-audio
 nintendo-joy-con-l,Nintendo,Joy-Con (L),controller,2017,1,,,pid:057e:2006,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (L)""; sold as pair; Joy-Con pair virtual id 057e:2008 (joycond)",non-audio
 nintendo-joy-con-r,Nintendo,Joy-Con (R),controller,2017,1,,,pid:057e:2007,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"BT name ""Joy-Con (R)""; right half of the pair; one picture for the pair is enough",non-audio
@@ -99,15 +114,35 @@ oneplus-nord-buds-3,OnePlus,OnePlus Nord Buds 3,earbuds,2024,1,,0x9C66F4;0xDC23A
 oneplus-nord-buds-3r,OnePlus,OnePlus Nord Buds 3r,earbuds,2025,1,,0x25975F;0x28B22E,,base.csv,,asia-india
 realme-buds-t100,realme,realme Buds T100,earbuds,2023,1,,0x2FB6CC;0x4DB87E;0x6074E8;0xD8F4E8,,base.csv,India best-seller budget,asia-india
 realme-buds-t300,realme,realme Buds T300,earbuds,2024,1,,,,,India best-seller ANC,asia-india
+samsung-galaxy-buds,Samsung,Galaxy Buds,earbuds,2019,1,galaxy-buds,,samsung:0x0101,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,Original Buds; one id for every colour,samsung
+samsung-galaxy-buds-fe,Samsung,Galaxy Buds FE,earbuds,2023,1,galaxy-buds,,samsung:0x014A;samsung:0x014B,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x014A Graphite; 0x014B White,samsung
+samsung-galaxy-buds-live,Samsung,Galaxy Buds Live,earbuds,2020,1,galaxy-buds,,samsung:0x0116;samsung:0x0117;samsung:0x0118;samsung:0x0119;samsung:0x011A;samsung:0x011B;samsung:0x011C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0116 Black; 0x0117 White; 0x0118 Bronze; 0x0119 Red; 0x011A Blue; 0x011B Thom Browne; 0x011C Grey; bean shape; ANC,samsung
+samsung-galaxy-buds-on,Samsung,Galaxy Buds On,open-ear,2026,1,,,,,clip-on; https://www.samsungmobilepress.com/articles/galaxy-buds-on-comfortable-open-ear-listening-us,samsung
 samsung-galaxy-buds-pro,Samsung,Galaxy Buds Pro,earbuds,2021,1,galaxy-buds,,samsung:0x012A;samsung:0x012B;samsung:0x012C;samsung:0x012D,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x012A Black; 0x012B Silver; 0x012C Violet; 0x012D White; ANC; kept tier 1: still widely owned,samsung
+samsung-galaxy-buds-plus,Samsung,Galaxy Buds+,earbuds,2020,1,galaxy-buds,,samsung:0x0102;samsung:0x0103;samsung:0x0104;samsung:0x0105;samsung:0x0106;samsung:0x0107;samsung:0x0108;samsung:0x0109;samsung:0x010A,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0102 Blue; 0x0103 Pink; 0x0104 Black; 0x0105 White; 0x0106 Thom Browne; 0x0107 Red; 0x0108 Deep Blue; 0x0109 Olympic (unreleased); 0x010A Purple,samsung
 samsung-galaxy-buds2,Samsung,Galaxy Buds2,earbuds,2021,1,galaxy-buds,,samsung:0x0139;samsung:0x013A;samsung:0x013B;samsung:0x013C;samsung:0x013D;samsung:0x013E;samsung:0x013F;samsung:0x0140;samsung:0x0141,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0139 White; 0x013A Black; 0x013B Yellow (unreleased); 0x013C Green; 0x013D Violet; 0x013E Thom Browne; 0x013F Maison Kitsune; 0x0140 Absolute Black; 0x0141 Grey; ANC; kept tier 1: still widely owned,samsung
 samsung-galaxy-buds2-pro,Samsung,Galaxy Buds2 Pro,earbuds,2022,1,galaxy-buds,,samsung:0x0145;samsung:0x0146;samsung:0x0147;samsung:0x0148,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0145 unnamed (read as grey); 0x0146 Grey; 0x0147 White; 0x0148 Violet; ANC,samsung
 samsung-galaxy-buds3,Samsung,Galaxy Buds3,earbuds,2024,1,galaxy-buds,,samsung:0x014D;samsung:0x014E,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x014D Silver; 0x014E White; stem design,samsung
 samsung-galaxy-buds3-fe,Samsung,Galaxy Buds3 FE,earbuds,2025,1,galaxy-buds,,samsung:0x015B;samsung:0x015C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x015B Silver; 0x015C White,samsung
 samsung-galaxy-buds3-pro,Samsung,Galaxy Buds3 Pro,earbuds,2024,1,galaxy-buds,,samsung:0x0154;samsung:0x0155,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0154 Silver; 0x0155 White; stem design; ANC,samsung
+samsung-galaxy-buds4,Samsung,Galaxy Buds4,earbuds,2026,1,galaxy-buds,,samsung:0x0163;samsung:0x0164,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0163 Black; 0x0164 White; specs unverified,samsung
 samsung-galaxy-buds4-pro,Samsung,Galaxy Buds4 Pro,earbuds,2026,1,galaxy-buds,,samsung:0x0167;samsung:0x0168;samsung:0x0169,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0167 Black; 0x0168 White; 0x0169 Apricot,samsung
+samsung-galaxy-ring,Samsung,Galaxy Ring,ring,2024,1,,,,,smart ring,samsung
+samsung-galaxy-smarttag,Samsung,Galaxy SmartTag,tracker,2021,1,,,,,,samsung
+samsung-galaxy-smarttag2,Samsung,Galaxy SmartTag2,tracker,2023,1,,,,,,samsung
+samsung-galaxy-smarttag3,Samsung,Galaxy SmartTag3,tracker,2026,1,,,,,https://news.samsung.com/us/samsung-galaxy-smarttag3-makes-easier-keep-track-matters/,samsung
+samsung-galaxy-watch-ultra,Samsung,Galaxy Watch Ultra,watch,2024,1,,,,,,samsung
+samsung-galaxy-watch-ultra2,Samsung,Galaxy Watch Ultra2,watch,2026,1,,,,,https://www.samsungmobilepress.com/articles/galaxy-unpacked-2026-first-look-watch-ultra2-watch9,samsung
+samsung-galaxy-watch4,Samsung,Galaxy Watch4,watch,2021,1,,,,,,samsung
+samsung-galaxy-watch4-classic,Samsung,Galaxy Watch4 Classic,watch,2021,1,,,,,Rotating bezel,samsung
+samsung-galaxy-watch5,Samsung,Galaxy Watch5,watch,2022,1,,,,,,samsung
+samsung-galaxy-watch5-pro,Samsung,Galaxy Watch5 Pro,watch,2022,1,,,,,,samsung
+samsung-galaxy-watch6,Samsung,Galaxy Watch6,watch,2023,1,,,,,,samsung
+samsung-galaxy-watch6-classic,Samsung,Galaxy Watch6 Classic,watch,2023,1,,,,,,samsung
 samsung-galaxy-watch7,Samsung,Galaxy Watch7,watch,2024,1,,,,,kept tier 1: still widely owned,samsung
 samsung-galaxy-watch8,Samsung,Galaxy Watch8,watch,2025,1,,,,,,samsung
+samsung-galaxy-watch8-classic,Samsung,Galaxy Watch8 Classic,watch,2025,1,,,,,,samsung
+samsung-galaxy-watch9,Samsung,Galaxy Watch9,watch,2026,1,,,,,https://www.samsung.com/sg/mobile/mobile-phone-buying-guide/galaxy-watch9-watch-ultra2-specs-features/,samsung
 sennheiser-momentum-4-wireless,Sennheiser,Momentum 4 Wireless,headphones,2022,1,,,,,ANC; 60 h; not in base; no public Fast Pair ID found,premium-audio
 shokz-openfit,Shokz,OpenFit,open-ear,2023,1,,,,,air conduction clip-on; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
 shokz-openrun,Shokz,OpenRun,open-ear,2020,1,,,,,bone conduction; formerly Aeropex; formerly AfterShokz; not in base; no Fast Pair ID found; kept tier 1: still widely owned,premium-audio
@@ -126,8 +161,8 @@ sony-wh-1000xm5,Sony,WH-1000XM5,headphones,2022,1,sony-headphones,AAD97E;803861;
 sony-wh-1000xm6,Sony,WH-1000XM6,headphones,2025,1,sony-headphones,2AB3EF;70347B;610D7B;CC2859;0CA28F;62F690;D87C41;3DD340;DDCAE5;98CFD8;033E0A;1FB180,,base.csv,ANC flagship,premium-audio
 sony-wh-ch520,Sony,WH-CH520,headphones,2023,1,sony-headphones,3086A0;FB402F;1CC3D3;C2A0D2;697D1C;0F2D16,,base.csv,budget; India best-seller,premium-audio
 technics-eah-az80,Technics,EAH-AZ80,earbuds,2023,1,,87B926,,base.csv,ANC,premium-audio
-ultimate-ears-wonderboom-3,Ultimate Ears,WONDERBOOM 3,speaker,2022,1,,0x65631D;0x05A963;0xC2AA45;0x28262C;0xF4CC75;0x5529E5,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,kept tier 1: still widely owned,mainstream-audio
-ultimate-ears-wonderboom-4,Ultimate Ears,WONDERBOOM 4,speaker,2025,1,,0xB0A22F;0x8BF261;0xDCE90F;0xF2FDF7;0xDDE00C;0x6E6EA6,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+ultimate-ears-wonderboom-3,Ultimate Ears,WONDERBOOM 3,speaker,2022,1,,0x65631D;0x05A963;0xC2AA45;0x28262C;0xF4CC75;0x5529E5,,base.csv (Google Fast Pair model list),kept tier 1: still widely owned,mainstream-audio
+ultimate-ears-wonderboom-4,Ultimate Ears,WONDERBOOM 4,speaker,2025,1,,0xB0A22F;0x8BF261;0xDCE90F;0xF2FDF7;0xDDE00C;0x6E6EA6,,base.csv (Google Fast Pair model list),,mainstream-audio
 xiaomi-buds-5,Xiaomi,Xiaomi Buds 5,earbuds,2024,1,,0x4B44C2;0x83134D;0x8DC8C1;0x94A9A3,,base.csv,ANC,asia-india
 xiaomi-smart-band-10,Xiaomi,Xiaomi Smart Band 10,band,2025,1,,,,,,asia-india
 xiaomi-smart-band-8,Xiaomi,Xiaomi Smart Band 8,band,2023,1,,,,,kept tier 1: still widely owned,asia-india
@@ -145,31 +180,23 @@ amazfit-gtr-4,Amazfit,Amazfit GTR 4,watch,2022,2,,,,,,asia-india
 amazfit-gts-2-mini,Amazfit,Amazfit GTS 2 Mini,watch,2020,2,,,,,,asia-india
 amazfit-gts-4,Amazfit,Amazfit GTS 4,watch,2022,2,,,,,,asia-india
 amazfit-t-rex-2,Amazfit,Amazfit T-Rex 2,watch,2022,2,,,,,,asia-india
-anker-soundcore-a40,Anker Soundcore,A40,earbuds,2022,2,soundcore,0xA0C324;0x48E36F;0xCF3CB8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-boom-2,Anker Soundcore,Boom 2,speaker,2021,2,,0x922900;0xBE8318;0x8F95F8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-a40,Anker Soundcore,A40,earbuds,2022,2,soundcore,0xA0C324;0x48E36F;0xCF3CB8,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-boom-2,Anker Soundcore,Boom 2,speaker,2021,2,,0x922900;0xBE8318;0x8F95F8,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-liberty-3-pro,Anker Soundcore,Liberty 3 Pro,earbuds,2021,2,soundcore,,,,,mainstream-audio
-anker-soundcore-liberty-4-pro,Anker Soundcore,Liberty 4 Pro,earbuds,2023,2,soundcore,0x55DA8D;0x561440;0xF71385;0x725317;0x08E0CC;0x8A9C22,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-liberty-5,Anker Soundcore,Liberty 5,earbuds,2025,2,soundcore,0x80C193;0x86D42B;0x787DF4;0x9E519D;0xDA4E76,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-liberty-4-pro,Anker Soundcore,Liberty 4 Pro,earbuds,2023,2,soundcore,0x55DA8D;0x561440;0xF71385;0x725317;0x08E0CC;0x8A9C22,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-liberty-5,Anker Soundcore,Liberty 5,earbuds,2025,2,soundcore,0x80C193;0x86D42B;0x787DF4;0x9E519D;0xDA4E76,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-liberty-air-2-pro,Anker Soundcore,Liberty Air 2 Pro,earbuds,2021,2,soundcore,,,,,mainstream-audio
 anker-soundcore-life-q20,Anker Soundcore,Life Q20,headphones,2019,2,soundcore,,,,,mainstream-audio
-anker-soundcore-motion-300,Anker Soundcore,Motion 300,speaker,2022,2,,0xE020C1;0xA5FBF3;0x3B5EA8;0x9CB881;0xA92124;0xBF8B29,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-motion-300,Anker Soundcore,Motion 300,speaker,2022,2,,0xE020C1;0xA5FBF3;0x3B5EA8;0x9CB881;0xA92124;0xBF8B29,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-motion-plus,Anker Soundcore,Motion+,speaker,2019,2,,,,,,mainstream-audio
-anker-soundcore-p40i,Anker Soundcore,P40i,earbuds,2024,2,soundcore,0xDBC355;0xA6ED8E;0x742E56;0xE9D489,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-p40i,Anker Soundcore,P40i,earbuds,2024,2,soundcore,0xDBC355;0xA6ED8E;0x742E56;0xE9D489,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-r50i,Anker Soundcore,R50i,earbuds,2023,2,soundcore,,,,budget; strong in India,mainstream-audio
 anker-soundcore-soundcore-p30i,Anker Soundcore,Soundcore P30i,earbuds,2025,2,soundcore,,,https://www.amazon.com/Soundcore-P20i-Bluetooth-Water-Resistant-Customization/dp/B0FM8Q6H89,,tier-check
-anker-soundcore-space-one,Anker Soundcore,Space One,headphones,2023,2,soundcore,0x256B54;0x4E04EC;0xDEDD6F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-space-one-pro,Anker Soundcore,Space One Pro,headphones,2024,2,soundcore,0x268687;0x7C3C65,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-apple-airpods-1st-gen,Apple,AirPods (1st gen),earbuds,2016,2,airpods,,apple:0x2002;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Lightning case; W1,apple-beats
-apple-airpods-3rd-gen,Apple,AirPods (3rd gen),earbuds,2021,2,airpods,,apple:0x2013;name:AirPods,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,MagSafe case,apple-beats
-apple-airpods-max-lightning,Apple,AirPods Max (Lightning),headphones,2020,2,airpods,,apple:0x200A;name:AirPods Max,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,ANC over-ear,apple-beats
-apple-airpods-max-usb-c,Apple,AirPods Max (USB-C),headphones,2024,2,airpods,,apple:0x201F;name:AirPods Max,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,USB-C,apple-beats
-apple-magic-keyboard-2015,Apple,Magic Keyboard (2015),keyboard,2015,2,,,pid:05ac:0267;pid:004c:0267,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning,apple-beats
-apple-magic-keyboard-with-touch-id-2021,Apple,Magic Keyboard with Touch ID (2021),keyboard,2021,2,,,pid:05ac:029a;pid:004c:029a,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_FINGERPRINT_2021,apple-beats
-apple-magic-keyboard-with-touch-id-usb-c,Apple,Magic Keyboard with Touch ID (USB-C),keyboard,2024,2,,,pid:05ac:0321;pid:004c:0321,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh,apple-beats
-apple-magic-keyboard-with-touch-id-and-numeric-keypad-2021,Apple,Magic Keyboard with Touch ID and Numeric Keypad (2021),keyboard,2021,2,,,pid:05ac:029f;pid:004c:029f,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Linux name KEYBOARD_NUMPAD_2021,apple-beats
-apple-magic-keyboard-with-touch-id-and-numeric-keypad-usb-c,Apple,Magic Keyboard with Touch ID and Numeric Keypad (USB-C),keyboard,2024,2,,,pid:05ac:0322;pid:004c:0322,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,2024 refresh,apple-beats
-apple-magic-trackpad-usb-c,Apple,Magic Trackpad (USB-C),other,2024,2,,,pid:05ac:0324;pid:004c:0324,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad,apple-beats
-apple-magic-trackpad-2-lightning,Apple,Magic Trackpad 2 (Lightning),other,2015,2,,,pid:05ac:0265;pid:004c:0265,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Trackpad,apple-beats
+anker-soundcore-space-one,Anker Soundcore,Space One,headphones,2023,2,soundcore,0x256B54;0x4E04EC;0xDEDD6F,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-space-one-pro,Anker Soundcore,Space One Pro,headphones,2024,2,soundcore,0x268687;0x7C3C65,,base.csv (Google Fast Pair model list),,mainstream-audio
+apple-magic-keyboard-with-numeric-keypad-2015,Apple,Magic Keyboard with Numeric Keypad (2015),keyboard,2015,2,,,pid:05ac:026c;pid:004c:026c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning,apple-beats
+apple-magic-mouse-1st-gen,Apple,Magic Mouse (1st gen),mouse,2009,2,,,pid:05ac:030d;pid:004c:030d,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Battery AA; vendor 05ac USB / 004c BT,apple-beats
+apple-magic-trackpad-1st-gen,Apple,Magic Trackpad (1st gen),trackpad,2010,2,,,pid:05ac:030e;pid:004c:030e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Category trackpad; AA batteries,apple-beats
 audio-technica-ath-cks50tw,Audio-Technica,ATH-CKS50TW,earbuds,2020,2,,E6E771;4372AE;F3E8C5,,base.csv,,premium-audio
 audio-technica-ath-m20xbt,Audio-Technica,ATH-M20xBT,headphones,2020,2,,CAB6B8;B7AE32,,base.csv,,premium-audio
 audio-technica-ath-s220bt,Audio-Technica,ATH-S220BT,headphones,2020,2,,D55BE5;AB2263;4D1AEB;2D5784,,base.csv,,premium-audio
@@ -184,12 +211,12 @@ bang-olufsen-beoplay-h95,Bang & Olufsen,Beoplay H95,headphones,2020,2,,28A7EE,,b
 bang-olufsen-beoplay-hx,Bang & Olufsen,Beoplay HX,headphones,2021,2,,30DFC2,,base.csv,ANC,premium-audio
 bang-olufsen-beosound-a1-2nd-gen,Bang & Olufsen,Beosound A1 2nd Gen,speaker,2022,2,,2519F0,,base.csv,,premium-audio
 bang-olufsen-beosound-explore,Bang & Olufsen,Beosound Explore,speaker,2022,2,,C40890,,base.csv,,premium-audio
-beats-flex,Beats,Beats Flex,neckband,2020,2,airpods,,apple:0x2010;name:Beats Flex,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Magnetic neckband earbuds; W1,apple-beats
+beats-flex,Beats,Beats Flex,neckband,2020,2,airpods,,apple:0x2010;name:Beats Flex,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Magnetic neckband earbuds; W1,apple-beats
 beats-pill,Beats,Beats Pill,speaker,2024,2,,0x4CF8E0,name:Beats Pill,base.csv,Speaker; base display name X3198; no Apple Continuity ID found,apple-beats
 beats-solo-buds,Beats,Beats Solo Buds,earbuds,2024,2,airpods,0x6A83E4,apple:0x2026;name:Beats Solo Buds,base.csv; https://theapplewiki.com; https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,No ANC; base display name X2849,apple-beats
-beats-x,Beats,Beats X,neckband,2016,2,airpods,,apple:0x2005;name:BeatsX,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Neckband; W1; discontinued,apple-beats
+beats-x,Beats,Beats X,neckband,2016,2,airpods,,apple:0x2005;name:BeatsX,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Neckband; W1; discontinued,apple-beats
 beats-powerbeats-fit,Beats,Powerbeats Fit,earbuds,2026,2,airpods,,apple:0x202F;name:Powerbeats Fit,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://appledb.dev/device-selection/Beats-Earbuds.html,Device1 8239; ANC,apple-beats
-beats-powerbeats3-wireless,Beats,Powerbeats3 Wireless,neckband,2016,2,airpods,,apple:0x2003;name:Powerbeats3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,Neckband; W1,apple-beats
+beats-powerbeats3-wireless,Beats,Powerbeats3 Wireless,neckband,2016,2,airpods,,apple:0x2003;name:Powerbeats3,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Neckband; W1,apple-beats
 beyerdynamic-space,Beyerdynamic,Space,speaker,2023,2,,630F4A;B3ABB4;DA0F83,,base.csv,speakerphone,premium-audio
 boat-airdopes-prime-701-anc,boAt,Airdopes Prime 701 ANC,earbuds,,2,,0x487204,,fast-pair-models.csv,,base
 boat-airdopes-121,boAt,boAt Airdopes 121,earbuds,2019,2,,,,,,asia-india
@@ -210,8 +237,8 @@ boat-stone-352,boAt,boAt Stone 352,speaker,2020,2,,,,,India,asia-india
 boat-wave-call,boAt,boAt Wave Call,watch,2022,2,,,,,,asia-india
 boat-xtend,boAt,boAt Xtend,watch,2021,2,,,,,India,asia-india
 boat-nirvana-ivy,boAt,Nirvana Ivy,earbuds,,2,,0x586F0E,,fast-pair-models.csv,,base
-bose-noise-cancelling-headphones-700,Bose,Noise Cancelling Headphones 700,headphones,2019,2,bose-audio,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC,premium-audio
-bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,bose-audio,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)",premium-audio
+bose-noise-cancelling-headphones-700,Bose,Noise Cancelling Headphones 700,headphones,2019,2,bose-audio,2BE547;CD8256;A7E52B;DF9BA4,,base.csv,ANC,premium-audio
+bose-quietcomfort-35-ii,Bose,QuietComfort 35 II,headphones,2017,2,bose-audio,0000F0;0100F0;F00000;F00001,,,ANC,premium-audio
 bose-quietcomfort-earbuds-2020,Bose,QuietComfort Earbuds (2020),earbuds,2020,2,bose-audio,,,,ANC; no ID found,premium-audio
 bose-quietcomfort-earbuds-2024,Bose,QuietComfort Earbuds (2024),earbuds,2024,2,bose-audio,,,,ANC; no ID found,premium-audio
 bose-quietcomfort-ultra-earbuds-2nd-gen,Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,bose-audio,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC,premium-audio
@@ -241,13 +268,13 @@ edifier-w820nb-plus,Edifier,Edifier W820NB Plus,headphones,2021,2,,,,,,asia-indi
 edifier-x3-pro,Edifier,Edifier X3 Pro,earbuds,2022,2,,,,,,asia-india
 fire-boltt-ninja-call-pro-plus,Fire-Boltt,Fire-Boltt Ninja Call Pro Plus,watch,2023,2,,,,https://www.ndtvshopping.com/electronics/best-smartwatches-from-noise-fire-boltt-and-boat-on-flipkart-7998907,,tier-check
 fire-boltt-phoenix-ultra,Fire-Boltt,Fire-Boltt Phoenix Ultra,watch,2023,2,,,,https://www.analyticsinsight.net/smartwatch/top-10-noise-smart-watches-in-india-2026,,tier-check
-fitbit-charge-4,Fitbit,Charge 4,band,2020,2,,0x5CEE3C,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-inspire-2,Fitbit,Inspire 2,band,2020,2,,0x7873EF,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-inspire-3,Fitbit,Inspire 3,band,2022,2,,0xB3BC8B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-sense-2,Fitbit,Sense 2,watch,2022,2,,0x6D3D3E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-versa-2,Fitbit,Versa 2,watch,2019,2,,0x23DC9B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-versa-3,Fitbit,Versa 3,watch,2020,2,,0x129896,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-versa-4,Fitbit,Versa 4,watch,2022,2,,0xBB98C8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+fitbit-charge-4,Fitbit,Charge 4,band,2020,2,,0x5CEE3C,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-inspire-2,Fitbit,Inspire 2,band,2020,2,,0x7873EF,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-inspire-3,Fitbit,Inspire 3,band,2022,2,,0xB3BC8B,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-sense-2,Fitbit,Sense 2,watch,2022,2,,0x6D3D3E,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-versa-2,Fitbit,Versa 2,watch,2019,2,,0x23DC9B,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-versa-3,Fitbit,Versa 3,watch,2020,2,,0x129896,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-versa-4,Fitbit,Versa 4,watch,2022,2,,0xBB98C8,,base.csv (Google Fast Pair model list),,mainstream-audio
 fossil-gen-6,Fossil,Gen 6,watch,2021,2,,,,,Wear OS; Fossil exited smartwatches 2024,non-audio
 gamesir-nova-lite,GameSir,GameSir Nova Lite,controller,2024,2,,,,https://gamepadsquire.com/guides/best-gaming-controllers-2026-buying-guide/,,tier-check
 garmin-fenix-7,Garmin,Fenix 7,watch,2022,2,,,,,multisport; 7S/7X; Pro variants; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
@@ -259,14 +286,13 @@ garmin-forerunner-570-970,Garmin,Forerunner 570 / 970,watch,2025,2,,,,,new 2025 
 garmin-forerunner-965,Garmin,Forerunner 965,watch,2023,2,,,,,premium AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-instinct-2-instinct-3,Garmin,Instinct 2 / Instinct 3,watch,2022,2,,,,,rugged; Instinct Crossover; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-venu-3-venu-3s,Garmin,Venu 3 / Venu 3S,watch,2023,2,,,,,lifestyle AMOLED; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-garmin-vivoactive-5-2,Garmin,Vivoactive 5,watch,2023,2,,,,,popular mid-price; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-vivoactive-6,Garmin,vivoactive 6,watch,2025,2,,,,https://us.amazon.com/gp/bestsellers/electronics/7939901011,,tier-check
 garmin-vivosmart-5,Garmin,Vivosmart 5,band,2022,2,,,,,fitness band; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-google-pixel-buds-2020,Google,Pixel Buds (2020),earbuds,2020,2,,0x0582FD;0x6B1C64;0x96FEB2;0x1CC144;0x87BD86;0xAD0FAB;0x92BBBD;0x641C2C;0xD46C23,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+google-pixel-buds-2020,Google,Pixel Buds (2020),earbuds,2020,2,,0x0582FD;0x6B1C64;0x96FEB2;0x1CC144;0x87BD86;0xAD0FAB;0x92BBBD;0x641C2C;0xD46C23,,base.csv (Google Fast Pair model list),,mainstream-audio
 google-pixel-buds-2a,Google,Pixel Buds 2a,earbuds,2025,2,,,,,ID not in base,mainstream-audio
-google-pixel-buds-a-series,Google,Pixel Buds A-Series,earbuds,2021,2,,0x8B66AB;0x718C17;0x68C229;0x3E7540,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-google-pixel-watch,Google,Pixel Watch,watch,2022,2,,0x90613C;0x21CE29;0x4D1789;0x7DE285;0x637582;0x28EF82;0x6ED784;0xD48C2E;0xBAA5F2,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-google-pixel-watch-2,Google,Pixel Watch 2,watch,2023,2,,0x558C12;0xCBCB44;0x56D370;0xCC4FD6;0xAD4581;0x7DEDF3;0x38B14F;0x0F55B7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+google-pixel-buds-a-series,Google,Pixel Buds A-Series,earbuds,2021,2,,0x8B66AB;0x718C17;0x68C229;0x3E7540,,base.csv (Google Fast Pair model list),,mainstream-audio
+google-pixel-watch,Google,Pixel Watch,watch,2022,2,,0x90613C;0x21CE29;0x4D1789;0x7DE285;0x637582;0x28EF82;0x6ED784;0xD48C2E;0xBAA5F2,,base.csv (Google Fast Pair model list),,mainstream-audio
+google-pixel-watch-2,Google,Pixel Watch 2,watch,2023,2,,0x558C12;0xCBCB44;0x56D370;0xCC4FD6;0xAD4581;0x7DEDF3;0x38B14F;0x0F55B7,,base.csv (Google Fast Pair model list),,mainstream-audio
 honor-choice-earbuds-x5,Honor,Honor Choice Earbuds X5,earbuds,2023,2,huawei-audio,,,,,asia-india
 honor-earbuds-x5,Honor,Honor Earbuds X5,earbuds,2024,2,huawei-audio,,,,India budget,asia-india
 huawei-band-6,Huawei,Band 6,band,2021,2,,,,,,asia-india
@@ -289,45 +315,45 @@ huawei-watch-fit-3,Huawei,Watch Fit 3,watch,2024,2,,,,,,asia-india
 huawei-watch-gt-2,Huawei,Watch GT 2,watch,2019,2,,,,,,asia-india
 huawei-watch-gt-3,Huawei,Watch GT 3,watch,2021,2,,,,,,asia-india
 huawei-watch-gt-3-pro,Huawei,Watch GT 3 Pro,watch,2021,2,,,,,,asia-india
-jabra-elite-10,Jabra,Elite 10,earbuds,2023,2,,0xDAD3A6;0xA377E8;0x2EA117;0x5A19AE;0x0F6592,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jabra-elite-4,Jabra,Elite 4,earbuds,2022,2,,0x6BA5C3;0x2CC1D3;0xB34F93;0x1339C4,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jabra-elite-5,Jabra,Elite 5,earbuds,2023,2,,0x8B0A91;0xABE3F2;0x23E944,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jabra-elite-10,Jabra,Elite 10,earbuds,2023,2,,0xDAD3A6;0xA377E8;0x2EA117;0x5A19AE;0x0F6592,,base.csv (Google Fast Pair model list),,mainstream-audio
+jabra-elite-4,Jabra,Elite 4,earbuds,2022,2,,0x6BA5C3;0x2CC1D3;0xB34F93;0x1339C4,,base.csv (Google Fast Pair model list),,mainstream-audio
+jabra-elite-5,Jabra,Elite 5,earbuds,2023,2,,0x8B0A91;0xABE3F2;0x23E944,,base.csv (Google Fast Pair model list),,mainstream-audio
 jabra-elite-7-pro,Jabra,Elite 7 Pro,earbuds,2021,2,,,,,,mainstream-audio
 jabra-elite-75t,Jabra,Elite 75t,earbuds,2019,2,,,,,,mainstream-audio
 jabra-elite-85h,Jabra,Elite 85h,headphones,2019,2,,,,,,mainstream-audio
 jabra-elite-85t,Jabra,Elite 85t,earbuds,2020,2,,,,,,mainstream-audio
 jabra-elite-active-75t,Jabra,Elite Active 75t,earbuds,2020,2,,,,,,mainstream-audio
 jabra-elite-4-gen-2,Jabra,Jabra Elite 4 Gen 2,earbuds,,2,,0x4E68A2;0x6E1715;0x9EDBD3;0xC71A00,,fast-pair-models.csv,,base
-jbl-boombox-3,JBL,Boombox 3,speaker,2022,2,,0xF43E93;0x9F993E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-boombox-3,JBL,Boombox 3,speaker,2022,2,,0xF43E93;0x9F993E,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-charge-4,JBL,Charge 4,speaker,2018,2,,,,,,mainstream-audio
 jbl-clip-4,JBL,Clip 4,speaker,2019,2,,,,,ID not public,mainstream-audio
-jbl-clip-5,JBL,Clip 5,speaker,2024,2,,0xBACEB2;0xF57B63;0xF5AC08;0x15E0D2;0x30D535;0xB686D2;0x7143DC;0xBC512B;0x22370A;0x1D41CD;0x282B0B;0xD2E465;0xBE62D1;0x4541D6,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-endurance-peak-3,JBL,Endurance Peak 3,earbuds,2022,2,,0x287CC7;0xD933A7;0xB42DAA;0x24DBEE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,hook sport,mainstream-audio
+jbl-clip-5,JBL,Clip 5,speaker,2024,2,,0xBACEB2;0xF57B63;0xF5AC08;0x15E0D2;0x30D535;0xB686D2;0x7143DC;0xBC512B;0x22370A;0x1D41CD;0x282B0B;0xD2E465;0xBE62D1;0x4541D6,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-endurance-peak-3,JBL,Endurance Peak 3,earbuds,2022,2,,0x287CC7;0xD933A7;0xB42DAA;0x24DBEE,,base.csv (Google Fast Pair model list),hook sport,mainstream-audio
 jbl-flip-5,JBL,Flip 5,speaker,2018,2,,,,,very common; no Fast Pair ID known,mainstream-audio
-jbl-go-4,JBL,Go 4,speaker,2024,2,,0xD5CF84;0x70F0E1;0x0B9DC6;0xE243B3;0x2D0E65;0x3DF04D;0x239964;0xC9214F;0x9402C3;0x44472D;0x645D68;0x89D26F;0xCF34C3;0x9A09C2;0x3F7457;0x151731,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-go-4,JBL,Go 4,speaker,2024,2,,0xD5CF84;0x70F0E1;0x0B9DC6;0xE243B3;0x2D0E65;0x3DF04D;0x239964;0xC9214F;0x9402C3;0x44472D;0x645D68;0x89D26F;0xCF34C3;0x9A09C2;0x3F7457;0x151731,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-vibe-beam-2,JBL,JBL Vibe Beam 2,earbuds,,2,,0x04FB40;0x75BF52;0x883D26;0x9321F5,,fast-pair-models.csv,,base
-jbl-live-670nc,JBL,Live 670NC,headphones,2022,2,,0x95D6F8;0xF16697;0xE7CAD6;0xA8A72A,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-live-770nc,JBL,Live 770NC,headphones,2023,2,,0xA084E1;0xC6422A;0x0660D7;0xB17E11,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
-jbl-live-buds-3,JBL,Live Buds 3,earbuds,2024,2,,0xA597E0;0xCBF1AF;0x6CA611;0x0CC0A0,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
-jbl-live-pro-2-tws,JBL,Live Pro 2 TWS,earbuds,2022,2,,0x667FA0;0x6C4DE5;0xFD4386;0x7D9834,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
+jbl-live-670nc,JBL,Live 670NC,headphones,2022,2,,0x95D6F8;0xF16697;0xE7CAD6;0xA8A72A,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-live-770nc,JBL,Live 770NC,headphones,2023,2,,0xA084E1;0xC6422A;0x0660D7;0xB17E11,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
+jbl-live-buds-3,JBL,Live Buds 3,earbuds,2024,2,,0xA597E0;0xCBF1AF;0x6CA611;0x0CC0A0,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
+jbl-live-pro-2-tws,JBL,Live Pro 2 TWS,earbuds,2022,2,,0x667FA0;0x6C4DE5;0xFD4386;0x7D9834,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
 jbl-partybox-110,JBL,PartyBox 110,speaker,2020,2,,,,,,mainstream-audio
 jbl-partybox-310,JBL,PartyBox 310,speaker,2021,2,,,,,,mainstream-audio
-jbl-tour-one-m3,JBL,Tour One M3,headphones,2025,2,,0x60AB12;0xFD5717;0xF2EA90,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tour-pro-3,JBL,Tour Pro 3,earbuds,2025,2,,0xBC9193;0x47E164;0xB94426,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-230nc-tws,JBL,Tune 230NC TWS,earbuds,2022,2,,0xEB01C0;0x96C12E;0x71F20A;0xAD268F;0x6E1F9B;0xA9394A;0xEEA602,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-tour-one-m3,JBL,Tour One M3,headphones,2025,2,,0x60AB12;0xFD5717;0xF2EA90,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tour-pro-3,JBL,Tour Pro 3,earbuds,2025,2,,0xBC9193;0x47E164;0xB94426,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-230nc-tws,JBL,Tune 230NC TWS,earbuds,2022,2,,0xEB01C0;0x96C12E;0x71F20A;0xAD268F;0x6E1F9B;0xA9394A;0xEEA602,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-tune-510bt,JBL,Tune 510BT,headphones,2020,2,,,,,very common budget,mainstream-audio
-jbl-tune-520bt,JBL,Tune 520BT,headphones,2023,2,,0x86DB29;0x51DF63;0xB845A8;0x0A2386,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-670nc,JBL,Tune 670NC,headphones,2022,2,,0xF61BAC;0x86F249;0xB86262;0xD9964B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC on-ear,mainstream-audio
-jbl-tune-720bt,JBL,Tune 720BT,headphones,2023,2,,0x4AD632;0x5317D4;0xBF630D;0x04AFB8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-770nc,JBL,Tune 770NC,headphones,2023,2,,0x5AC0F2;0x91C813;0x02DD4F;0x54E17B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
-jbl-tune-beam,JBL,Tune Beam,earbuds,2023,2,,0xE09172;0x3BDEC0;0xC1CFF6;0x32408B;0xA8E353;0x646DC8,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
-jbl-tune-buds,JBL,Tune Buds,earbuds,2023,2,,0xA774F6;0xF85B7B;0x435495;0x78A346;0x7E29D0;0x0F232A,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,ANC,mainstream-audio
-jbl-vibe-buds,JBL,Vibe Buds,earbuds,2023,2,,0x7BA708;0x9C0AF7;0xC1D1D2;0x1D7EB2;0xEE59AE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-wave-beam,JBL,Wave Beam,earbuds,2023,2,,0x65B68B;0xE64613;0xC11103;0xE86D7B;0x04ACFC,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-wave-buds,JBL,Wave Buds,earbuds,2023,2,,0xB66271;0x0862AB;0xA92498;0x1A53D2;0x850022,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-tune-520bt,JBL,Tune 520BT,headphones,2023,2,,0x86DB29;0x51DF63;0xB845A8;0x0A2386,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-670nc,JBL,Tune 670NC,headphones,2022,2,,0xF61BAC;0x86F249;0xB86262;0xD9964B,,base.csv (Google Fast Pair model list),ANC on-ear,mainstream-audio
+jbl-tune-720bt,JBL,Tune 720BT,headphones,2023,2,,0x4AD632;0x5317D4;0xBF630D;0x04AFB8,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-770nc,JBL,Tune 770NC,headphones,2023,2,,0x5AC0F2;0x91C813;0x02DD4F;0x54E17B,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
+jbl-tune-beam,JBL,Tune Beam,earbuds,2023,2,,0xE09172;0x3BDEC0;0xC1CFF6;0x32408B;0xA8E353;0x646DC8,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
+jbl-tune-buds,JBL,Tune Buds,earbuds,2023,2,,0xA774F6;0xF85B7B;0x435495;0x78A346;0x7E29D0;0x0F232A,,base.csv (Google Fast Pair model list),ANC,mainstream-audio
+jbl-vibe-buds,JBL,Vibe Buds,earbuds,2023,2,,0x7BA708;0x9C0AF7;0xC1D1D2;0x1D7EB2;0xEE59AE,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-wave-beam,JBL,Wave Beam,earbuds,2023,2,,0x65B68B;0xE64613;0xC11103;0xE86D7B;0x04ACFC,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-wave-buds,JBL,Wave Buds,earbuds,2023,2,,0xB66271;0x0862AB;0xA92498;0x1A53D2;0x850022,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-xtreme-3,JBL,Xtreme 3,speaker,2020,2,,,,,,mainstream-audio
-jbl-xtreme-4,JBL,Xtreme 4,speaker,2024,2,,0xD654CD;0x8723EC;0x6C9BA5;0xE7C26C;0x689CA6;0xADF336;0xC9836A;0xD45F03,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-epic-air-anc,JLab,Epic Air ANC,earbuds,2021,2,,0x9CF08F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-xtreme-4,JBL,Xtreme 4,speaker,2024,2,,0xD654CD;0x8723EC;0x6C9BA5;0xE7C26C;0x689CA6;0xADF336;0xC9836A;0xD45F03,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-epic-air-anc,JLab,Epic Air ANC,earbuds,2021,2,,0x9CF08F,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-go-air,JLab,GO Air,earbuds,2021,2,,,,,,mainstream-audio
 jlab-jbuds-air,JLab,JBuds Air,earbuds,2019,2,,,,,,mainstream-audio
 keychron-k3-k3-pro-k3-max,Keychron,K3 / K3 Pro / K3 Max,keyboard,2020,2,,,,,low-profile wireless mechanical,non-audio
@@ -342,15 +368,14 @@ logitech-mx-vertical,Logitech,MX Vertical,mouse,2018,2,,,pid:046d:b020;pid:046d:
 logitech-pebble-m350,Logitech,Pebble M350,mouse,2020,2,,,,,Bluetooth or 2.4G; id unverified,non-audio
 logitech-pebble-mouse-2-m350s,Logitech,Pebble Mouse 2 M350s,mouse,2022,2,,,,,"slim, Bluetooth only; very popular budget mouse; M350 (2020) uses Bolt/BT",non-audio
 logitech-signature-m650,Logitech,Signature M650,mouse,2021,2,,,,,Bluetooth or Bolt; L and left-handed variants,non-audio
-marshall-acton-iii,Marshall,Acton III,speaker,2022,2,marshall,0xD0ACAC;0x7C714F;0x972167;0xD31E78;0xAE43D0;0x1FB4C1;0x051690,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-acton-iii,Marshall,Acton III,speaker,2022,2,marshall,0xD0ACAC;0x7C714F;0x972167;0xD31E78;0xAE43D0;0x1FB4C1;0x051690,,base.csv (Google Fast Pair model list),,mainstream-audio
 marshall-kilburn-ii,Marshall,Kilburn II,speaker,2018,2,marshall,,,,,mainstream-audio
-marshall-major-iv,Marshall,Major IV,headphones,2020,2,marshall,,,,"on-ear, wireless charging; very popular",mainstream-audio
-marshall-minor-iii,Marshall,Minor III,earbuds,2021,2,marshall,0x3C64B8;0xB8DDE4;0xA3D58D;0x052CC7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-minor-iv,Marshall,Minor IV,earbuds,2024,2,marshall,0x7D0E02;0x3D8399;0x63406B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-minor-iii,Marshall,Minor III,earbuds,2021,2,marshall,0x3C64B8;0xB8DDE4;0xA3D58D;0x052CC7,,base.csv (Google Fast Pair model list),,mainstream-audio
+marshall-minor-iv,Marshall,Minor IV,earbuds,2024,2,marshall,0x7D0E02;0x3D8399;0x63406B,,base.csv (Google Fast Pair model list),,mainstream-audio
 marshall-monitor-ii-a-n-c,Marshall,Monitor II A.N.C.,headphones,2020,2,marshall,0x1AE444,,,,mainstream-audio
-marshall-motif-a-n-c,Marshall,Motif A.N.C.,earbuds,2021,2,marshall,0xF16F1F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-motif-ii-a-n-c,Marshall,Motif II A.N.C.,earbuds,2023,2,marshall,0xEC1974;0xD8058C;0x091827,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-marshall-stanmore-iii,Marshall,Stanmore III,speaker,2022,2,marshall,0x26C007,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-motif-a-n-c,Marshall,Motif A.N.C.,earbuds,2021,2,marshall,0xF16F1F,,base.csv (Google Fast Pair model list),,mainstream-audio
+marshall-motif-ii-a-n-c,Marshall,Motif II A.N.C.,earbuds,2023,2,marshall,0xEC1974;0xD8058C;0x091827,,base.csv (Google Fast Pair model list),,mainstream-audio
+marshall-stanmore-iii,Marshall,Stanmore III,speaker,2022,2,marshall,0x26C007,,base.csv (Google Fast Pair model list),,mainstream-audio
 master-dynamic-mw75,Master & Dynamic,MW75,headphones,2021,2,,,,,ANC,premium-audio
 microsoft-surface-arc-mouse,Microsoft,Surface Arc Mouse,mouse,2017,2,,,,,Bluetooth LE; folds flat,non-audio
 microsoft-xbox-elite-wireless-controller-series-2,Microsoft,Xbox Elite Wireless Controller Series 2,controller,2019,2,,,pid:045e:0b05;pid:045e:0b22;pid:045e:0b00,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h ; https://raw.githubusercontent.com/torvalds/linux/master/drivers/hid/hid-ids.h,"0b05 BT, 0b22 BLE, 0b00 USB; model 1797; Core variant (2021) is white, same ids",non-audio
@@ -404,7 +429,7 @@ oppo-enco-x,OPPO,OPPO Enco X,earbuds,2020,2,,,,,,asia-india
 oppo-enco-x2,OPPO,OPPO Enco X2,earbuds,2022,2,,0x290F12;0xB2A358,,base.csv,,asia-india
 oppo-enco-x3,OPPO,OPPO Enco X3,earbuds,2023,2,,,,,,asia-india
 oraimo-freepods-4,oraimo,oraimo FreePods 4,earbuds,2023,2,,0x6B8C65;0xA8845A,,base.csv,India/Africa budget,asia-india
-oura-ring-gen-3-gen-4,Oura,Oura Ring Gen 3 / Gen 4,other,2021,2,,,,,smart ring; Gen 4 2024,non-audio
+oura-ring-gen-3-gen-4,Oura,Oura Ring Gen 3 / Gen 4,ring,2021,2,,,,,smart ring; Gen 4 2024,non-audio
 pebblebee-card,Pebblebee,Card,tracker,2023,2,,0x0B3288,,base.csv,rechargeable wallet card,non-audio
 pebblebee-clip,Pebblebee,Clip,tracker,2023,2,,0xA8C1E1,,base.csv,rechargeable keychain,non-audio
 pebblebee-tag,Pebblebee,Tag,tracker,2023,2,,0x212FF0,,base.csv,Find Hub or Find My variants,non-audio
@@ -445,22 +470,11 @@ redmi-buds-5a,Redmi,Redmi Buds 5A,earbuds,2024,2,,0x0E2818;0x11CCFF;0x71C275;0xE
 redmi-buds-6-active,Redmi,Redmi Buds 6 Active,earbuds,2024,2,,0x16A28E;0x3A76A0;0x7F4AE2;0xD1040B,,base.csv,India budget,asia-india
 redmi-buds-6-play,Redmi,Redmi Buds 6 Play,earbuds,2024,2,,0x6D06EA;0xCB12DB;0xD8B8EA;0xFB9B72,,base.csv,India budget,asia-india
 redmi-buds-6-pro,Redmi,Redmi Buds 6 Pro,earbuds,2024,2,,0xA45154;0xA4D4F5;0xB69E7B,,base.csv,ANC,asia-india
-samsung-galaxy-buds,Samsung,Galaxy Buds,earbuds,2019,2,galaxy-buds,,samsung:0x0101,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,Original Buds; one id for every colour,samsung
-samsung-galaxy-buds-fe,Samsung,Galaxy Buds FE,earbuds,2023,2,galaxy-buds,,samsung:0x014A;samsung:0x014B,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x014A Graphite; 0x014B White,samsung
-samsung-galaxy-buds-live,Samsung,Galaxy Buds Live,earbuds,2020,2,galaxy-buds,,samsung:0x0116;samsung:0x0117;samsung:0x0118;samsung:0x0119;samsung:0x011A;samsung:0x011B;samsung:0x011C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0116 Black; 0x0117 White; 0x0118 Bronze; 0x0119 Red; 0x011A Blue; 0x011B Thom Browne; 0x011C Grey; bean shape; ANC,samsung
-samsung-galaxy-buds-plus,Samsung,Galaxy Buds+,earbuds,2020,2,galaxy-buds,,samsung:0x0102;samsung:0x0103;samsung:0x0104;samsung:0x0105;samsung:0x0106;samsung:0x0107;samsung:0x0108;samsung:0x0109;samsung:0x010A,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0102 Blue; 0x0103 Pink; 0x0104 Black; 0x0105 White; 0x0106 Thom Browne; 0x0107 Red; 0x0108 Deep Blue; 0x0109 Olympic (unreleased); 0x010A Purple,samsung
-samsung-galaxy-buds4,Samsung,Galaxy Buds4,earbuds,2026,2,galaxy-buds,,samsung:0x0163;samsung:0x0164,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0163 Black; 0x0164 White; specs unverified,samsung
-samsung-galaxy-ring,Samsung,Galaxy Ring,other,2024,2,,,,,smart ring,samsung
-samsung-galaxy-smarttag,Samsung,Galaxy SmartTag,tracker,2021,2,,,,,,samsung
-samsung-galaxy-smarttag2,Samsung,Galaxy SmartTag2,tracker,2023,2,,,,,,samsung
-samsung-galaxy-watch-ultra,Samsung,Galaxy Watch Ultra,watch,2024,2,,,,,,samsung
-samsung-galaxy-watch4,Samsung,Galaxy Watch4,watch,2021,2,,,,,,samsung
-samsung-galaxy-watch4-classic,Samsung,Galaxy Watch4 Classic,watch,2021,2,,,,,Rotating bezel,samsung
-samsung-galaxy-watch5,Samsung,Galaxy Watch5,watch,2022,2,,,,,,samsung
-samsung-galaxy-watch5-pro,Samsung,Galaxy Watch5 Pro,watch,2022,2,,,,,,samsung
-samsung-galaxy-watch6,Samsung,Galaxy Watch6,watch,2023,2,,,,,,samsung
-samsung-galaxy-watch6-classic,Samsung,Galaxy Watch6 Classic,watch,2023,2,,,,,,samsung
-samsung-galaxy-watch8-classic,Samsung,Galaxy Watch8 Classic,watch,2025,2,,,,,,samsung
+samsung-galaxy-buds-core,Samsung,Galaxy Buds Core,earbuds,2024,2,galaxy-buds,,samsung:0x0142;samsung:0x0143,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0142 Onyx; 0x0143 White; budget; India/Asia,samsung
+samsung-galaxy-fit3,Samsung,Galaxy Fit3,band,2024,2,,,,,,samsung
+samsung-galaxy-watch-active2,Samsung,Galaxy Watch Active2,watch,2019,2,,,,,,samsung
+samsung-galaxy-watch-fe,Samsung,Galaxy Watch FE,watch,2024,2,,,,,,samsung
+samsung-galaxy-watch3,Samsung,Galaxy Watch3,watch,2020,2,,,,,,samsung
 sennheiser-accentum-plus-wireless,Sennheiser,Accentum Plus Wireless,headphones,2023,2,,,,,ANC; not in base; no public Fast Pair ID found,premium-audio
 sennheiser-accentum-wireless,Sennheiser,Accentum Wireless,headphones,2023,2,,,,,"ANC, budget Sennheiser; not in base; no public Fast Pair ID found",premium-audio
 sennheiser-cx-400bt-true-wireless,Sennheiser,CX 400BT True Wireless,earbuds,2020,2,,,,,; not in base; no public Fast Pair ID found,premium-audio
@@ -477,7 +491,7 @@ shokz-openswim,Shokz,OpenSwim,other,2020,2,,,,,MP3 swim; no Bluetooth in origina
 shokz-openswim-pro,Shokz,OpenSwim Pro,open-ear,2023,2,,,,,Bluetooth + MP3 swim; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
 skullcandy-crusher-anc-2,Skullcandy,Crusher ANC 2,headphones,2023,2,,,,,,mainstream-audio
 skullcandy-crusher-evo,Skullcandy,Crusher Evo,headphones,2020,2,,,,,haptic bass,mainstream-audio
-skullcandy-dime-2-dime-evo,Skullcandy,Dime 2 / Dime Evo,earbuds,2020,2,,0x85C6BC;0xEB72E9;0xAB87BA;0x710801;0x21CA73;0x6CBD90;0xECED46;0xA2E65F;0x9DCF1F;0xBDCE54;0xC35D82;0x6E23A6;0xBE63AA;0x4E8BCB;0x7EAC7F;0x996DE5;0x13F618;0x9F43AF;0xEA1F7B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,budget,mainstream-audio
+skullcandy-dime-2-dime-evo,Skullcandy,Dime 2 / Dime Evo,earbuds,2020,2,,0x85C6BC;0xEB72E9;0xAB87BA;0x710801;0x21CA73;0x6CBD90;0xECED46;0xA2E65F;0x9DCF1F;0xBDCE54;0xC35D82;0x6E23A6;0xBE63AA;0x4E8BCB;0x7EAC7F;0x996DE5;0x13F618;0x9F43AF;0xEA1F7B,,base.csv (Google Fast Pair model list),budget,mainstream-audio
 skullcandy-hesh-evo,Skullcandy,Hesh Evo,headphones,2020,2,,,,,,mainstream-audio
 skullcandy-indy-evo,Skullcandy,Indy Evo,earbuds,2021,2,,,,,,mainstream-audio
 skullcandy-sesh-evo,Skullcandy,Sesh Evo,earbuds,2020,2,,,,,,mainstream-audio
@@ -514,7 +528,7 @@ soundpeats-trueair2,Soundpeats,Soundpeats TrueAir2,earbuds,2020,2,,,,,,asia-indi
 technics-eah-a800,Technics,EAH-A800,headphones,2022,2,,7B23A5,,base.csv,ANC over-ear,premium-audio
 technics-eah-az100,Technics,EAH-AZ100,earbuds,2025,2,,0D1488;F30A76;890EAD;3F0B45,,base.csv,ANC; also listed under Panasonic in base,premium-audio
 technics-eah-az40m2,Technics,EAH-AZ40M2,earbuds,2024,2,,657E27,,base.csv,,premium-audio
-technics-eah-az60m2,Technics,EAH-AZ60M2,earbuds,2023,2,,0744B6,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
+technics-eah-az60m2,Technics,EAH-AZ60M2,earbuds,2023,2,,0744B6,,base.csv,,premium-audio
 tile-mate,Tile,Mate,tracker,2022,2,,,uuid:0xFEED;uuid:0xFD84,"Bluetooth SIG assigned numbers (Tile Inc.); from memory, verify","no Fast Pair; Tile also works with Find My on some models; 2022 refresh, 2024 Tile Mate with Life360 branding",non-audio
 tile-pro,Tile,Pro,tracker,2022,2,,,uuid:0xFEED;uuid:0xFD84,same,longer range,non-audio
 tile-slim,Tile,Slim,tracker,2022,2,,,uuid:0xFEED;uuid:0xFD84,same,wallet card,non-audio
@@ -542,9 +556,9 @@ xiaomi-smart-band-8-active,Xiaomi,Xiaomi Smart Band 8 Active,band,2023,2,,,,,Ind
 8bitdo-sf30-pro,8BitDo,SF30 Pro,controller,2018,3,,,pid:2dc8:6100;pid:2dc8:6000,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"6100 BT, 6000 USB",non-audio
 8bitdo-ultimate-3-ultimate-3c,8BitDo,Ultimate 3 / Ultimate 3C,controller,2025,3,,,pid:2dc8:202f;pid:2dc8:2067,https://raw.githubusercontent.com/libsdl-org/SDL/main/src/joystick/usb_ids.h,"202f Ultimate 3, 2067 Ultimate 3C Plus",non-audio
 akg-n400,AKG,N400,earbuds,2019,3,,,,,,mainstream-audio
-akg-n5-hybrid,AKG,N5 Hybrid,headphones,2018,3,,0x676DC9;0xC3326F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+akg-n5-hybrid,AKG,N5 Hybrid,headphones,2018,3,,0x676DC9;0xC3326F,,base.csv (Google Fast Pair model list),,mainstream-audio
 akg-n60nc-wireless,AKG,N60NC Wireless,headphones,2018,3,,,,,,mainstream-audio
-akg-n9-hybrid,AKG,N9 Hybrid,headphones,2019,3,,0x9B7339;0x431A5E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+akg-n9-hybrid,AKG,N9 Hybrid,headphones,2019,3,,0x9B7339;0x431A5E,,base.csv (Google Fast Pair model list),,mainstream-audio
 amazfit-bip-3-pro,Amazfit,Amazfit Bip 3 Pro,watch,2021,3,,,,,,asia-india
 amazfit-bip-u-pro,Amazfit,Amazfit Bip U Pro,watch,2020,3,,,,,,asia-india
 amazfit-cheetah-pro,Amazfit,Amazfit Cheetah Pro,watch,2023,3,,,,,,asia-india
@@ -561,31 +575,26 @@ amazfit-up,Amazfit,Amazfit Up,watch,2024,3,,,,,,asia-india
 anker-eufy-smarttrack-card,Anker eufy,SmartTrack Card,tracker,2022,3,,0x667C37,,base.csv,,non-audio
 anker-eufy-smarttrack-link,Anker eufy,SmartTrack Link,tracker,2022,3,,0xC591CC,,base.csv,Fast Pair entry exists; original is Apple Find My,non-audio
 anker-soundcore-aerofit-aerofit-pro,Anker Soundcore,AeroFit / AeroFit Pro,open-ear,2023,3,soundcore,,,,,mainstream-audio
-anker-soundcore-boom-2-plus,Anker Soundcore,Boom 2 Plus,speaker,2024,3,,0x963C18;0xD107E1;0xD41CF3,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-boom-3i,Anker Soundcore,Boom 3i,speaker,2025,3,,0xBCB237;0xF83932;0xEFDADB;0x04A0CA,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-flare-flare-plus,Anker Soundcore,Flare / Flare+,speaker,2019,3,,0xA23B04;0xA23B05;0xA23B06;0xA23B07,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-boom-2-plus,Anker Soundcore,Boom 2 Plus,speaker,2024,3,,0x963C18;0xD107E1;0xD41CF3,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-boom-3i,Anker Soundcore,Boom 3i,speaker,2025,3,,0xBCB237;0xF83932;0xEFDADB;0x04A0CA,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-flare-flare-plus,Anker Soundcore,Flare / Flare+,speaker,2019,3,,0xA23B04;0xA23B05;0xA23B06;0xA23B07,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-flare-2,Anker Soundcore,Flare 2,speaker,2020,3,,,,,,mainstream-audio
-anker-soundcore-glow,Anker Soundcore,Glow,speaker,2024,3,,0xCB529D;0xB6169B;0x3CCF5E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-glow,Anker Soundcore,Glow,speaker,2024,3,,0xCB529D;0xB6169B;0x3CCF5E,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-icon-mini,Anker Soundcore,Icon Mini,speaker,2020,3,,,,,,mainstream-audio
 anker-soundcore-liberty-air-2,Anker Soundcore,Liberty Air 2,earbuds,2020,3,soundcore,,,,,mainstream-audio
 anker-soundcore-life-note-3,Anker Soundcore,Life Note 3,earbuds,2021,3,soundcore,,,,,mainstream-audio
 anker-soundcore-life-p3i,Anker Soundcore,Life P3i,earbuds,2023,3,soundcore,,,,,mainstream-audio
 anker-soundcore-life-q35,Anker Soundcore,Life Q35,headphones,2022,3,soundcore,,,,,mainstream-audio
-anker-soundcore-motion-100,Anker Soundcore,Motion 100,speaker,2022,3,,0x116933;0xAC94C7;0x3F6F4A,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-motion-100,Anker Soundcore,Motion 100,speaker,2022,3,,0x116933;0xAC94C7;0x3F6F4A,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-motion-boom,Anker Soundcore,Motion Boom,speaker,2022,3,,,,,,mainstream-audio
-anker-soundcore-motion-x500,Anker Soundcore,Motion X500,speaker,2023,3,,0xCB2FE7;0xFC4094;0xA1A26B;0x674942;0x34B536;0x44F29F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-motion-x600,Anker Soundcore,Motion X600,speaker,2023,3,,0xEBCFE1;0x96A5F3;0x970D36;0x9F4720,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-p41i,Anker Soundcore,P41i,earbuds,2025,3,soundcore,0xAB22FF;0xB75299,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-motion-x500,Anker Soundcore,Motion X500,speaker,2023,3,,0xCB2FE7;0xFC4094;0xA1A26B;0x674942;0x34B536;0x44F29F,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-motion-x600,Anker Soundcore,Motion X600,speaker,2023,3,,0xEBCFE1;0x96A5F3;0x970D36;0x9F4720,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-p41i,Anker Soundcore,P41i,earbuds,2025,3,soundcore,0xAB22FF;0xB75299,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-r50i-nc,Anker Soundcore,R50i NC,earbuds,2024,3,soundcore,,,,,mainstream-audio
-anker-soundcore-rave-3,Anker Soundcore,Rave 3,speaker,2024,3,,0x1B5FA7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-select-3,Anker Soundcore,Select 3,speaker,2024,3,,0x1BADE2;0xABCE3C;0x6862B7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-anker-soundcore-spirit-pro,Anker Soundcore,Spirit Pro,earbuds,2020,3,soundcore,0x72FB00,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+anker-soundcore-rave-3,Anker Soundcore,Rave 3,speaker,2024,3,,0x1B5FA7,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-select-3,Anker Soundcore,Select 3,speaker,2024,3,,0x1BADE2;0xABCE3C;0x6862B7,,base.csv (Google Fast Pair model list),,mainstream-audio
+anker-soundcore-spirit-pro,Anker Soundcore,Spirit Pro,earbuds,2020,3,soundcore,0x72FB00,,base.csv (Google Fast Pair model list),,mainstream-audio
 anker-soundcore-sport-x10,Anker Soundcore,Sport X10,earbuds,2022,3,soundcore,,,,,mainstream-audio
-apple-airpods-5,Apple,AirPods 5,earbuds,2026,3,airpods,,apple:0x2030;apple:0x2036,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,From one source; unverified product,apple-beats
-apple-airpods-max-2,Apple,AirPods Max 2,headphones,2026,3,airpods,,apple:0x202D,https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,From one source; unverified product,apple-beats
-apple-magic-keyboard-with-numeric-keypad-2015,Apple,Magic Keyboard with Numeric Keypad (2015),keyboard,2015,3,,,pid:05ac:026c;pid:004c:026c,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Lightning,apple-beats
-apple-magic-mouse-1st-gen,Apple,Magic Mouse (1st gen),mouse,2009,3,,,pid:05ac:030d;pid:004c:030d,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Battery AA; vendor 05ac USB / 004c BT,apple-beats
-apple-magic-trackpad-1st-gen,Apple,Magic Trackpad (1st gen),other,2010,3,,,pid:05ac:030e;pid:004c:030e,https://github.com/torvalds/linux/blob/master/drivers/hid/hid-ids.h,Category trackpad; AA batteries,apple-beats
 audio-technica-ath-anc500bt,Audio-Technica,ATH-ANC500BT,headphones,2018,3,,,,,,premium-audio
 audio-technica-ath-anc900bt,Audio-Technica,ATH-ANC900BT,headphones,2019,3,,,,,,premium-audio
 audio-technica-ath-cc500bt,Audio-Technica,ATH-CC500BT,headphones,2021,3,,D0396B;894F5B,,base.csv,,premium-audio
@@ -600,13 +609,13 @@ audio-technica-ath-sq1tw-stb,Audio-Technica,ATH-SQ1TW STB,earbuds,2021,3,,7ACF77
 audio-technica-ath-sq1tw-svn,Audio-Technica,ATH-SQ1TW SVN,earbuds,2020,3,,B136E6;D7102F,,base.csv,,premium-audio
 bang-olufsen-beolit-20,Bang & Olufsen,Beolit 20,speaker,2021,3,,,,,,premium-audio
 bang-olufsen-beoplay-a1,Bang & Olufsen,Beoplay A1,speaker,2017,3,,,,,,premium-audio
-bang-olufsen-beoplay-e6,Bang & Olufsen,Beoplay E6,earbuds,2018,3,,05AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
-bang-olufsen-beoplay-e8-2-0,Bang & Olufsen,Beoplay E8 2.0,earbuds,2019,3,,00AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
-bang-olufsen-beoplay-earset,Bang & Olufsen,Beoplay Earset,earbuds,2019,3,,02AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"listed as ""B&O Earset""",premium-audio
+bang-olufsen-beoplay-e6,Bang & Olufsen,Beoplay E6,earbuds,2018,3,,05AA91,,,,premium-audio
+bang-olufsen-beoplay-e8-2-0,Bang & Olufsen,Beoplay E8 2.0,earbuds,2019,3,,00AA91,,,,premium-audio
+bang-olufsen-beoplay-earset,Bang & Olufsen,Beoplay Earset,earbuds,2019,3,,02AA91,,,"listed as ""B&O Earset""",premium-audio
 bang-olufsen-beoplay-h100,Bang & Olufsen,Beoplay H100,headphones,2024,3,,D4CC7B,,base.csv,,premium-audio
-bang-olufsen-beoplay-h4,Bang & Olufsen,Beoplay H4,headphones,2018,3,,04AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
-bang-olufsen-beoplay-h8i,Bang & Olufsen,Beoplay H8i,headphones,2017,3,,03AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
-bang-olufsen-beoplay-h9-3rd-gen,Bang & Olufsen,Beoplay H9 3rd Gen,headphones,2019,3,,01AA91;109201,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),,premium-audio
+bang-olufsen-beoplay-h4,Bang & Olufsen,Beoplay H4,headphones,2018,3,,04AA91,,,,premium-audio
+bang-olufsen-beoplay-h8i,Bang & Olufsen,Beoplay H8i,headphones,2017,3,,03AA91,,,,premium-audio
+bang-olufsen-beoplay-h9-3rd-gen,Bang & Olufsen,Beoplay H9 3rd Gen,headphones,2019,3,,01AA91;109201,,,,premium-audio
 bang-olufsen-beoplay-h9i,Bang & Olufsen,Beoplay H9i,headphones,2018,3,,,,,,premium-audio
 bang-olufsen-beoplay-p6,Bang & Olufsen,Beoplay P6,speaker,2016,3,,,,,,premium-audio
 bang-olufsen-beoplay-portal,Bang & Olufsen,Beoplay Portal,headphones,2021,3,,54EBCC,,base.csv,gaming headset,premium-audio
@@ -615,7 +624,7 @@ bang-olufsen-beosound-a5,Bang & Olufsen,Beosound A5,speaker,2023,3,,,,,,premium-
 bang-olufsen-beosound-a9,Bang & Olufsen,Beosound A9,speaker,2019,3,,,,,,premium-audio
 bang-olufsen-beosound-balance,Bang & Olufsen,Beosound Balance,speaker,2022,3,,,,,,premium-audio
 bang-olufsen-beosound-level,Bang & Olufsen,Beosound Level,speaker,2022,3,,,,,,premium-audio
-beats-solo-pro,Beats,Beats Solo Pro,headphones,2019,3,airpods,,apple:0x200C;name:Beats Solo Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md; https://github.com/Next-Flip/Momentum-Apps/blob/dev/ble_spam/protocols/continuity.c,On-ear ANC,apple-beats
+beats-solo-pro,Beats,Beats Solo Pro,headphones,2019,3,airpods,,apple:0x200C;name:Beats Solo Pro,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,On-ear ANC,apple-beats
 beats-powerbeats-4,Beats,Powerbeats 4,earbuds,2019,3,airpods,,apple:0x200D;name:Powerbeats4,https://theapplewiki.com/wiki/Bluetooth_PIDs; https://github.com/maniacx/Bluetooth-Battery-Meter/issues/65; https://github.com/raulgg/pods-control/blob/main/docs/compatibility.md,Wired neckband-less pair,apple-beats
 beyerdynamic-amiron-100,Beyerdynamic,Amiron 100,earbuds,2023,3,,3B7723;7C1241,,base.csv,,premium-audio
 beyerdynamic-amiron-200,Beyerdynamic,Amiron 200,earbuds,2023,3,,25B8F1;6D34E6,,base.csv,,premium-audio
@@ -726,8 +735,8 @@ ekster-finder-card,Ekster,Finder Card,tracker,2023,3,,0x7A3EE7,,base.csv,,non-au
 fitbit-ace-3-ace-lte,Fitbit,Ace 3 / Ace LTE,band,2020,3,,,,,kids,mainstream-audio
 fitbit-charge-3,Fitbit,Charge 3,band,2018,3,,,,,,mainstream-audio
 fitbit-inspire-hr,Fitbit,Inspire HR,band,2018,3,,,,,,mainstream-audio
-fitbit-luxe,Fitbit,Luxe,band,2021,3,,0x719739,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-fitbit-sense,Fitbit,Sense,watch,2020,3,,0x58EEB2,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+fitbit-luxe,Fitbit,Luxe,band,2021,3,,0x719739,,base.csv (Google Fast Pair model list),,mainstream-audio
+fitbit-sense,Fitbit,Sense,watch,2020,3,,0x58EEB2,,base.csv (Google Fast Pair model list),,mainstream-audio
 fitbit-versa-lite,Fitbit,Versa Lite,watch,2019,3,,,,,,mainstream-audio
 fossil-gen-5-gen-5e-gen-5-lte,Fossil,Gen 5 / Gen 5E / Gen 5 LTE,watch,2019,3,,,,,Wear OS; discontinued,non-audio
 fossil-hybrid-hr,Fossil,Hybrid HR,watch,2018,3,,,,,no touchscreen,non-audio
@@ -738,15 +747,15 @@ garmin-lily-2,Garmin,Lily 2,watch,2023,3,,,,,small fashion; Garmin BLE adverts u
 garmin-venu-sq-2,Garmin,Venu Sq 2,watch,2022,3,,,,,budget; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-venu-x1,Garmin,Venu X1,watch,2025,3,,,,,new 2025; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
 garmin-vivomove-sport-trend,Garmin,Vivomove Sport / Trend,watch,2022,3,,,,,hybrid; Garmin BLE adverts use Garmin company id 0x0087 (not verified here),non-audio
-google-pixel-buds-2017,Google,Pixel Buds (2017),headphones,2017,3,,0x000006;0x060000,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,neckband-style wired-link buds,mainstream-audio
+google-pixel-buds-2017,Google,Pixel Buds (2017),headphones,2017,3,,0x000006;0x060000,,base.csv (Google Fast Pair model list),neckband-style wired-link buds,mainstream-audio
 google-stadia-controller,Google,Stadia Controller,controller,2019,3,,,pid:18d1:9400,from memory (SDL gamecontrollerdb / kernel xpad lists); not re-verified,Bluetooth unlock firmware exists after Stadia shutdown; discontinued,non-audio
 hama-finder,Hama,Finder,tracker,2023,3,,0x1E5341,,base.csv,,non-audio
-harman-kardon-aura-studio-5,Harman Kardon,Aura Studio 5,speaker,2024,3,,0xE2A7A5;0xF84E9B;0x7FC2DA,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-harman-kardon-fly-anc,Harman Kardon,Fly ANC,headphones,2021,3,,0x85C3E3,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-harman-kardon-fly-tws,Harman Kardon,Fly TWS,earbuds,2021,3,,0x7AC5B4,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+harman-kardon-aura-studio-5,Harman Kardon,Aura Studio 5,speaker,2024,3,,0xE2A7A5;0xF84E9B;0x7FC2DA,,base.csv (Google Fast Pair model list),,mainstream-audio
+harman-kardon-fly-anc,Harman Kardon,Fly ANC,headphones,2021,3,,0x85C3E3,,base.csv (Google Fast Pair model list),,mainstream-audio
+harman-kardon-fly-tws,Harman Kardon,Fly TWS,earbuds,2021,3,,0x7AC5B4,,base.csv (Google Fast Pair model list),,mainstream-audio
 harman-kardon-go-plus-play-3,Harman Kardon,Go + Play 3,speaker,2021,3,,,,,,mainstream-audio
 harman-kardon-onyx-studio-8,Harman Kardon,Onyx Studio 8,speaker,2021,3,,,,,,mainstream-audio
-harman-kardon-soundsticks-5,Harman Kardon,SoundSticks 5,speaker,2025,3,,0x9AE3FE;0x80714D;0x470E12;0x08A0D5,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+harman-kardon-soundsticks-5,Harman Kardon,SoundSticks 5,speaker,2025,3,,0x9AE3FE;0x80714D;0x470E12;0x08A0D5,,base.csv (Google Fast Pair model list),,mainstream-audio
 honor-band-6,Honor,Honor Band 6,band,2021,3,,,,,,asia-india
 honor-band-7,Honor,Honor Band 7,band,2022,3,,,,,,asia-india
 honor-band-9,Honor,Honor Band 9,band,2024,3,,,,,,asia-india
@@ -771,72 +780,72 @@ huawei-watch-d2,Huawei,Watch D2,watch,2024,3,,,,,,asia-india
 huawei-watch-gt-2-pro,Huawei,Watch GT 2 Pro,watch,2020,3,,,,,,asia-india
 huawei-watch-gt-runner,Huawei,Watch GT Runner,watch,2022,3,,,,,,asia-india
 huawei-watch-ultimate,Huawei,Watch Ultimate,watch,2023,3,,,,,,asia-india
-jabra-elite-10-gen-2,Jabra,Elite 10 Gen 2,earbuds,2025,3,,0x35D676;0x7BFE8A;0xCCA34C;0x0235C4;0x6817DC,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jabra-elite-2,Jabra,Elite 2,earbuds,2021,3,,0x00AA48;0x9101F0;0x78C6EC;0x1F2E13;0x1F4589,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jabra-elite-4-active,Jabra,Elite 4 Active,earbuds,2022,3,,0xF69D03;0x8C07D2;0xDA4577,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jabra-elite-10-gen-2,Jabra,Elite 10 Gen 2,earbuds,2025,3,,0x35D676;0x7BFE8A;0xCCA34C;0x0235C4;0x6817DC,,base.csv (Google Fast Pair model list),,mainstream-audio
+jabra-elite-2,Jabra,Elite 2,earbuds,2021,3,,0x00AA48;0x9101F0;0x78C6EC;0x1F2E13;0x1F4589,,base.csv (Google Fast Pair model list),,mainstream-audio
+jabra-elite-4-active,Jabra,Elite 4 Active,earbuds,2022,3,,0xF69D03;0x8C07D2;0xDA4577,,base.csv (Google Fast Pair model list),,mainstream-audio
 jabra-elite-45h,Jabra,Elite 45h,headphones,2019,3,,,,,,mainstream-audio
 jabra-elite-65t,Jabra,Elite 65t,earbuds,2018,3,,,,,,mainstream-audio
 jabra-elite-7-active,Jabra,Elite 7 Active,earbuds,2021,3,,,,,,mainstream-audio
-jabra-elite-8-active,Jabra,Elite 8 Active,earbuds,2023,3,,0x3DE13B;0xAE8DCA;0x39A8BA;0x1A6A2A,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jabra-evolve2-55,Jabra,Evolve2 55,headphones,2022,3,,0xFABD2C;0xF52319,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,office,mainstream-audio
+jabra-elite-8-active,Jabra,Elite 8 Active,earbuds,2023,3,,0x3DE13B;0xAE8DCA;0x39A8BA;0x1A6A2A,,base.csv (Google Fast Pair model list),,mainstream-audio
+jabra-evolve2-55,Jabra,Evolve2 55,headphones,2022,3,,0xFABD2C;0xF52319,,base.csv (Google Fast Pair model list),office,mainstream-audio
 jabra-evolve2-65,Jabra,Evolve2 65,headphones,2021,3,,,,,office,mainstream-audio
-jabra-evolve2-75,Jabra,Evolve2 75,headphones,2022,3,,0xE750CE;0xC79B91,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,office,mainstream-audio
+jabra-evolve2-75,Jabra,Evolve2 75,headphones,2022,3,,0xE750CE;0xC79B91,,base.csv (Google Fast Pair model list),office,mainstream-audio
 jabra-evolve2-85,Jabra,Evolve2 85,headphones,2021,3,,,,,office,mainstream-audio
 jabra-speak-510,Jabra,Speak 510,other,2015,3,,,,,conference speakerphone,mainstream-audio
-jabra-speak2-75,Jabra,Speak2 75,other,2022,3,,0x662AE7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,conference speakerphone,mainstream-audio
+jabra-speak2-75,Jabra,Speak2 75,other,2022,3,,0x662AE7,,base.csv (Google Fast Pair model list),conference speakerphone,mainstream-audio
 jbl-authentics-200-300-500,JBL,Authentics 200/300/500,speaker,2022,3,,,,,Wi-Fi/BT home speaker,mainstream-audio
-jbl-boombox-4,JBL,Boombox 4,speaker,2025,3,,0xF05A88;0x15B7AC;0x85CBAC;0x0BDBB0;0x4D2EC7;0x1328D8;0xA380A7;0xA8E664;0xEE45B4;0x18FD1D;0xD3CA14;0x0FF98A,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-club-950nc,JBL,Club 950NC,headphones,2023,3,,0xC54A93,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-endurance-peak-4,JBL,Endurance Peak 4,earbuds,2025,3,,0x8B6350;0x0BA884;0x4D3513;0x0DE283;0x3F35D0;0x8FA243;0xDAA53F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-endurance-race-2,JBL,Endurance Race 2,earbuds,2024,3,,0x7C2707;0x38B410;0x84CE6D;0x7FA831,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-endurance-run-3,JBL,Endurance Run 3,neckband,2024,3,,0xFC106D;0x0791CE;0xA7D628;0x2885EC;0x747761;0x095B17;0x254AF2,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-boombox-4,JBL,Boombox 4,speaker,2025,3,,0xF05A88;0x15B7AC;0x85CBAC;0x0BDBB0;0x4D2EC7;0x1328D8;0xA380A7;0xA8E664;0xEE45B4;0x18FD1D;0xD3CA14;0x0FF98A,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-club-950nc,JBL,Club 950NC,headphones,2023,3,,0xC54A93,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-endurance-peak-4,JBL,Endurance Peak 4,earbuds,2025,3,,0x8B6350;0x0BA884;0x4D3513;0x0DE283;0x3F35D0;0x8FA243;0xDAA53F,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-endurance-race-2,JBL,Endurance Race 2,earbuds,2024,3,,0x7C2707;0x38B410;0x84CE6D;0x7FA831,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-endurance-run-3,JBL,Endurance Run 3,neckband,2024,3,,0xFC106D;0x0791CE;0xA7D628;0x2885EC;0x747761;0x095B17;0x254AF2,,base.csv (Google Fast Pair model list),,mainstream-audio
 jbl-flip-4,JBL,Flip 4,speaker,2015,3,,,,,"old, still in use",mainstream-audio
 jbl-go-2,JBL,Go 2,speaker,2017,3,,,,,,mainstream-audio
 jbl-go-3-eco-clip-4-eco,JBL,Go 3 Eco / Clip 4 Eco,speaker,2022,3,,,,,,mainstream-audio
-jbl-live-460nc,JBL,Live 460NC,headphones,2021,3,,0xC59F53;0xEDF8A8;0xFF0211;0x5FB16E,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-live-660nc,JBL,Live 660NC,headphones,2020,3,,0x55B6EF;0x469F8E;0xB797E7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-live-flex,JBL,Live Flex,earbuds,2023,3,,0x1588DF;0xC37E18;0x02F637;0x539B07,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-live-free-nc-plus-tws,JBL,Live Free NC+ TWS,earbuds,2020,3,,0x117F68;0xC1D6E1;0x17486E;0x9EFAA0,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-live-pro-plus-tws,JBL,Live Pro+ TWS,earbuds,2020,3,,0x15BA5F;0x461BB8;0xC6936A;0x56DB24;0x8CB05C;0xF8013A;0xF52494,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-partybox-520,JBL,PartyBox 520,speaker,2024,3,,0xABBCB5;0xACBDF1;0xCA0C42,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-partybox-720,JBL,PartyBox 720,speaker,2024,3,,0x3ACAFB;0x379380;0x9DE0CA,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-partybox-club-120,JBL,PartyBox Club 120,speaker,2023,3,,0x15135E;0x70BAB0;0xB0CE24;0xC0C7B6;0xC4CD34;0xE56F24;0xEC8020,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-partybox-encore-2,JBL,PartyBox Encore 2,speaker,2024,3,,0x36309D;0x37D58B;0x03EA25,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,karaoke mic,mainstream-audio
+jbl-live-460nc,JBL,Live 460NC,headphones,2021,3,,0xC59F53;0xEDF8A8;0xFF0211;0x5FB16E,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-live-660nc,JBL,Live 660NC,headphones,2020,3,,0x55B6EF;0x469F8E;0xB797E7,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-live-flex,JBL,Live Flex,earbuds,2023,3,,0x1588DF;0xC37E18;0x02F637;0x539B07,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-live-free-nc-plus-tws,JBL,Live Free NC+ TWS,earbuds,2020,3,,0x117F68;0xC1D6E1;0x17486E;0x9EFAA0,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-live-pro-plus-tws,JBL,Live Pro+ TWS,earbuds,2020,3,,0x15BA5F;0x461BB8;0xC6936A;0x56DB24;0x8CB05C;0xF8013A;0xF52494,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-partybox-520,JBL,PartyBox 520,speaker,2024,3,,0xABBCB5;0xACBDF1;0xCA0C42,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-partybox-720,JBL,PartyBox 720,speaker,2024,3,,0x3ACAFB;0x379380;0x9DE0CA,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-partybox-club-120,JBL,PartyBox Club 120,speaker,2023,3,,0x15135E;0x70BAB0;0xB0CE24;0xC0C7B6;0xC4CD34;0xE56F24;0xEC8020,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-partybox-encore-2,JBL,PartyBox Encore 2,speaker,2024,3,,0x36309D;0x37D58B;0x03EA25,,base.csv (Google Fast Pair model list),karaoke mic,mainstream-audio
 jbl-pulse-4,JBL,Pulse 4,speaker,2021,3,,,,,,mainstream-audio
-jbl-pulse-5,JBL,Pulse 5,speaker,2023,3,,0xC7D620,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,light show,mainstream-audio
+jbl-pulse-5,JBL,Pulse 5,speaker,2023,3,,0xC7D620,,base.csv (Google Fast Pair model list),light show,mainstream-audio
 jbl-quantum-810-910-wireless,JBL,Quantum 810/910 Wireless,headphones,2021,3,,,,,gaming,mainstream-audio
-jbl-quantum-tws,JBL,Quantum TWS,earbuds,2021,3,,0xAE0242,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,gaming,mainstream-audio
-jbl-reflect-aero,JBL,Reflect Aero,earbuds,2022,3,,0xA66E09;0xE69877;0xCF6A7F;0xDFD433,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-reflect-flow-pro,JBL,Reflect Flow Pro,earbuds,2021,3,,0x95A461;0x9B735A;0xB6832A;0x783B8D,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-sense-pro,JBL,Sense Pro,open-ear,2024,3,,0x6065F0;0xDCF31D;0xBD55AD;0xED65F2;0xB9717C;0xFF546C;0x64F967,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-soundgear-clips,JBL,Soundgear Clips,open-ear,2024,3,,0xA60ADC;0x364B14;0x27E87C;0x1481A8;0x5FCCF4,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-soundgear-frames,JBL,Soundgear Frames,other,2024,3,,0x7BD822;0x7C5380;0x194CB1;0xA47950;0xCF588C;0x3FEDBF,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,audio sunglasses,mainstream-audio
-jbl-soundgear-sense,JBL,Soundgear Sense,open-ear,2023,3,,0xB3984B;0xD9414F;0x6A4F39,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,open ear,mainstream-audio
-jbl-tune-125tws,JBL,Tune 125TWS,earbuds,2022,3,,0x565EAA;0xE1DD91;0xBD193B;0xD97EBA;0xFF1B63;0x054B2D,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-130nc-tws,JBL,Tune 130NC TWS,earbuds,2022,3,,0x1115E7;0xB73DBA;0xBDB433;0x436FD1,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-225tws,JBL,Tune 225TWS,earbuds,2021,3,,0x9BC64D;0x5BD6C9;0x5C0C84;0xBC7A1B;0x9C98DB;0xB8393A;0xF3294E;0xFAA6C3,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-660nc,JBL,Tune 660NC,headphones,2020,3,,0xCC5F29;0xA8C636;0xA3F156;0xB97ABB,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-760nc,JBL,Tune 760NC,headphones,2021,3,,0x11286D;0xF2FCC5;0x038CC7;0x94837C,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-780nc,JBL,Tune 780NC,headphones,2025,3,,0x15DC6A;0x010088;0x42AD54;0xB920A0,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-tune-flex,JBL,Tune Flex,earbuds,2023,3,,0x702060;0x6086C8;0x926989;0xB896C3;0x73FF8E;0x3F4C9B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-vibe-buds-2,JBL,Vibe Buds 2,earbuds,2025,3,,0x956361;0xC0E623;0xD17E15;0x598F8D,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-vibe-flex,JBL,Vibe Flex,earbuds,2023,3,,0xB18857;0xED2934;0xC7FBCC;0xB93EA8;0xD40F65,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-wave-buds-2,JBL,Wave Buds 2,earbuds,2024,3,,0x30E7A4;0xDA3F22;0xEA59A0;0x152819,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jbl-wave-flex,JBL,Wave Flex,earbuds,2023,3,,0x9C4058;0xAC67A0;0x79337F;0x1ED9F9;0xB4DAFA,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jbl-quantum-tws,JBL,Quantum TWS,earbuds,2021,3,,0xAE0242,,base.csv (Google Fast Pair model list),gaming,mainstream-audio
+jbl-reflect-aero,JBL,Reflect Aero,earbuds,2022,3,,0xA66E09;0xE69877;0xCF6A7F;0xDFD433,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-reflect-flow-pro,JBL,Reflect Flow Pro,earbuds,2021,3,,0x95A461;0x9B735A;0xB6832A;0x783B8D,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-sense-pro,JBL,Sense Pro,open-ear,2024,3,,0x6065F0;0xDCF31D;0xBD55AD;0xED65F2;0xB9717C;0xFF546C;0x64F967,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-soundgear-clips,JBL,Soundgear Clips,open-ear,2024,3,,0xA60ADC;0x364B14;0x27E87C;0x1481A8;0x5FCCF4,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-soundgear-frames,JBL,Soundgear Frames,other,2024,3,,0x7BD822;0x7C5380;0x194CB1;0xA47950;0xCF588C;0x3FEDBF,,base.csv (Google Fast Pair model list),audio sunglasses,mainstream-audio
+jbl-soundgear-sense,JBL,Soundgear Sense,open-ear,2023,3,,0xB3984B;0xD9414F;0x6A4F39,,base.csv (Google Fast Pair model list),open ear,mainstream-audio
+jbl-tune-125tws,JBL,Tune 125TWS,earbuds,2022,3,,0x565EAA;0xE1DD91;0xBD193B;0xD97EBA;0xFF1B63;0x054B2D,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-130nc-tws,JBL,Tune 130NC TWS,earbuds,2022,3,,0x1115E7;0xB73DBA;0xBDB433;0x436FD1,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-225tws,JBL,Tune 225TWS,earbuds,2021,3,,0x9BC64D;0x5BD6C9;0x5C0C84;0xBC7A1B;0x9C98DB;0xB8393A;0xF3294E;0xFAA6C3,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-660nc,JBL,Tune 660NC,headphones,2020,3,,0xCC5F29;0xA8C636;0xA3F156;0xB97ABB,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-760nc,JBL,Tune 760NC,headphones,2021,3,,0x11286D;0xF2FCC5;0x038CC7;0x94837C,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-780nc,JBL,Tune 780NC,headphones,2025,3,,0x15DC6A;0x010088;0x42AD54;0xB920A0,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-tune-flex,JBL,Tune Flex,earbuds,2023,3,,0x702060;0x6086C8;0x926989;0xB896C3;0x73FF8E;0x3F4C9B,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-vibe-buds-2,JBL,Vibe Buds 2,earbuds,2025,3,,0x956361;0xC0E623;0xD17E15;0x598F8D,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-vibe-flex,JBL,Vibe Flex,earbuds,2023,3,,0xB18857;0xED2934;0xC7FBCC;0xB93EA8;0xD40F65,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-wave-buds-2,JBL,Wave Buds 2,earbuds,2024,3,,0x30E7A4;0xDA3F22;0xEA59A0;0x152819,,base.csv (Google Fast Pair model list),,mainstream-audio
+jbl-wave-flex,JBL,Wave Flex,earbuds,2023,3,,0x9C4058;0xAC67A0;0x79337F;0x1ED9F9;0xB4DAFA,,base.csv (Google Fast Pair model list),,mainstream-audio
 jiotag-go,Jio,JioTag Go,tracker,2023,3,,0xABC73E,,base.csv,"India; cheap tracker, Find Hub",non-audio
 jlab-epic-air-elite,JLab,Epic Air Elite,earbuds,2023,3,,,,,,mainstream-audio
-jlab-epic-air-sport-anc,JLab,Epic Air Sport ANC,earbuds,2021,3,,0x173295,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-flex,JLab,Flex,headphones,2023,3,,0xD1DC5F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-go-pop-anc,JLab,GO Pop ANC,earbuds,2024,3,,0xE3DCA7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-go-pop-plus,JLab,GO Pop+,earbuds,2024,3,,0x092AEE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-jbuds-air-anc,JLab,JBuds Air ANC,earbuds,2022,3,,0x6F725B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-jbuds-air-pro,JLab,JBuds Air Pro,earbuds,2021,3,,0x0F87CB,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-jbuds-anc-3,JLab,JBuds ANC 3,earbuds,2023,3,,0x3609E0,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-jbuds-mini,JLab,JBuds Mini,earbuds,2023,3,,0x4B4433,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-jbuds-open-sport,JLab,JBuds Open Sport,open-ear,2024,3,,0xD2C8F9,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jlab-epic-air-sport-anc,JLab,Epic Air Sport ANC,earbuds,2021,3,,0x173295,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-flex,JLab,Flex,headphones,2023,3,,0xD1DC5F,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-go-pop-anc,JLab,GO Pop ANC,earbuds,2024,3,,0xE3DCA7,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-go-pop-plus,JLab,GO Pop+,earbuds,2024,3,,0x092AEE,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-jbuds-air-anc,JLab,JBuds Air ANC,earbuds,2022,3,,0x6F725B,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-jbuds-air-pro,JLab,JBuds Air Pro,earbuds,2021,3,,0x0F87CB,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-jbuds-anc-3,JLab,JBuds ANC 3,earbuds,2023,3,,0x3609E0,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-jbuds-mini,JLab,JBuds Mini,earbuds,2023,3,,0x4B4433,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-jbuds-open-sport,JLab,JBuds Open Sport,open-ear,2024,3,,0xD2C8F9,,base.csv (Google Fast Pair model list),,mainstream-audio
 jlab-studio-anc,JLab,Studio ANC,headphones,2022,3,,,,,,mainstream-audio
-jlab-studio-pro-wireless-plus,JLab,Studio Pro Wireless+,headphones,2023,3,,0x2DFC43,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-jlab-work-buds,JLab,Work Buds,earbuds,2023,3,,0xB2B5DB,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+jlab-studio-pro-wireless-plus,JLab,Studio Pro Wireless+,headphones,2023,3,,0x2DFC43,,base.csv (Google Fast Pair model list),,mainstream-audio
+jlab-work-buds,JLab,Work Buds,earbuds,2023,3,,0xB2B5DB,,base.csv (Google Fast Pair model list),,mainstream-audio
 keychron-k6-k6-pro,Keychron,K6 / K6 Pro,keyboard,2021,3,,,,,65% wireless,non-audio
 keychron-m3-m6-m7-wireless-mice,Keychron,M3 / M6 / M7 wireless mice,mouse,2022,3,,,,,Bluetooth or 2.4G,non-audio
 keychron-q-pro-v-max-lemokey-l3-family,Keychron,Q Pro / V Max / Lemokey L3 family,keyboard,2023,3,,,,,various; Lemokey is sub-brand,non-audio
@@ -857,14 +866,14 @@ marshall-emberton,Marshall,Emberton,speaker,2019,3,marshall,,,,,mainstream-audio
 marshall-kilburn-iii,Marshall,Kilburn III,speaker,2025,3,marshall,0x52E173;0x535A68;0x76C34F;0x789103;0xA5E54F;0xC3732D;0xF6B47A;0xF97622,,,,mainstream-audio
 marshall-mid-a-n-c,Marshall,Mid A.N.C.,headphones,2019,3,marshall,,,,,mainstream-audio
 marshall-mid-iii,Marshall,Mid III,headphones,2025,3,marshall,,,,,mainstream-audio
-marshall-middleton,Marshall,Middleton,speaker,2022,3,marshall,0xCCBB7E;0x2417AE,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-middleton,Marshall,Middleton,speaker,2022,3,marshall,0xCCBB7E;0x2417AE,,base.csv (Google Fast Pair model list),,mainstream-audio
 marshall-mode-ii,Marshall,Mode II,earbuds,2023,3,marshall,0x85CEA9,,,,mainstream-audio
 marshall-monitor-iii-a-n-c,Marshall,Monitor III A.N.C.,headphones,2024,3,marshall,0x4A7EA6;0x72F8CF;0x95622E,,,,mainstream-audio
 marshall-stockwell-ii,Marshall,Stockwell II,speaker,2021,3,marshall,,,,,mainstream-audio
 marshall-tufton,Marshall,Tufton,speaker,2023,3,marshall,,,,,mainstream-audio
-marshall-willen,Marshall,Willen,speaker,2021,3,marshall,0xBA523B,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-willen,Marshall,Willen,speaker,2021,3,marshall,0xBA523B,,base.csv (Google Fast Pair model list),,mainstream-audio
 marshall-willen-ii,Marshall,Willen II,speaker,2024,3,marshall,0x1A5B93;0x6C6F9E;0xBEB6AD;0xE3AA16;0xF9A631,,,,mainstream-audio
-marshall-woburn-iii,Marshall,Woburn III,speaker,2022,3,marshall,0x711163;0x728F55;0xD2CB82,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+marshall-woburn-iii,Marshall,Woburn III,speaker,2022,3,marshall,0x711163;0x728F55;0xD2CB82,,base.csv (Google Fast Pair model list),,mainstream-audio
 master-dynamic-ma770,Master & Dynamic,MA770,speaker,2021,3,,,,,,premium-audio
 master-dynamic-mw07-plus,Master & Dynamic,MW07 Plus,earbuds,2019,3,,,,,,premium-audio
 master-dynamic-mw08,Master & Dynamic,MW08,earbuds,2020,3,,,,,ANC,premium-audio
@@ -964,7 +973,7 @@ razer-wolverine-v2-v3-pro,Razer,Wolverine V2 / V3 Pro,controller,2022,3,,,,,V3 P
 realme-band-2,realme,realme Band 2,band,2021,3,,,,,,asia-india
 realme-buds-air-2-neo,realme,realme Buds Air 2 Neo,earbuds,2021,3,,0x0B5374,,base.csv,,asia-india
 realme-buds-air-3-neo,realme,realme Buds Air 3 Neo,earbuds,2022,3,,,,,,asia-india
-realme-buds-air-neo,realme,realme Buds Air Neo,earbuds,2020,3,,0xF85450,,base.csv,,asia-india
+realme-buds-air-neo,realme,realme Buds Air Neo,earbuds,2020,3,,0xF85450;0xF8A8C9,,base.csv,,asia-india
 realme-buds-q2-tws,realme,realme Buds Q2 TWS,earbuds,2022,3,,0x72C415,,base.csv,,asia-india
 realme-buds-q2s,realme,realme Buds Q2s,earbuds,2022,3,,,,,,asia-india
 realme-buds-wireless-pro,realme,realme Buds Wireless Pro,neckband,2020,3,,0xE3009F,,base.csv,,asia-india
@@ -981,11 +990,6 @@ redmi-buds-6,Redmi,Redmi Buds 6,earbuds,2024,3,,0x33EB40;0x92BCEB;0xC336A1,,base
 redmi-buds-6-basic,Redmi,Redmi Buds 6 Basic,earbuds,2024,3,,0x0DC039;0x56F1A1;0x583F90;0x7E4021,,base.csv,,asia-india
 redmi-buds-6-lite,Redmi,Redmi Buds 6 Lite,earbuds,2024,3,,0x1F9924;0x695519;0x92E10C;0xBD8E97,,base.csv,,asia-india
 redmi-earbuds-2c,Redmi,Redmi Earbuds 2C,earbuds,2020,3,,,,,India budget,asia-india
-samsung-galaxy-buds-core,Samsung,Galaxy Buds Core,earbuds,2024,3,galaxy-buds,,samsung:0x0142;samsung:0x0143,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; https://github.com/maniacx/BudsLink/blob/main/src/lib/devices/galaxyBuds/galaxyBudsDetector.js,0x0142 Onyx; 0x0143 White; budget; India/Asia,samsung
-samsung-galaxy-fit3,Samsung,Galaxy Fit3,band,2024,3,,,,,,samsung
-samsung-galaxy-watch-active2,Samsung,Galaxy Watch Active2,watch,2019,3,,,,,,samsung
-samsung-galaxy-watch-fe,Samsung,Galaxy Watch FE,watch,2024,3,,,,,,samsung
-samsung-galaxy-watch3,Samsung,Galaxy Watch3,watch,2020,3,,,,,,samsung
 satechi-findall-card,Satechi,FindAll Card,tracker,2023,3,,0x302222,,base.csv,,non-audio
 scosche-foundit-card-keychain-charge,Scosche,FoundIT Card / Keychain / Charge,tracker,2022,3,,0x991C35,,base.csv,,non-audio
 sennheiser-accentum-open,Sennheiser,Accentum Open,earbuds,2025,3,,,,,open earbuds,premium-audio
@@ -1011,20 +1015,20 @@ shokz-openswim-lite,Shokz,OpenSwim Lite,other,2025,3,,,,,; formerly AfterShokz; 
 shokz-trekz-air,Shokz,Trekz Air,open-ear,2018,3,,,,,; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
 shokz-trekz-titanium,Shokz,Trekz Titanium,open-ear,2017,3,,,,,; formerly AfterShokz; not in base; no Fast Pair ID found,premium-audio
 skullcandy-grind-fuel,Skullcandy,Grind Fuel,earbuds,2024,3,,,,,,mainstream-audio
-skullcandy-hesh-360-hesh-540-anc,Skullcandy,Hesh 360 / Hesh 540 ANC,headphones,2025,3,,0xB8A25C;0xF42FF7,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-hesh-360-hesh-540-anc,Skullcandy,Hesh 360 / Hesh 540 ANC,headphones,2025,3,,0xB8A25C;0xF42FF7,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-hesh-anc,Skullcandy,Hesh ANC,headphones,2020,3,,,,,,mainstream-audio
-skullcandy-icon-anc,Skullcandy,Icon ANC,headphones,2024,3,,0x7598F8;0x514442;0xB154DD;0x2CF529;0x5D1E21;0x87DE97;0x8E1885;0xDECFB9,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-icon-anc,Skullcandy,Icon ANC,headphones,2024,3,,0x7598F8;0x514442;0xB154DD;0x2CF529;0x5D1E21;0x87DE97;0x8E1885;0xDECFB9,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-indy-anc,Skullcandy,Indy ANC,earbuds,2021,3,,,,,,mainstream-audio
 skullcandy-jib-true-2,Skullcandy,Jib True 2,earbuds,2021,3,,,,,,mainstream-audio
-skullcandy-method-360-anc,Skullcandy,Method 360 ANC,earbuds,2023,3,,0x005E8C;0x607065;0x773E7C;0x8301BE;0xAF639C,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-method-360-anc,Skullcandy,Method 360 ANC,earbuds,2023,3,,0x005E8C;0x607065;0x773E7C;0x8301BE;0xAF639C,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-mod,Skullcandy,Mod,earbuds,2022,3,,,,,,mainstream-audio
-skullcandy-push-active,Skullcandy,Push Active,earbuds,2021,3,,0x430B99;0xB325FE;0x5DE3C1,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
-skullcandy-push-anc-active,Skullcandy,Push ANC Active,earbuds,2023,3,,0x91EBEA,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-push-active,Skullcandy,Push Active,earbuds,2021,3,,0x430B99;0xB325FE;0x5DE3C1,,base.csv (Google Fast Pair model list),,mainstream-audio
+skullcandy-push-anc-active,Skullcandy,Push ANC Active,earbuds,2023,3,,0x91EBEA,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-riff,Skullcandy,Riff,headphones,2020,3,,,,,,mainstream-audio
 skullcandy-riff-wireless-2,Skullcandy,Riff Wireless 2,headphones,2022,3,,,,,,mainstream-audio
-skullcandy-sesh-anc,Skullcandy,Sesh ANC,earbuds,2023,3,,0x756B9D;0x3DB291;0xFEA253;0x05117F,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-sesh-anc,Skullcandy,Sesh ANC,earbuds,2023,3,,0x756B9D;0x3DB291;0xFEA253;0x05117F,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-smokin-buds,Skullcandy,Smokin Buds,earbuds,2021,3,,,,,,mainstream-audio
-skullcandy-terrain-2,Skullcandy,Terrain 2,speaker,2024,3,,0xFF5699,,base.csv (Google Fast Pair model list); cross-checked Flipper ble_spam list,,mainstream-audio
+skullcandy-terrain-2,Skullcandy,Terrain 2,speaker,2024,3,,0xFF5699,,base.csv (Google Fast Pair model list),,mainstream-audio
 skullcandy-venue,Skullcandy,Venue,headphones,2020,3,,,,,,mainstream-audio
 sonos-arc-ultra,Sonos,Arc Ultra,speaker,2024,3,,,,,soundbar,premium-audio
 sonos-era-100,Sonos,Era 100,speaker,2023,3,,,,,,premium-audio
@@ -1617,7 +1621,6 @@ realme-buds-n1,Realme,realme Buds N1,earbuds,,,,0xB477C3,,fast-pair-models.csv,,
 realme-buds-n1-pro,Realme,realme Buds N1 Pro,earbuds,,,,0x19EA62,,fast-pair-models.csv,,base
 realme-buds-t01,Realme,realme Buds T01,earbuds,,,,0x2AA9FC;0xD8A72E,,fast-pair-models.csv,,base
 realme-buds-t200x,Realme,realme Buds T200x,earbuds,,,,0x2B0711;0x3B2506;0x626440;0x7600D5;0xF66D44,,fast-pair-models.csv,,base
-realme-sanju-s-buds,Realme,Sanju's buds,earbuds,,,,0xF8A8C9,,fast-pair-models.csv,,base
 realtek-rtl8773c-rws,Realtek,RTL8773C-rws,earbuds,,,,0xECF4AC,,fast-pair-models.csv,,base
 realtek-semiconductor-corp-rtl8763bfp,Realtek Semiconductor Corp.,RTL8763BFP,headphones,,,,0x4C6A38,,fast-pair-models.csv,,base
 rha-atlas-anc,Rha,RHA Atlas ANC,headphones,,,,0x7D6052,,fast-pair-models.csv,,base

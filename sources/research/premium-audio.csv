@@ -67,16 +67,16 @@ Sony,SRS-XB10,speaker,2016,3,no,,,,
 Sony,SRS-XB32,speaker,2018,3,no,,,,
 Sony,BRAVIA Theatre U,speaker,2024,3,yes,8C1706,,base.csv,neckband speaker for TV
 Sony,HT-AX7,speaker,2022,3,yes,AD0012,,base.csv,portable theatre system
-Bose,QuietComfort Ultra Headphones,headphones,2023,1,yes,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC flagship; 8A31B7 also in base
+Bose,QuietComfort Ultra Headphones,headphones,2023,1,yes,E19581;57559D;8A31B7;0FBFE4;0496F2,,base.csv,ANC flagship; 8A31B7 also in base
 Bose,QuietComfort Ultra Headphones (2nd Gen),headphones,2025,,no,,,based-connect; bosectl,ANC flagship; no ID found
-Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,yes,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
+Bose,QuietComfort Ultra Earbuds,earbuds,2023,1,yes,00A2E2;5BACD6;76DACF;AD194F;45284E,,base.csv,ANC
 Bose,QuietComfort Ultra Earbuds (2nd Gen),earbuds,2025,2,yes,708AA3;31DE8F;FD97B2;F9C818;A501E2,,base.csv,ANC
 Bose,Ultra Open Earbuds,open-ear,2024,1,yes,5ABF39;85AB26;705DAD;9B5E19;8C62B8;BCB20B;ACBA98;67951A;9D34C8;6D468C;9471A0;3F517A,,base.csv,clip-on open
 Bose,QuietComfort Headphones,headphones,2023,1,no,,,,ANC; successor of QC45; no Fast Pair ID found
 Bose,QuietComfort 45,headphones,2021,1,no,,,,ANC; no ID found
-Bose,QuietComfort 35 II,headphones,2017,2,no,0000F0;0100F0;F00000;F00001,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"ANC; Fast Pair IDs from Flipper list (F00000/F00001 shared with other entries, treat as unverified)"
+Bose,QuietComfort 35 II,headphones,2017,2,no,0000F0;0100F0;F00000;F00001,,,ANC
 Bose,QuietComfort 35,headphones,2016,,no,,,based-connect; bosectl,ANC; the first QC35; no ID found
-Bose,Noise Cancelling Headphones 700,headphones,2019,2,yes,2BE547;CD8256;A7E52B;DF9BA4,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),ANC
+Bose,Noise Cancelling Headphones 700,headphones,2019,2,yes,2BE547;CD8256;A7E52B;DF9BA4,,base.csv,ANC
 Bose,QuietComfort Earbuds II,earbuds,2022,1,no,,,,ANC; no ID found
 Bose,QuietComfort Earbuds (2020),earbuds,2020,2,no,,,,ANC; no ID found
 Bose,QuietComfort Earbuds (2024),earbuds,2024,2,no,,,,ANC; no ID found
@@ -141,14 +141,14 @@ Shokz,OpenSwim Lite,other,2025,3,no,,,,; formerly AfterShokz; not in base; no Fa
 Bang & Olufsen,Beoplay H95,headphones,2020,2,yes,28A7EE,,base.csv,ANC
 Bang & Olufsen,Beoplay H100,headphones,2024,3,yes,D4CC7B,,base.csv,
 Bang & Olufsen,Beoplay HX,headphones,2021,2,yes,30DFC2,,base.csv,ANC
-Bang & Olufsen,Beoplay H9 3rd Gen,headphones,2019,3,no,01AA91;109201,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay H9 3rd Gen,headphones,2019,3,no,01AA91;109201,,,
 Bang & Olufsen,Beoplay H9i,headphones,2018,3,no,,,,
-Bang & Olufsen,Beoplay H4,headphones,2018,3,no,04AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
-Bang & Olufsen,Beoplay H8i,headphones,2017,3,no,03AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay H4,headphones,2018,3,no,04AA91,,,
+Bang & Olufsen,Beoplay H8i,headphones,2017,3,no,03AA91,,,
 Bang & Olufsen,Beoplay EX,earbuds,2022,2,yes,D6E870,,base.csv,ANC
 Bang & Olufsen,Beoplay EQ,earbuds,2021,2,yes,42E93E,,base.csv,ANC
-Bang & Olufsen,Beoplay E8 2.0,earbuds,2019,3,no,00AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
-Bang & Olufsen,Beoplay E6,earbuds,2018,3,no,05AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Bang & Olufsen,Beoplay E8 2.0,earbuds,2019,3,no,00AA91,,,
+Bang & Olufsen,Beoplay E6,earbuds,2018,3,no,05AA91,,,
 Bang & Olufsen,Beoplay Eleven,earbuds,2024,2,yes,B30621,,base.csv,
 Bang & Olufsen,Beoplay Portal,headphones,2021,3,yes,54EBCC,,base.csv,gaming headset
 Bang & Olufsen,Beosound A1 2nd Gen,speaker,2022,2,yes,2519F0,,base.csv,
@@ -161,7 +161,7 @@ Bang & Olufsen,Beosound Level,speaker,2022,3,no,,,,
 Bang & Olufsen,Beolit 20,speaker,2021,3,no,,,,
 Bang & Olufsen,Beoplay P6,speaker,2016,3,no,,,,
 Bang & Olufsen,Beoplay A1,speaker,2017,3,no,,,,
-Bang & Olufsen,Beoplay Earset,earbuds,2019,3,no,02AA91,,https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c) https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),"listed as ""B&O Earset"""
+Bang & Olufsen,Beoplay Earset,earbuds,2019,3,no,02AA91,,,"listed as ""B&O Earset"""
 Bowers & Wilkins,Px8,headphones,2022,1,yes,D0101D;60EECA;834EBD,,base.csv,ANC flagship
 Bowers & Wilkins,Px7 S2,headphones,2022,1,yes,5E6871,,base.csv,ANC
 Bowers & Wilkins,Px7 S2e,headphones,2024,2,yes,BC35FD,,base.csv,
@@ -178,7 +178,7 @@ Bowers & Wilkins,PX7,headphones,2019,3,no,,,,
 Bowers & Wilkins,PX5,headphones,2019,3,no,,,,
 Technics,EAH-AZ100,earbuds,2025,2,yes,0D1488;F30A76;890EAD;3F0B45,,base.csv,ANC; also listed under Panasonic in base
 Technics,EAH-AZ80,earbuds,2023,1,yes,87B926,,base.csv,ANC
-Technics,EAH-AZ60M2,earbuds,2023,2,yes,0744B6,,base.csv https://github.com/Next-Flip/Momentum-Apps (ble_spam/protocols/fastpair.c),
+Technics,EAH-AZ60M2,earbuds,2023,2,yes,0744B6,,base.csv,
 Technics,EAH-AZ60,earbuds,2021,3,yes,331C32,,base.csv,
 Technics,EAH-AZ40M2,earbuds,2024,2,yes,657E27,,base.csv,
 Technics,EAH-AZ40,earbuds,2022,3,yes,5DB5A2,,base.csv,
