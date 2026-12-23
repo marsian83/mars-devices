@@ -1,0 +1,27 @@
+id,colour,keys,source
+samsung-galaxy-buds-plus,blue,samsung:0x0102,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-plus,pink,samsung:0x0103,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-plus,black,samsung:0x0104,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-plus,red,samsung:0x0107,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-plus,deep-blue,samsung:0x0108,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-plus,purple,samsung:0x010A,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-live,black,samsung:0x0116;samsung:0x011C,"https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; 0x011C is Grey there: shown as Onyx, the later colour sold"
+samsung-galaxy-buds-live,white,samsung:0x0117,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-live,red,samsung:0x0119,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-live,blue,samsung:0x011A,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-pro,silver,samsung:0x012B,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-pro,violet,samsung:0x012C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-pro,white,samsung:0x012D,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds2,white,samsung:0x0139;samsung:0x013F,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; 0x013F is Kitsune there: a white special edition
+samsung-galaxy-buds2,olive,samsung:0x013C,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds2,lavender,samsung:0x013D,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds2,onyx,samsung:0x0140,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs; 0x0140 is Absolute Black there: sold as Onyx
+samsung-galaxy-buds-fe,white,samsung:0x014B,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds2-pro,white,samsung:0x0147,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds2-pro,purple,samsung:0x0148,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds3,white,samsung:0x014E,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds3-pro,white,samsung:0x0155,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds4,black,samsung:0x0163,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds4-pro,black,samsung:0x0167,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds4-pro,pink-gold,samsung:0x0169,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs
+samsung-galaxy-buds-core,black,samsung:0x0142,https://github.com/timschneeb/GalaxyBudsClient/blob/master/GalaxyBudsClient/Model/Constants.cs

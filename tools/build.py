@@ -195,6 +195,7 @@ def assign_extensions(rows):
         row["extension"] = rules.get((row["brand"], row["category"]), "")
 
 
+COLOUR_SCHEMES = {"fastpair", "apple", "samsung"}
 UNIQUE_SCHEMES = {"fastpair", "apple", "samsung", "pid", "btpid"}
 
 
@@ -233,11 +234,34 @@ def service_lines(services, brands, categories, extensions):
     return lines
 
 
-def pictures(device_id):
-    has = [os.path.exists(os.path.join(ROOT, "art", device_id, name))
+def colour_lines(rows):
+    at = {row["id"]: n for n, row in enumerate(rows)}
+    lines, taken = [], set()
+    for colour in csv.DictReader(open(os.path.join(SOURCES, "colours.csv"), newline="")):
+        folder = f"{colour['id']}/{colour['colour']}"
+        if colour["id"] not in at:
+            sys.exit(f"colours.csv names {colour['id']}, which isn't a product")
+        if not re.fullmatch(r"[a-z0-9-]+", colour["colour"]):
+            sys.exit(f"{folder}: a colour is lower-case letters, digits and dashes")
+        row, keys = rows[at[colour["id"]]], [k for k in colour["keys"].split(";") if k]
+        known = {f"fastpair:{i[2:]}" for i in ids(row["fastpair_ids"])} | set(row["other_ids"].split(";"))
+        unread = [k for k in keys if k.split(":", 1)[0] not in COLOUR_SCHEMES]
+        if unread:
+            sys.exit(f"{folder}: {', '.join(unread)}: only {', '.join(sorted(COLOUR_SCHEMES))} keys pick a colour")
+        wrong = [k for k in keys if k not in known or k in taken]
+        if wrong or not keys:
+            sys.exit(f"{folder}: {', '.join(wrong) or 'no keys'}: not the product's, or taken by another colour")
+        taken.update(keys)
+        if pictures(folder) == 2:
+            lines.append([at[colour["id"]], colour["colour"], keys])
+    return lines
+
+
+def pictures(folder):
+    has = [os.path.exists(os.path.join(ROOT, "art", folder, name))
            for name in ("still.webp", "intro.avif")]
     if has[1] and not has[0]:
-        sys.exit(f"{device_id} has an intro and no still")
+        sys.exit(f"{folder} has an intro and no still")
     return sum(has)
 
 
@@ -272,6 +296,7 @@ def write_index(rows):
     index = {"version": 1, "brands": brands, "categories": categories, "extensions": extensions,
              "fields": ["id", "brand", "name", "category", "tier", "extension", "picture"],
              "products": products,
+             "colours": colour_lines(rows),
              "services": service_lines(services, brands, categories, extensions),
              "keys": {s: dict(sorted(v.items())) for s, v in sorted(keys.items())}}
     data = json.dumps(index, separators=(",", ":"), ensure_ascii=False).encode()
