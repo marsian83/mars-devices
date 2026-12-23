@@ -28,7 +28,7 @@
 
 A list of the earbuds, headphones, speakers, watches, bands, trackers, controllers,
 keyboards and mice people actually own, with the IDs they send over Bluetooth and pictures
-of the popular ones. Mars uses it to show the right picture and settings when a device
+of the popular ones. [Mars uses it](https://github.com/marsian83/mars) to show the right picture and settings when a device
 connects. It's public domain, so use it in your own app.
 
 ## What you get
