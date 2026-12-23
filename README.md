@@ -19,7 +19,7 @@
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
 ![Pictures](https://img.shields.io/badge/pictures-176-c2562a)
-![Colours](https://img.shields.io/badge/colours-26-c2562a)
+![Colours](https://img.shields.io/badge/colours-99-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 [What you get](#what-you-get) · [Match a device](#match-a-device) · [Colours](#colours) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
@@ -74,33 +74,33 @@ connects. It's public domain, so use it in your own app.
 </tr>
 </table>
 
-**The right colour, when the device says which one it is.** 26 colours of 11 Galaxy Buds models so
+**The right colour, when the device says which one it is.** 99 colours of 42 products so
 far, each with its own picture and animation:
 
 <table>
 <tr>
-<td align="center"><img src="art/samsung-galaxy-buds-plus/red/still.webp" width="130" alt="Galaxy Buds+, red"></td>
-<td align="center"><img src="art/samsung-galaxy-buds-plus/deep-blue/still.webp" width="130" alt="Galaxy Buds+, deep blue"></td>
-<td align="center"><img src="art/samsung-galaxy-buds-live/blue/still.webp" width="130" alt="Galaxy Buds Live, blue"></td>
-<td align="center"><img src="art/samsung-galaxy-buds-pro/violet/still.webp" width="130" alt="Galaxy Buds Pro, violet"></td>
-</tr>
-<tr>
-<td align="center">Galaxy Buds+, red</td>
-<td align="center">Galaxy Buds+, deep blue</td>
-<td align="center">Galaxy Buds Live, blue</td>
-<td align="center">Galaxy Buds Pro, violet</td>
-</tr>
-<tr>
 <td align="center"><img src="art/samsung-galaxy-buds2/olive/still.webp" width="130" alt="Galaxy Buds2, olive"></td>
-<td align="center"><img src="art/samsung-galaxy-buds2/lavender/still.webp" width="130" alt="Galaxy Buds2, lavender"></td>
 <td align="center"><img src="art/samsung-galaxy-buds2-pro/purple/still.webp" width="130" alt="Galaxy Buds2 Pro, purple"></td>
-<td align="center"><img src="art/samsung-galaxy-buds4-pro/pink-gold/still.webp" width="130" alt="Galaxy Buds4 Pro, pink gold"></td>
+<td align="center"><img src="art/sony-wh-1000xm6/blue/still.webp" width="130" alt="WH-1000XM6, midnight blue"></td>
+<td align="center"><img src="art/bose-ultra-open-earbuds/chilled-lilac/still.webp" width="130" alt="Ultra Open, lilac"></td>
 </tr>
 <tr>
 <td align="center">Galaxy Buds2, olive</td>
-<td align="center">Galaxy Buds2, lavender</td>
 <td align="center">Galaxy Buds2 Pro, purple</td>
-<td align="center">Galaxy Buds4 Pro, pink gold</td>
+<td align="center">WH-1000XM6, midnight blue</td>
+<td align="center">Ultra Open, lilac</td>
+</tr>
+<tr>
+<td align="center"><img src="art/google-pixel-buds-pro/coral/still.webp" width="130" alt="Pixel Buds Pro, coral"></td>
+<td align="center"><img src="art/nothing-cmf-buds-pro-2/orange/still.webp" width="130" alt="CMF Buds Pro 2, orange"></td>
+<td align="center"><img src="art/jbl-flip-7/red/still.webp" width="130" alt="JBL Flip 7, red"></td>
+<td align="center"><img src="art/marshall-major-v/brown/still.webp" width="130" alt="Major V, brown"></td>
+</tr>
+<tr>
+<td align="center">Pixel Buds Pro, coral</td>
+<td align="center">CMF Buds Pro 2, orange</td>
+<td align="center">JBL Flip 7, red</td>
+<td align="center">Major V, brown</td>
 </tr>
 </table>
 
