@@ -18,8 +18,8 @@
 <img src="art/jbl-flip-7/still.webp" width="120" alt="JBL Flip 7">
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
-![Pictures](https://img.shields.io/badge/pictures-176-c2562a)
-![Colours](https://img.shields.io/badge/colours-129-c2562a)
+![Pictures](https://img.shields.io/badge/pictures-201-c2562a)
+![Colours](https://img.shields.io/badge/colours-195-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 [What you get](#what-you-get) · [Match a device](#match-a-device) · [Colours](#colours) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
@@ -57,7 +57,7 @@ connects. It's public domain, so use it in your own app.
 }
 ```
 
-**A picture and a short intro animation** for 176 products, on a transparent ground:
+**A picture and a short intro animation** for 201 products, on a transparent ground:
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ connects. It's public domain, so use it in your own app.
 </tr>
 </table>
 
-**The right colour, when the device says which one it is.** 129 colours of 45 products so
+**The right colour, when the device says which one it is.** 195 colours of 69 products so
 far, each with its own picture and animation:
 
 <table>
@@ -337,7 +337,7 @@ first, and only a product of the service's brand takes the service's extension.
 
 ## Pictures
 
-176 products have their own pictures, every tier 1 product among them. Each was modelled and
+201 products have their own pictures, every tier 1 product among them. Each was modelled and
 rendered for this repo, never copied from a maker's photo or app, on a transparent ground,
 384 x 384.
 
