@@ -234,6 +234,10 @@ def service_lines(services, brands, categories, extensions):
     return lines
 
 
+def product_key(key):
+    return re.sub(r"^(apple:0x[0-9A-F]{4})/0x[0-9A-F]{2}$", r"\1", key)
+
+
 def colour_lines(rows):
     at = {row["id"]: n for n, row in enumerate(rows)}
     lines, taken = [], set()
@@ -248,7 +252,7 @@ def colour_lines(rows):
         unread = [k for k in keys if k.split(":", 1)[0] not in COLOUR_SCHEMES]
         if unread:
             sys.exit(f"{folder}: {', '.join(unread)}: only {', '.join(sorted(COLOUR_SCHEMES))} keys pick a colour")
-        wrong = [k for k in keys if k not in known or k in taken]
+        wrong = [k for k in keys if product_key(k) not in known or k in taken]
         if wrong or not keys:
             sys.exit(f"{folder}: {', '.join(wrong) or 'no keys'}: not the product's, or taken by another colour")
         taken.update(keys)

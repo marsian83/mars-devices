@@ -194,3 +194,82 @@ sony-wh-ch720n,pink,fastpair:8ADC1B;fastpair:CC76E0,sources/fast-pair-models.csv
 sony-wh-ch720n,white,fastpair:7FE8B2;fastpair:118B3C,sources/fast-pair-models.csv
 sony-ult-wear-wh-ult900n,grey,fastpair:F7402F;fastpair:1CFD18,sources/fast-pair-models.csv
 sony-ult-wear-wh-ult900n,white,fastpair:F12D3D;fastpair:E8B089,sources/fast-pair-models.csv
+jbl-tune-670nc,purple,fastpair:F61BAC,sources/fast-pair-models.csv
+jbl-tune-670nc,white,fastpair:B86262,sources/fast-pair-models.csv
+jbl-tune-670nc,blue,fastpair:D9964B,sources/fast-pair-models.csv
+jbl-live-670nc,sandstone,fastpair:95D6F8,sources/fast-pair-models.csv
+jbl-live-670nc,white,fastpair:F16697,sources/fast-pair-models.csv
+jbl-live-670nc,blue,fastpair:E7CAD6,sources/fast-pair-models.csv
+jbl-tour-one-m3,latte,fastpair:60AB12,sources/fast-pair-models.csv
+jbl-tour-one-m3,blue,fastpair:F2EA90,sources/fast-pair-models.csv
+sony-wh-xb910n,grey,fastpair:BDE1CC,sources/fast-pair-models.csv
+sony-wh-xb910n,blue,fastpair:F36A9A;fastpair:CFBD10;fastpair:9A9BDD,sources/fast-pair-models.csv
+jbl-tour-pro-3,latte,fastpair:BC9193,sources/fast-pair-models.csv
+jbl-live-buds-3,blue,fastpair:A597E0,sources/fast-pair-models.csv
+jbl-live-buds-3,purple,fastpair:6CA611,sources/fast-pair-models.csv
+jbl-live-buds-3,silver,fastpair:0CC0A0,sources/fast-pair-models.csv
+jbl-vibe-beam-2,white,fastpair:75BF52,sources/fast-pair-models.csv
+jbl-vibe-beam-2,blue,fastpair:883D26,sources/fast-pair-models.csv
+jbl-vibe-beam-2,pink,fastpair:04FB40,sources/fast-pair-models.csv
+jbl-wave-beam,white,fastpair:E64613,sources/fast-pair-models.csv
+jbl-wave-beam,blue,fastpair:04ACFC,sources/fast-pair-models.csv
+jbl-wave-beam,mint,fastpair:65B68B,sources/fast-pair-models.csv
+jbl-wave-beam,beige,fastpair:C11103,sources/fast-pair-models.csv
+jbl-vibe-buds,white,fastpair:9C0AF7,sources/fast-pair-models.csv
+jbl-vibe-buds,blue,fastpair:7BA708,sources/fast-pair-models.csv
+jbl-vibe-buds,mint,fastpair:C1D1D2,sources/fast-pair-models.csv
+jbl-vibe-buds,beige,fastpair:1D7EB2,sources/fast-pair-models.csv
+jbl-tune-buds,white,fastpair:A774F6,sources/fast-pair-models.csv
+jbl-tune-buds,blue,fastpair:0F232A,sources/fast-pair-models.csv
+jbl-tune-buds,purple,fastpair:7E29D0,sources/fast-pair-models.csv
+sony-linkbuds,white,fastpair:86A3FC;fastpair:8F2264;fastpair:AA323D,sources/fast-pair-models.csv
+sony-linkbuds-fit,white,fastpair:615FB5;fastpair:E76F1C;fastpair:AEE065,sources/fast-pair-models.csv
+sony-linkbuds-fit,green,fastpair:7C18F9;fastpair:B841D0;fastpair:F46384,sources/fast-pair-models.csv
+sony-linkbuds-fit,pink,fastpair:DB1CDD;fastpair:64565C;fastpair:4FAFAE,sources/fast-pair-models.csv
+sony-linkbuds-open,white,fastpair:474125;fastpair:E42C3C;fastpair:FA0496,sources/fast-pair-models.csv
+sony-wf-c500,white,fastpair:F0E18C,sources/fast-pair-models.csv
+sony-wf-c500,green,fastpair:82BE45,sources/fast-pair-models.csv
+sony-wf-c500,orange,fastpair:DE215D,sources/fast-pair-models.csv
+redmi-buds-5-pro,white,fastpair:5E755B,sources/fast-pair-models.csv
+redmi-buds-5-pro,purple,fastpair:568B56,sources/fast-pair-models.csv
+redmi-buds-6-active,white,fastpair:D1040B,sources/fast-pair-models.csv
+redmi-buds-6-active,blue,fastpair:3A76A0,sources/fast-pair-models.csv
+redmi-buds-6-active,pink,fastpair:7F4AE2,sources/fast-pair-models.csv
+nothing-cmf-buds-pro,light-grey,fastpair:2EB1CA,sources/fast-pair-models.csv
+nothing-cmf-buds-pro,orange,fastpair:5F8F82,sources/fast-pair-models.csv
+nothing-cmf-buds-2,orange,fastpair:D9AB5D,sources/fast-pair-models.csv
+nothing-cmf-buds-2,light-green,fastpair:FF2AB0,sources/fast-pair-models.csv
+jabra-elite-4,navy,fastpair:1339C4,sources/fast-pair-models.csv
+jabra-elite-4,lilac,fastpair:6BA5C3,sources/fast-pair-models.csv
+jabra-elite-4,light-beige,fastpair:2CC1D3,sources/fast-pair-models.csv
+google-pixel-watch,charcoal,fastpair:90613C;fastpair:BAA5F2,sources/fast-pair-models.csv
+google-pixel-watch,chalk,fastpair:637582;fastpair:D48C2E,sources/fast-pair-models.csv
+google-pixel-watch,hazel,fastpair:4D1789;fastpair:7DE285,sources/fast-pair-models.csv
+google-pixel-watch-2,porcelain,fastpair:CBCB44;fastpair:CC4FD6,sources/fast-pair-models.csv
+google-pixel-watch-2,hazel,fastpair:56D370;fastpair:0F55B7,sources/fast-pair-models.csv
+google-pixel-watch-2,bay,fastpair:7DEDF3;fastpair:38B14F,sources/fast-pair-models.csv
+beats-solo-buds,arctic-purple,apple:0x2026/0x02,macOS CoreBluetoothUI
+beats-solo-buds,storm-grey,apple:0x2026/0x03,macOS CoreBluetoothUI
+beats-solo-buds,transparent-red,apple:0x2026/0x04,macOS CoreBluetoothUI
+beats-pill,champagne-gold,apple:0x201A/0x02,macOS CoreBluetoothUI
+beats-pill,statement-red,apple:0x201A/0x04,macOS CoreBluetoothUI
+beats-powerbeats-fit,gravel-grey,apple:0x202F/0x0B,macOS CoreBluetoothUI
+beats-powerbeats-fit,power-pink,apple:0x202F/0x0C,macOS CoreBluetoothUI
+beats-powerbeats-fit,spark-orange,apple:0x202F/0x0D,macOS CoreBluetoothUI
+apple-airpods-max-usb-c,starlight,apple:0x201F/0x13,macOS CoreBluetoothUI
+apple-airpods-max-usb-c,blue,apple:0x201F/0x14,macOS CoreBluetoothUI
+apple-airpods-max-usb-c,orange,apple:0x201F/0x15,macOS CoreBluetoothUI
+apple-airpods-max-usb-c,purple,apple:0x201F/0x16,macOS CoreBluetoothUI
+apple-airpods-max-2,starlight,apple:0x202D/0x13,macOS CoreBluetoothUI
+apple-airpods-max-2,blue,apple:0x202D/0x14,macOS CoreBluetoothUI
+apple-airpods-max-2,orange,apple:0x202D/0x15,macOS CoreBluetoothUI
+apple-airpods-max-2,purple,apple:0x202D/0x16,macOS CoreBluetoothUI
+apple-airpods-max-2,silver-red,apple:0x202D/0x17,macOS CoreBluetoothUI
+beats-solo-4,cloud-pink,apple:0x2025/0x01,macOS CoreBluetoothUI
+beats-solo-4,slate-blue,apple:0x2025/0x02,macOS CoreBluetoothUI
+beats-powerbeats-pro-2,quick-sand,apple:0x201D/0x02,macOS CoreBluetoothUI
+beats-powerbeats-pro-2,electric-orange,apple:0x201D/0x03,macOS CoreBluetoothUI
+beats-powerbeats-pro-2,hyper-purple,apple:0x201D/0x04,macOS CoreBluetoothUI
+beats-360,cloud,apple:0x2038/0x02,macOS CoreBluetoothUI
+beats-360,sky,apple:0x2038/0x03,macOS CoreBluetoothUI
+beats-360,pink,apple:0x2038/0x04,macOS CoreBluetoothUI

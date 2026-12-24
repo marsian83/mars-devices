@@ -18,8 +18,8 @@
 <img src="art/jbl-flip-7/still.webp" width="120" alt="JBL Flip 7">
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
-![Pictures](https://img.shields.io/badge/pictures-201-c2562a)
-![Colours](https://img.shields.io/badge/colours-195-c2562a)
+![Pictures](https://img.shields.io/badge/pictures-225-c2562a)
+![Colours](https://img.shields.io/badge/colours-274-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
 [What you get](#what-you-get) · [Match a device](#match-a-device) · [Colours](#colours) · [The list](#the-list) · [The index](#the-index) · [Help fill it in](#help-fill-it-in)
@@ -57,7 +57,7 @@ connects. It's public domain, so use it in your own app.
 }
 ```
 
-**A picture and a short intro animation** for 201 products, on a transparent ground:
+**A picture and a short intro animation** for 225 products, on a transparent ground:
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ connects. It's public domain, so use it in your own app.
 </tr>
 </table>
 
-**The right colour, when the device says which one it is.** 195 colours of 69 products so
+**The right colour, when the device says which one it is.** 274 colours of 98 products so
 far, each with its own picture and animation:
 
 <table>
@@ -177,7 +177,7 @@ COLOURS = {key: colour for _, colour, keys in index["colours"] for key in keys}
 
 
 def match(service_data={}, manufacturer_data={}, modalias="", name=""):
-    ids = []
+    ids, colour = [], None
     fast_pair = service_data.get(FAST_PAIR, b"")
     if len(fast_pair) == 3:
         ids.append(("fastpair", fast_pair.hex().upper()))
@@ -187,11 +187,13 @@ def match(service_data={}, manufacturer_data={}, modalias="", name=""):
     apple = manufacturer_data.get(APPLE, b"")
     if len(apple) >= 5 and apple[:3] in (b"\x07\x19\x00", b"\x07\x19\x01"):
         ids.append(("apple", f"0x{int.from_bytes(apple[3:5], 'little'):04X}"))
+        if apple[2] == 1 and len(apple) > 9:
+            colour = COLOURS.get(f"apple:{ids[-1][1]}/0x{apple[9]:02X}")
     if m := re.match(r"(usb|bluetooth):v(\w{4})p(\w{4})", modalias):
         ids.append(("pid" if m[1] == "usb" else "btpid", f"{m[2]}:{m[3]}".lower()))
     for scheme, value in ids:
         if value in index["keys"][scheme]:
-            colour = COLOURS.get(f"{scheme}:{value}")
+            colour = colour or COLOURS.get(f"{scheme}:{value}")
             return [p | {"colour": colour} for p in products(index["keys"][scheme][value])]
     return by_name(name)
 
@@ -266,6 +268,11 @@ keys.includes("samsung:0x0107")                            // these are the red 
 `art/${index.products[product][0]}/${colour}/still.webp`
 ```
 
+Apple and Beats send one model number for every colour, and the colour as a byte of its own. Their
+numbers are written with both, `apple:0x2025/0x02`: model `0x2025` (Beats Solo 4), colour `0x02`
+(slate blue). The same byte means a different colour on another model. It is byte 9 of the
+`07 19 01` message; where the pairing mode message (`07 19 00`) carries it isn't known yet.
+
 - **No match means the usual picture.** A number that isn't in `index.colours` is still in
   `index.keys`, so you know the product and show its picture from `art/<id>/`.
 - **Never guess a colour from a name.** Names don't carry it.
@@ -305,7 +312,7 @@ The `other_ids` schemes:
 
 ## The index
 
-[`index.json`](index.json) is the same list, small enough to ship (about 140 KB, 40 KB
+[`index.json`](index.json) is the same list, small enough to ship (about 150 KB, 46 KB
 gzipped), for looking a device up from what it announces:
 
 ```js
@@ -337,7 +344,7 @@ first, and only a product of the service's brand takes the service's extension.
 
 ## Pictures
 
-201 products have their own pictures, every tier 1 product among them. Each was modelled and
+225 products have their own pictures, every tier 1 product among them. Each was modelled and
 rendered for this repo, never copied from a maker's photo or app, on a transparent ground,
 384 x 384.
 

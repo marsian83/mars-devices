@@ -50,3 +50,5 @@ keychron-k6-k6-pro,name:Keychron K6;name:Keychron K6 Pro,the product names in th
 nothing-ear-2,name:Ear (2),https://codeberg.org/Freeyourgadget/Gadgetbridge
 nothing-ear-stick,name:Ear (stick),https://codeberg.org/Freeyourgadget/Gadgetbridge
 sony-ult-wear-wh-ult900n,name:ULT WEAR,https://codeberg.org/Freeyourgadget/Gadgetbridge
+beats-360,apple:0x2038,macOS CoreBluetoothUI
+beats-pill,apple:0x201A,macOS CoreBluetoothUI
