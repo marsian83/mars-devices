@@ -18,7 +18,7 @@
 <img src="art/jbl-flip-7/still.webp" width="120" alt="JBL Flip 7">
 
 ![Devices](https://img.shields.io/badge/devices-1795-c2562a)
-![Pictures](https://img.shields.io/badge/pictures-333-c2562a)
+![Pictures](https://img.shields.io/badge/pictures-357-c2562a)
 ![Colours](https://img.shields.io/badge/colours-333-c2562a)
 ![Licence: CC0](https://img.shields.io/badge/licence-CC0-blue)
 
@@ -57,7 +57,7 @@ connects. It's public domain, so use it in your own app.
 }
 ```
 
-**A picture and a short intro animation** for 333 products, on a transparent ground:
+**A picture and a short intro animation** for 357 products, on a transparent ground:
 
 <table>
 <tr>
@@ -344,7 +344,7 @@ first, and only a product of the service's brand takes the service's extension.
 
 ## Pictures
 
-333 products have their own pictures, every tier 1 product among them. Each was modelled and
+357 products have their own pictures, every tier 1 product among them. Each was modelled and
 rendered for this repo, never copied from a maker's photo or app, on a transparent ground,
 384 x 384.
 
