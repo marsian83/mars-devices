@@ -344,7 +344,7 @@ first, and only a product of the service's brand takes the service's extension.
 
 ## Pictures
 
-555 products have their own pictures, every tier 1 product among them. Each was modelled and
+555 products have their own pictures, every tier 1 and tier 2 product among them. Each was modelled and
 rendered for this repo, never copied from a maker's photo or app, on a transparent ground,
 384 x 384.
 
